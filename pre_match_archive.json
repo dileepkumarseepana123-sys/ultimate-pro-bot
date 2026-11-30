@@ -239320,7 +239320,7 @@
         }
     },
     "bihar rising|up kings|2026-11-30": {
-        "capturedAt": "2026-11-29T18:50:27.114167+00:00",
+        "capturedAt": "2026-11-30T08:51:22.174618+00:00",
         "matchDate": "2026-11-30",
         "report": {
             "teamA": "Up Kings",
@@ -239427,12 +239427,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -239494,16 +239494,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-11-30T15:00:00+05:30",
-                "temperature_c": 26.4,
-                "humidity_pct": 41,
-                "dew_point_c": 12.3,
+                "temperature_c": 26.7,
+                "humidity_pct": 29,
+                "dew_point_c": 7.0,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 8.8,
+                "wind_kmh": 8.9,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "26.4°C | RH 41% | Rain 0% | Wind 8.8 km/h",
+            "weatherText": "26.7°C | RH 29% | Rain 0% | Wind 8.9 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -239548,7 +239548,7 @@
         }
     },
     "baroda|delhi|2026-11-30": {
-        "capturedAt": "2026-11-29T18:50:27.114172+00:00",
+        "capturedAt": "2026-11-30T08:51:22.174651+00:00",
         "matchDate": "2026-11-30",
         "report": {
             "teamA": "Baroda",
@@ -239705,17 +239705,44 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Baroda": {
+                        "players": 15,
+                        "knownBowlingStyles": 11,
+                        "spinOptions": 1,
+                        "paceOptions": 7,
+                        "roleCounts": {
+                            "batters": 4,
+                            "allRounders": 6,
+                            "bowlers": 2,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Delhi": {
+                        "players": 15,
+                        "knownBowlingStyles": 14,
+                        "spinOptions": 0,
+                        "paceOptions": 5,
+                        "roleCounts": {
+                            "batters": 7,
+                            "allRounders": 2,
+                            "bowlers": 6,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS WATCHLIST",
-                "dataConfidencePct": 57,
+                "dataConfidencePct": 71,
                 "initialPrediction": "Delhi has a slight edge on the available pre-toss historical evidence.",
                 "edgeTeam": "Delhi",
                 "edgeStrength": "SLIGHT EDGE",
@@ -239752,7 +239779,7 @@
                 "over16AvgRuns": 6.98,
                 "over16WicketEventPct": 29.55,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "Delhi has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
             },
             "pendingGates": [
@@ -239962,16 +239989,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-11-30T16:30:00+05:30",
-                "temperature_c": 24.2,
+                "temperature_c": 24.0,
                 "humidity_pct": 53,
-                "dew_point_c": 14.0,
+                "dew_point_c": 13.8,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 4.6,
+                "wind_kmh": 5.2,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "24.2°C | RH 53% | Rain 0% | Wind 4.6 km/h",
+            "weatherText": "24.0°C | RH 53% | Rain 0% | Wind 5.2 km/h",
             "dewRisk": "LOW",
             "tossBias": "50.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -240026,7 +240053,7 @@
         }
     },
     "haryana phoenix|j k northern warriors|2026-11-30": {
-        "capturedAt": "2026-11-29T18:50:27.114180+00:00",
+        "capturedAt": "2026-11-30T08:51:22.174678+00:00",
         "matchDate": "2026-11-30",
         "report": {
             "teamA": "J&k Northern Warriors",
@@ -240133,12 +240160,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -240201,15 +240228,15 @@
                 "status": "OK",
                 "local_time": "2026-11-30T17:00:00+05:30",
                 "temperature_c": 24.6,
-                "humidity_pct": 48,
-                "dew_point_c": 13.0,
+                "humidity_pct": 43,
+                "dew_point_c": 11.3,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 10.8,
+                "wind_kmh": 9.1,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "24.6°C | RH 48% | Rain 0% | Wind 10.8 km/h",
+            "weatherText": "24.6°C | RH 43% | Rain 0% | Wind 9.1 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -240254,7 +240281,7 @@
         }
     },
     "chandigarh royal strikers|telangana singhams|2026-11-30": {
-        "capturedAt": "2026-11-29T18:50:27.114187+00:00",
+        "capturedAt": "2026-11-30T08:51:22.174697+00:00",
         "matchDate": "2026-11-30",
         "report": {
             "teamA": "Chandigarh Royal Strikers",
@@ -240361,12 +240388,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -240429,15 +240456,15 @@
                 "status": "OK",
                 "local_time": "2026-11-30T19:00:00+05:30",
                 "temperature_c": 22.5,
-                "humidity_pct": 61,
-                "dew_point_c": 14.6,
+                "humidity_pct": 60,
+                "dew_point_c": 14.3,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 11.0,
+                "wind_kmh": 9.6,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "22.5°C | RH 61% | Rain 0% | Wind 11.0 km/h",
+            "weatherText": "22.5°C | RH 60% | Rain 0% | Wind 9.6 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -240482,7 +240509,7 @@
         }
     },
     "abu dhabi knight riders|mi emirates|2026-11-30": {
-        "capturedAt": "2026-11-29T18:50:27.114194+00:00",
+        "capturedAt": "2026-11-30T08:51:22.174715+00:00",
         "matchDate": "2026-11-30",
         "report": {
             "teamA": "Abu Dhabi Knight Riders",
@@ -240496,8 +240523,8 @@
             "indiaDate": "2026-11-30",
             "series": "International League T20 2026",
             "sourceName": "CricketData cricScore + match_info",
-            "supplementalSourceName": null,
-            "sourceMatchUrl": null,
+            "supplementalSourceName": "Cricbuzz via text relay",
+            "sourceMatchUrl": "https://www.cricbuzz.com/live-cricket-scores/175323/adkr-vs-mie-13th-match-international-league-t20-2026",
             "cricketDataMatchId": "044db89c-4401-44ef-bfab-1b66d2129491",
             "liveScoreText": null,
             "sourceStatus": "Match starts at Nov 30, 14:30 GMT",
@@ -240724,12 +240751,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -240982,16 +241009,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-11-30T18:30:00+04:00",
-                "temperature_c": 26.9,
-                "humidity_pct": 50,
-                "dew_point_c": 15.7,
+                "temperature_c": 27.0,
+                "humidity_pct": 55,
+                "dew_point_c": 17.1,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 11.1,
+                "wind_kmh": 11.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "26.9°C | RH 50% | Rain 0% | Wind 11.1 km/h",
+            "weatherText": "27.0°C | RH 55% | Rain 0% | Wind 11.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "53.1% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -241047,7 +241074,7 @@
         }
     },
     "andaman admirals|j k northern warriors|2026-11-30": {
-        "capturedAt": "2026-11-29T18:50:27.114200+00:00",
+        "capturedAt": "2026-11-30T08:51:22.174741+00:00",
         "matchDate": "2026-11-30",
         "report": {
             "teamA": "Andaman Admirals",
@@ -241154,12 +241181,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -241221,16 +241248,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-11-30T21:00:00+05:30",
-                "temperature_c": 20.3,
-                "humidity_pct": 71,
-                "dew_point_c": 14.9,
+                "temperature_c": 20.7,
+                "humidity_pct": 69,
+                "dew_point_c": 14.8,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 10.9,
+                "wind_kmh": 11.4,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "20.3°C | RH 71% | Rain 0% | Wind 10.9 km/h",
+            "weatherText": "20.7°C | RH 69% | Rain 0% | Wind 11.4 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
