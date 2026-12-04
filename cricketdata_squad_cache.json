@@ -19282,5 +19282,357 @@
         "cache": 0
       }
     }
+  },
+  "78258d15-cab5-452e-9331-0801fd16acf7": {
+    "cachedAt": "2026-12-04T09:49:38.468828+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Delhi",
+          "shortname": "DEL",
+          "img": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=48",
+          "players": [
+            {
+              "id": "151d6979-05d3-4c1f-ae30-0e58af0e8613",
+              "name": "Ayush Badoni",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "225ae9ea-dba6-456d-a64b-2dbd7476c8f0",
+              "name": "Harshit Rana",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "c8108a73-20ef-4bd6-a211-416b8f535693",
+              "name": "Tejasvi Dahiya",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4ff68cf3-d3a7-489f-bf37-4ac233f41a15",
+              "name": "Priyansh Arya",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "93eaaabd-7529-44cb-a8c7-52acd30ea54e",
+              "name": "Digvesh Singh Rathi",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "04711210-98bb-4fd3-96d3-5abee9fd88bd",
+              "name": "Keshav Dabas",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "0c3d24bb-a517-435f-8cc3-60e945327bb3",
+              "name": "Ishant Sharma",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/players/0c3d24bb-a517-435f-8cc3-60e945327bb3.jpg"
+            },
+            {
+              "id": "df5ab4f7-7d1e-4a34-86bd-799020c283f7",
+              "name": "Sarthak Ranjan",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "863fd5b5-b77f-4168-b514-79a88641c553",
+              "name": "Anuj Rawat",
+              "role": "WK-Batsman",
+              "battingStyle": "Left Handed Bat",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/players/863fd5b5-b77f-4168-b514-79a88641c553.jpg"
+            },
+            {
+              "id": "0bd7f93c-ab64-4674-a49a-865f03ca178d",
+              "name": "Yash Dhull",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/players/0bd7f93c-ab64-4674-a49a-865f03ca178d.jpg"
+            },
+            {
+              "id": "95bbca5a-f097-43dc-9a47-bdb85f02fb1a",
+              "name": "Mayank Yadav",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5f419beb-ff87-406a-84a5-c466b3cd7c16",
+              "name": "Ayush Doseja",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "60610403-b20d-41b5-a1f9-ca5981d192e1",
+              "name": "Simarjeet Singh",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "0528c7f4-51e4-44d9-b723-cc9eac02a955",
+              "name": "Himmat Singh",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2bf2258f-f35e-4831-884e-f88ef46968f5",
+              "name": "Suyash Sharma",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        },
+        {
+          "teamName": "Kerala",
+          "shortname": "KER",
+          "img": "https://g.cricapi.com/iapi/39-637897797224429950.png?w=48",
+          "players": [
+            {
+              "id": "e08d06c3-c7ef-4f44-9152-07023efb020c",
+              "name": "Vishnu Vinod",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "3d7e3c45-e226-4ac7-88eb-1040cccff55a",
+              "name": "Rohan Kunnummal",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "3e90164f-6896-4ef4-a78d-12927c48f305",
+              "name": "Vaisakh Chandran",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "a2386bdf-81c0-4f3b-b0a0-15aab8604d8f",
+              "name": "KM Asif",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/players/a2386bdf-81c0-4f3b-b0a0-15aab8604d8f.jpg"
+            },
+            {
+              "id": "c780d205-7ea7-4a8e-ac6c-6854db39091b",
+              "name": "Muhammed Sharafuddeen",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "39d1729f-a045-45f3-a757-6f12b1861a39",
+              "name": "Salman Nizar",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "e010ed85-8449-4409-add1-9202adddb104",
+              "name": "Mohammed Azharuddeen",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f0392358-d36b-4407-9fa4-b06d88633e05",
+              "name": "Biju Narayanan",
+              "role": "Bowler",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "af51f3b5-e16c-49ed-964a-b8512ce22a37",
+              "name": "Jalaj Saxena",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "983ea121-9087-42ea-a2e5-bd2247b9616c",
+              "name": "Akhil Scaria",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "10dd88a6-f70c-4942-a094-cd23b4d93814",
+              "name": "Krishna Devan",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5656528a-2b6a-4948-87e4-dae83a42c681",
+              "name": "Ahammed Imran",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "35ed1b20-38f3-4013-be2e-dc28ffbecfd6",
+              "name": "Sanju Samson",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/players/35ed1b20-38f3-4013-be2e-dc28ffbecfd6.jpg"
+            },
+            {
+              "id": "0e2b638b-e356-41bf-b986-f0f0f84bad38",
+              "name": "Vignesh Puthur",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm wrist-spin",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "bf234997-cfd4-4acb-b1ab-f59104c51706",
+              "name": "MD Nidheesh",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 22,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 1,
+        "queryTime": 17.5806,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "8abaf753-64af-4a16-b49d-7f4bce41d0cc": {
+    "cachedAt": "2026-12-04T09:49:41.224214+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 32,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 12,
+        "queryTime": 12.2045,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "9e4fa9b3-4f06-4cd6-8a83-9010b25d03c4": {
+    "cachedAt": "2026-12-04T09:49:43.021916+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 42,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 1,
+        "queryTime": 12.1606,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "3ec7bf44-b490-43b0-bc53-96ae8c800ccb": {
+    "cachedAt": "2026-12-04T09:49:44.814830+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 52,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 15,
+        "queryTime": 11.9515,
+        "s": 0,
+        "cache": 0
+      }
+    }
   }
 }
