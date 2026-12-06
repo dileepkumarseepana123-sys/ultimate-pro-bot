@@ -252060,7 +252060,7 @@
         }
     },
     "london giants|meru thunders|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003264+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178658+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "London Giants",
@@ -252180,12 +252180,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -252202,7 +252202,7 @@
                     "Two-way venue: 54.0% chasing wins",
                     "Overs 7-14 wicket pressure: 5.26 wickets/match",
                     "16th-over baseline: 6.5 runs; wicket in 36.4% of sampled innings",
-                    "Weather: rain 20%, dew LOW"
+                    "Weather: rain 57%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -252252,16 +252252,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T11:00:00+03:00",
-                "temperature_c": 22.9,
-                "humidity_pct": 61,
-                "dew_point_c": 15.0,
-                "rain_probability_pct": 20,
-                "precipitation_mm": 0.1,
-                "wind_kmh": 12.9,
+                "temperature_c": 23.2,
+                "humidity_pct": 59,
+                "dew_point_c": 14.7,
+                "rain_probability_pct": 57,
+                "precipitation_mm": 0.4,
+                "wind_kmh": 12.5,
                 "dew_risk": "LOW",
-                "rain_risk": "LOW"
+                "rain_risk": "MEDIUM"
             },
-            "weatherText": "22.9°C | RH 61% | Rain 20% | Wind 12.9 km/h",
+            "weatherText": "23.2°C | RH 59% | Rain 57% | Wind 12.5 km/h",
             "dewRisk": "LOW",
             "tossBias": "54.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -252319,7 +252319,7 @@
         }
     },
     "delhi dare strikers|himachal titans|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003274+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178682+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "Delhi Dare Strikers",
@@ -252426,12 +252426,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -252493,16 +252493,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T15:00:00+05:30",
-                "temperature_c": 27.4,
-                "humidity_pct": 32,
-                "dew_point_c": 9.3,
+                "temperature_c": 28.1,
+                "humidity_pct": 31,
+                "dew_point_c": 9.4,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 10.3,
+                "wind_kmh": 10.1,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "27.4°C | RH 32% | Rain 0% | Wind 10.3 km/h",
+            "weatherText": "28.1°C | RH 31% | Rain 0% | Wind 10.1 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -252547,7 +252547,7 @@
         }
     },
     "mi emirates|sharjah warriorz|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003301+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178697+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "Mi Emirates",
@@ -252741,12 +252741,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -252999,16 +252999,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T14:00:00+04:00",
-                "temperature_c": 26.7,
-                "humidity_pct": 62,
-                "dew_point_c": 18.9,
+                "temperature_c": 26.8,
+                "humidity_pct": 57,
+                "dew_point_c": 17.6,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 10.4,
+                "wind_kmh": 10.1,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "26.7°C | RH 62% | Rain 0% | Wind 10.4 km/h",
+            "weatherText": "26.8°C | RH 57% | Rain 0% | Wind 10.1 km/h",
             "dewRisk": "LOW",
             "tossBias": "53.1% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -253064,7 +253064,7 @@
         }
     },
     "andhra|baroda|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003310+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178736+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "Baroda",
@@ -253221,17 +253221,44 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Andhra": {
+                        "players": 17,
+                        "knownBowlingStyles": 15,
+                        "spinOptions": 2,
+                        "paceOptions": 8,
+                        "roleCounts": {
+                            "batters": 7,
+                            "allRounders": 5,
+                            "bowlers": 5,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Baroda": {
+                        "players": 15,
+                        "knownBowlingStyles": 11,
+                        "spinOptions": 1,
+                        "paceOptions": 7,
+                        "roleCounts": {
+                            "batters": 4,
+                            "allRounders": 6,
+                            "bowlers": 2,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS WATCHLIST",
-                "dataConfidencePct": 57,
+                "dataConfidencePct": 71,
                 "initialPrediction": "Baroda has a slight edge on the available pre-toss historical evidence.",
                 "edgeTeam": "Baroda",
                 "edgeStrength": "SLIGHT EDGE",
@@ -253268,7 +253295,7 @@
                 "over16AvgRuns": 6.98,
                 "over16WicketEventPct": 29.55,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "Baroda has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
             },
             "pendingGates": [
@@ -253478,16 +253505,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T16:30:00+05:30",
-                "temperature_c": 28.1,
-                "humidity_pct": 62,
-                "dew_point_c": 20.1,
+                "temperature_c": 27.2,
+                "humidity_pct": 61,
+                "dew_point_c": 19.0,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 6.4,
+                "wind_kmh": 7.9,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "28.1°C | RH 62% | Rain 0% | Wind 6.4 km/h",
+            "weatherText": "27.2°C | RH 61% | Rain 0% | Wind 7.9 km/h",
             "dewRisk": "LOW",
             "tossBias": "50.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -253542,7 +253569,7 @@
         }
     },
     "haryana warriors|nairobi lions|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003319+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178758+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "Nairobi Lions",
@@ -253591,14 +253618,14 @@
                 "majorTeamAsymmetryProxyUsed": false
             },
             "skillGap": "UNKNOWN",
-            "swingScore": 46.6,
+            "swingScore": 35.0,
             "strategyLabel": "INSUFFICIENT DATA",
             "analysisEngineVersion": 4,
             "tradeProfile": {
                 "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
                 "dataCompletenessPct": 33,
                 "swingProfile": "INSUFFICIENT PRE-MATCH DATA",
-                "swingScore": 46.6,
+                "swingScore": 35.0,
                 "strategyLabel": "INSUFFICIENT DATA",
                 "competitiveBalance": {
                     "label": "UNKNOWN",
@@ -253630,6 +253657,7 @@
                     "Middle-overs wicket volatility: 5.26 wickets/match in overs 7-14"
                 ],
                 "swingPenalties": [
+                    "High rain-interruption risk",
                     "Liquidity/market depth is not verified"
                 ],
                 "scoreComponents": [
@@ -253645,7 +253673,7 @@
                     },
                     {
                         "name": "weather",
-                        "score": 70.0,
+                        "score": 20.0,
                         "weight": 0.1
                     },
                     {
@@ -253662,12 +253690,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -253684,7 +253712,7 @@
                     "Two-way venue: 54.0% chasing wins",
                     "Overs 7-14 wicket pressure: 5.26 wickets/match",
                     "16th-over baseline: 6.5 runs; wicket in 36.4% of sampled innings",
-                    "Weather: rain 42%, dew LOW"
+                    "Weather: rain 62%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -253734,16 +253762,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T14:00:00+03:00",
-                "temperature_c": 26.6,
+                "temperature_c": 26.2,
                 "humidity_pct": 46,
-                "dew_point_c": 14.0,
-                "rain_probability_pct": 42,
-                "precipitation_mm": 0.2,
-                "wind_kmh": 14.3,
+                "dew_point_c": 13.5,
+                "rain_probability_pct": 62,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 14.6,
                 "dew_risk": "LOW",
-                "rain_risk": "MEDIUM"
+                "rain_risk": "HIGH"
             },
-            "weatherText": "26.6°C | RH 46% | Rain 42% | Wind 14.3 km/h",
+            "weatherText": "26.2°C | RH 46% | Rain 62% | Wind 14.6 km/h",
             "dewRisk": "LOW",
             "tossBias": "54.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -253789,6 +253817,7 @@
             "spinClassificationPct": 0.84,
             "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
             "noBetReasons": [
+                "HIGH RAIN INTERRUPTION RISK",
                 "LIMITED RECENT T20 DATA FOR Nairobi Lions",
                 "LIMITED RECENT T20 DATA FOR Haryana Warriors"
             ],
@@ -253801,7 +253830,7 @@
         }
     },
     "chola kings tamilnadu|od kalinga knights|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003329+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178772+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "Chola Kings Tamilnadu",
@@ -253908,12 +253937,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -253975,16 +254004,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T17:00:00+05:30",
-                "temperature_c": 26.0,
+                "temperature_c": 26.4,
                 "humidity_pct": 35,
-                "dew_point_c": 9.5,
+                "dew_point_c": 9.7,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
                 "wind_kmh": 10.4,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "26.0°C | RH 35% | Rain 0% | Wind 10.4 km/h",
+            "weatherText": "26.4°C | RH 35% | Rain 0% | Wind 10.4 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -254029,7 +254058,7 @@
         }
     },
     "assam rhinos|delhi dare strikers|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003338+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178783+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "Delhi Dare Strikers",
@@ -254136,12 +254165,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -254203,16 +254232,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T19:00:00+05:30",
-                "temperature_c": 23.9,
-                "humidity_pct": 40,
-                "dew_point_c": 9.6,
+                "temperature_c": 24.3,
+                "humidity_pct": 41,
+                "dew_point_c": 10.3,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
                 "wind_kmh": 9.7,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "23.9°C | RH 40% | Rain 0% | Wind 9.7 km/h",
+            "weatherText": "24.3°C | RH 41% | Rain 0% | Wind 9.7 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -254257,7 +254286,7 @@
         }
     },
     "desert vipers|dubai capitals|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003346+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178794+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "Dubai Capitals",
@@ -254512,12 +254541,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -254770,16 +254799,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T18:30:00+04:00",
-                "temperature_c": 26.0,
-                "humidity_pct": 62,
-                "dew_point_c": 18.2,
+                "temperature_c": 25.8,
+                "humidity_pct": 61,
+                "dew_point_c": 17.7,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 5.9,
+                "wind_kmh": 7.0,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "26.0°C | RH 62% | Rain 0% | Wind 5.9 km/h",
+            "weatherText": "25.8°C | RH 61% | Rain 0% | Wind 7.0 km/h",
             "dewRisk": "LOW",
             "tossBias": "54.58% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -254834,7 +254863,7 @@
         }
     },
     "himachal titans|wb maa dugga warriors|2026-12-06": {
-        "capturedAt": "2026-12-05T18:54:21.003355+00:00",
+        "capturedAt": "2026-12-06T07:59:32.178817+00:00",
         "matchDate": "2026-12-06",
         "report": {
             "teamA": "Himachal Titans",
@@ -254941,12 +254970,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -255008,16 +255037,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-06T21:00:00+05:30",
-                "temperature_c": 22.0,
-                "humidity_pct": 47,
-                "dew_point_c": 10.2,
+                "temperature_c": 21.8,
+                "humidity_pct": 53,
+                "dew_point_c": 11.8,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 9.7,
+                "wind_kmh": 9.2,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "22.0°C | RH 47% | Rain 0% | Wind 9.7 km/h",
+            "weatherText": "21.8°C | RH 53% | Rain 0% | Wind 9.2 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
