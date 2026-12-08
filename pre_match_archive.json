@@ -260899,7 +260899,7 @@
         }
     },
     "delhi dare strikers|up purvanchal|2026-12-08": {
-        "capturedAt": "2026-12-07T23:57:26.316879+00:00",
+        "capturedAt": "2026-12-08T11:08:04.884012+00:00",
         "matchDate": "2026-12-08",
         "report": {
             "teamA": "Delhi Dare Strikers",
@@ -260948,14 +260948,14 @@
                 "majorTeamAsymmetryProxyUsed": false
             },
             "skillGap": "UNKNOWN",
-            "swingScore": 17.5,
+            "swingScore": 27.3,
             "strategyLabel": "INSUFFICIENT DATA",
             "analysisEngineVersion": 4,
             "tradeProfile": {
                 "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
-                "dataCompletenessPct": 0,
+                "dataCompletenessPct": 17,
                 "swingProfile": "INSUFFICIENT PRE-MATCH DATA",
-                "swingScore": 17.5,
+                "swingScore": 27.3,
                 "strategyLabel": "INSUFFICIENT DATA",
                 "competitiveBalance": {
                     "label": "UNKNOWN",
@@ -260988,6 +260988,11 @@
                 ],
                 "scoreComponents": [
                     {
+                        "name": "weather",
+                        "score": 70.0,
+                        "weight": 0.1
+                    },
+                    {
                         "name": "market_proxy",
                         "score": 35.0,
                         "weight": 0.2
@@ -261011,13 +261016,15 @@
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 0,
+                "dataConfidencePct": 14,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
-                "conditions": [],
+                "conditions": [
+                    "Weather: rain 0%, dew LOW"
+                ],
                 "evidence": [],
                 "pendingGates": [
                     "Toss result and batting/fielding decision",
@@ -261064,11 +261071,19 @@
                 "recent": []
             },
             "weather": {
-                "status": "UNKNOWN",
-                "reason": "No hourly forecast returned"
+                "status": "OK",
+                "local_time": "2026-12-08T17:00:00+05:30",
+                "temperature_c": 27.6,
+                "humidity_pct": 21,
+                "dew_point_c": 3.0,
+                "rain_probability_pct": 0,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 11.3,
+                "dew_risk": "LOW",
+                "rain_risk": "LOW"
             },
-            "weatherText": "NO DATA",
-            "dewRisk": "UNKNOWN",
+            "weatherText": "27.6°C | RH 21% | Rain 0% | Wind 11.3 km/h",
+            "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
             "ppScoreAvg": "UNKNOWN",
@@ -261082,7 +261097,7 @@
             "spinNote": "UNKNOWN",
             "metricSources": {
                 "fixture": "CricketData cricScore + match_info",
-                "weather": "Open-Meteo unavailable/UNKNOWN",
+                "weather": "Open-Meteo match-hour forecast",
                 "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
                 "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
                 "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
@@ -261100,7 +261115,6 @@
             "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
             "noBetReasons": [
                 "NO DATA / UNKNOWN VENUE",
-                "WEATHER DATA UNKNOWN",
                 "LIMITED RECENT T20 DATA FOR Delhi Dare Strikers",
                 "LIMITED RECENT T20 DATA FOR Up Purvanchal"
             ],
@@ -261113,7 +261127,7 @@
         }
     },
     "assam rhinos|od kalinga knights|2026-12-08": {
-        "capturedAt": "2026-12-07T23:57:26.316886+00:00",
+        "capturedAt": "2026-12-08T11:08:04.884044+00:00",
         "matchDate": "2026-12-08",
         "report": {
             "teamA": "Assam Rhinos",
@@ -261162,14 +261176,14 @@
                 "majorTeamAsymmetryProxyUsed": false
             },
             "skillGap": "UNKNOWN",
-            "swingScore": 17.5,
+            "swingScore": 27.3,
             "strategyLabel": "INSUFFICIENT DATA",
             "analysisEngineVersion": 4,
             "tradeProfile": {
                 "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
-                "dataCompletenessPct": 0,
+                "dataCompletenessPct": 17,
                 "swingProfile": "INSUFFICIENT PRE-MATCH DATA",
-                "swingScore": 17.5,
+                "swingScore": 27.3,
                 "strategyLabel": "INSUFFICIENT DATA",
                 "competitiveBalance": {
                     "label": "UNKNOWN",
@@ -261202,6 +261216,11 @@
                 ],
                 "scoreComponents": [
                     {
+                        "name": "weather",
+                        "score": 70.0,
+                        "weight": 0.1
+                    },
+                    {
                         "name": "market_proxy",
                         "score": 35.0,
                         "weight": 0.2
@@ -261215,23 +261234,25 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 0,
+                "dataConfidencePct": 14,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
-                "conditions": [],
+                "conditions": [
+                    "Weather: rain 0%, dew LOW"
+                ],
                 "evidence": [],
                 "pendingGates": [
                     "Toss result and batting/fielding decision",
@@ -261278,11 +261299,19 @@
                 "recent": []
             },
             "weather": {
-                "status": "UNKNOWN",
-                "reason": "No hourly forecast returned"
+                "status": "OK",
+                "local_time": "2026-12-08T19:00:00+05:30",
+                "temperature_c": 24.5,
+                "humidity_pct": 32,
+                "dew_point_c": 6.6,
+                "rain_probability_pct": 0,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 10.0,
+                "dew_risk": "LOW",
+                "rain_risk": "LOW"
             },
-            "weatherText": "NO DATA",
-            "dewRisk": "UNKNOWN",
+            "weatherText": "24.5°C | RH 32% | Rain 0% | Wind 10.0 km/h",
+            "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
             "ppScoreAvg": "UNKNOWN",
@@ -261296,7 +261325,7 @@
             "spinNote": "UNKNOWN",
             "metricSources": {
                 "fixture": "CricketData cricScore + match_info",
-                "weather": "Open-Meteo unavailable/UNKNOWN",
+                "weather": "Open-Meteo match-hour forecast",
                 "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
                 "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
                 "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
@@ -261314,7 +261343,6 @@
             "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
             "noBetReasons": [
                 "NO DATA / UNKNOWN VENUE",
-                "WEATHER DATA UNKNOWN",
                 "LIMITED RECENT T20 DATA FOR Assam Rhinos",
                 "LIMITED RECENT T20 DATA FOR Od Kalinga Knights"
             ],
@@ -261327,7 +261355,7 @@
         }
     },
     "dubai capitals|sharjah warriorz|2026-12-08": {
-        "capturedAt": "2026-12-07T23:57:26.316893+00:00",
+        "capturedAt": "2026-12-08T11:08:04.884060+00:00",
         "matchDate": "2026-12-08",
         "report": {
             "teamA": "Dubai Capitals",
@@ -261341,8 +261369,8 @@
             "indiaDate": "2026-12-08",
             "series": "International League T20 2026",
             "sourceName": "CricketData cricScore + match_info",
-            "supplementalSourceName": null,
-            "sourceMatchUrl": null,
+            "supplementalSourceName": "Cricbuzz via text relay",
+            "sourceMatchUrl": "https://www.cricbuzz.com/live-cricket-scores/175403/dcp-vs-sw-23rd-match-international-league-t20-2026",
             "cricketDataMatchId": "19a26f1a-5a73-4c83-bc1d-5d1e06debc44",
             "liveScoreText": null,
             "sourceStatus": "Match starts at Dec 08, 14:30 GMT",
@@ -261405,14 +261433,14 @@
                 "majorTeamAsymmetryProxyUsed": false
             },
             "skillGap": "BALANCED",
-            "swingScore": 54.7,
+            "swingScore": 60.0,
             "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
             "analysisEngineVersion": 4,
             "tradeProfile": {
                 "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
-                "dataCompletenessPct": 50,
+                "dataCompletenessPct": 67,
                 "swingProfile": "CONDITIONAL SWING PROFILE",
-                "swingScore": 54.7,
+                "swingScore": 60.0,
                 "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
                 "competitiveBalance": {
                     "label": "BALANCED",
@@ -261492,6 +261520,11 @@
                         "weight": 0.15
                     },
                     {
+                        "name": "weather",
+                        "score": 70.0,
+                        "weight": 0.1
+                    },
+                    {
                         "name": "market_proxy",
                         "score": 35.0,
                         "weight": 0.2
@@ -261505,17 +261538,17 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS WATCHLIST",
-                "dataConfidencePct": 57,
+                "dataConfidencePct": 71,
                 "initialPrediction": "Dubai Capitals has a slight edge on the available pre-toss historical evidence.",
                 "edgeTeam": "Dubai Capitals",
                 "edgeStrength": "SLIGHT EDGE",
@@ -261526,7 +261559,8 @@
                     "Powerplay baseline: 42.5 runs / 1.51 wickets",
                     "Two-way venue: 54.6% chasing wins",
                     "Overs 7-14 wicket pressure: 4.24 wickets/match",
-                    "16th-over baseline: 7.9 runs; wicket in 33.5% of sampled innings"
+                    "16th-over baseline: 7.9 runs; wicket in 33.5% of sampled innings",
+                    "Weather: rain 0%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Dubai Capitals 1519.1 vs Sharjah Warriorz 1473.0",
@@ -261760,11 +261794,19 @@
                 ]
             },
             "weather": {
-                "status": "UNKNOWN",
-                "reason": "No hourly forecast returned"
+                "status": "OK",
+                "local_time": "2026-12-08T18:30:00+04:00",
+                "temperature_c": 26.8,
+                "humidity_pct": 63,
+                "dew_point_c": 19.1,
+                "rain_probability_pct": 0,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 11.5,
+                "dew_risk": "LOW",
+                "rain_risk": "LOW"
             },
-            "weatherText": "NO DATA",
-            "dewRisk": "UNKNOWN",
+            "weatherText": "26.8°C | RH 63% | Rain 0% | Wind 11.5 km/h",
+            "dewRisk": "LOW",
             "tossBias": "54.58% Chasing Wins",
             "tossTrend": "Historical venue trend",
             "ppScoreAvg": "42.55",
@@ -261778,7 +261820,7 @@
             "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.24/match",
             "metricSources": {
                 "fixture": "CricketData cricScore + match_info",
-                "weather": "Open-Meteo unavailable/UNKNOWN",
+                "weather": "Open-Meteo match-hour forecast",
                 "tossBias": "Cricsheet venue T20 history (n=313)",
                 "powerplay": "Cricsheet first-innings overs 1-6 (n=313)",
                 "over16": "Cricsheet 16th-over history (n=588)",
@@ -261808,9 +261850,7 @@
             "spinnerWickets7to14": null,
             "spinClassificationPct": 6.3,
             "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
-            "noBetReasons": [
-                "WEATHER DATA UNKNOWN"
-            ],
+            "noBetReasons": [],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
@@ -262023,6 +262063,234 @@
                 "NO DATA / UNKNOWN VENUE",
                 "WEATHER DATA UNKNOWN",
                 "LIMITED RECENT T20 DATA FOR Gujarat Gladiators",
+                "LIMITED RECENT T20 DATA FOR Himachal Titans"
+            ],
+            "warnings": [
+                "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+            ],
+            "badgeClass": "badge-yellow",
+            "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+        }
+    },
+    "gujarat badgers|himachal titans|2026-12-08": {
+        "capturedAt": "2026-12-08T11:08:04.884085+00:00",
+        "matchDate": "2026-12-08",
+        "report": {
+            "teamA": "Gujarat Badgers",
+            "teamB": "Himachal Titans",
+            "name": "Gujarat Badgers vs Himachal Titans",
+            "matchType": "T20",
+            "venue": "Acharya Stadium, Bengaluru",
+            "dateTimeGMT": "2026-12-08T15:30:00",
+            "sourceDate": "2026-12-08",
+            "matchTimeIST": "2026-12-08T21:00:00+05:30",
+            "indiaDate": "2026-12-08",
+            "series": "Indian Softball Cricket League 2026",
+            "sourceName": "CricketData cricScore + currentMatches",
+            "supplementalSourceName": null,
+            "sourceMatchUrl": null,
+            "cricketDataMatchId": "ccfb41e5-6c4f-416a-9bf7-2d4418aeef13",
+            "liveScoreText": null,
+            "sourceStatus": "Himachal Titans opt to bat",
+            "marketTier": "LOW/UNKNOWN MARKET TIER",
+            "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
+            "liquidityProxyOnly": true,
+            "premiumMarketProxy": false,
+            "competitiveBalance": {
+                "label": "UNKNOWN",
+                "balanceScore": null,
+                "teamAElo": null,
+                "teamBElo": null,
+                "eloMatchesA": 0,
+                "eloMatchesB": 0,
+                "eloGap": null,
+                "recentWinRateA": null,
+                "recentWinRateB": null,
+                "recentFormGapPct": null,
+                "headToHead": {
+                    "matches": 0,
+                    "teamAWins": 0,
+                    "teamBWins": 0,
+                    "recent": []
+                },
+                "headToHeadGapPct": null,
+                "historicallyStrongerSide": null,
+                "signals": [],
+                "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                "officialRanking": "UNKNOWN / NOT CONNECTED",
+                "sourceLimitations": [],
+                "majorTeamAsymmetryProxyUsed": false
+            },
+            "skillGap": "UNKNOWN",
+            "swingScore": 27.3,
+            "strategyLabel": "INSUFFICIENT DATA",
+            "analysisEngineVersion": 4,
+            "tradeProfile": {
+                "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                "dataCompletenessPct": 17,
+                "swingProfile": "INSUFFICIENT PRE-MATCH DATA",
+                "swingScore": 27.3,
+                "strategyLabel": "INSUFFICIENT DATA",
+                "competitiveBalance": {
+                    "label": "UNKNOWN",
+                    "balanceScore": null,
+                    "teamAElo": null,
+                    "teamBElo": null,
+                    "eloMatchesA": 0,
+                    "eloMatchesB": 0,
+                    "eloGap": null,
+                    "recentWinRateA": null,
+                    "recentWinRateB": null,
+                    "recentFormGapPct": null,
+                    "headToHead": {
+                        "matches": 0,
+                        "teamAWins": 0,
+                        "teamBWins": 0,
+                        "recent": []
+                    },
+                    "headToHeadGapPct": null,
+                    "historicallyStrongerSide": null,
+                    "signals": [],
+                    "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                    "officialRanking": "UNKNOWN / NOT CONNECTED",
+                    "sourceLimitations": [],
+                    "majorTeamAsymmetryProxyUsed": false
+                },
+                "swingCatalysts": [],
+                "swingPenalties": [
+                    "Liquidity/market depth is not verified"
+                ],
+                "scoreComponents": [
+                    {
+                        "name": "weather",
+                        "score": 70.0,
+                        "weight": 0.1
+                    },
+                    {
+                        "name": "market_proxy",
+                        "score": 35.0,
+                        "weight": 0.2
+                    }
+                ],
+                "equalProfitTargetRequiresEntryOdds": true,
+                "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+            },
+            "preMatchSnapshot": null,
+            "standardT20": true,
+            "playingXI": {
+                "status": "NOT CONFIRMED",
+                "teams": {},
+                "source": "No squad data"
+            },
+            "squadSummary": {
+                "status": "NO SQUAD DATA",
+                "teams": {},
+                "source": "No squad data"
+            },
+            "initialAnalysis": {
+                "phase": "INITIAL PRE-TOSS READ",
+                "preTossStatus": "PRE-TOSS DATA LIMITED",
+                "dataConfidencePct": 14,
+                "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
+                "edgeTeam": null,
+                "edgeStrength": "DATA LIMITED",
+                "edgeScore": null,
+                "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
+                "conditions": [
+                    "Weather: rain 0%, dew LOW"
+                ],
+                "evidence": [],
+                "pendingGates": [
+                    "Toss result and batting/fielding decision",
+                    "Confirmed Playing XI",
+                    "Actual exchange BACK/LAY prices and matched liquidity",
+                    "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+                ],
+                "tossCheckpoints": [
+                    "Compare the toss decision with the venue chasing/defending bias.",
+                    "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                    "Only calculate equal-profit targets from the actual matched exchange entry price."
+                ],
+                "firstInningsBaseline": null,
+                "powerplayBaseline": null,
+                "powerplayWicketsBaseline": null,
+                "chasingWinPct": null,
+                "middleOversWicketsPerMatch": null,
+                "over16AvgRuns": null,
+                "over16WicketEventPct": null,
+                "spinWicketSharePct": null,
+                "squadStatus": "NO SQUAD DATA",
+                "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+            },
+            "pendingGates": [
+                "Toss result and batting/fielding decision",
+                "Confirmed Playing XI",
+                "Actual exchange BACK/LAY prices and matched liquidity",
+                "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+            ],
+            "formA": {
+                "matches": 0,
+                "wins": 0,
+                "losses": 0,
+                "winRatePct": null,
+                "avgMarginImpact": null,
+                "recent": []
+            },
+            "formB": {
+                "matches": 0,
+                "wins": 0,
+                "losses": 0,
+                "winRatePct": null,
+                "avgMarginImpact": null,
+                "recent": []
+            },
+            "weather": {
+                "status": "OK",
+                "local_time": "2026-12-08T21:00:00+05:30",
+                "temperature_c": 21.7,
+                "humidity_pct": 46,
+                "dew_point_c": 9.6,
+                "rain_probability_pct": 0,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 9.2,
+                "dew_risk": "LOW",
+                "rain_risk": "LOW"
+            },
+            "weatherText": "21.7°C | RH 46% | Rain 0% | Wind 9.2 km/h",
+            "dewRisk": "LOW",
+            "tossBias": "UNKNOWN",
+            "tossTrend": "Historical venue trend",
+            "ppScoreAvg": "UNKNOWN",
+            "ppWicketsAvg": null,
+            "ppRunRate": "Historical first-innings PP",
+            "over16AvgRuns": null,
+            "over16WicketsPerInnings": null,
+            "over16WicketEventPct": null,
+            "over16SampleInnings": null,
+            "spinIndex": "UNKNOWN",
+            "spinNote": "UNKNOWN",
+            "metricSources": {
+                "fixture": "CricketData cricScore + currentMatches",
+                "weather": "Open-Meteo match-hour forecast",
+                "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
+                "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
+                "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
+                "spinChoke": "Cricsheet overs 7-14; bowler-style classification UNKNOWN"
+            },
+            "venueIntel": {
+                "status": "NO DATA / UNKNOWN VENUE",
+                "matches": 0,
+                "venue_confidence": 0.846
+            },
+            "midOversWickets": null,
+            "midOversWicketsPerMatch": null,
+            "spinnerWickets7to14": null,
+            "spinClassificationPct": null,
+            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
+            "noBetReasons": [
+                "NO DATA / UNKNOWN VENUE",
+                "LIMITED RECENT T20 DATA FOR Gujarat Badgers",
                 "LIMITED RECENT T20 DATA FOR Himachal Titans"
             ],
             "warnings": [
