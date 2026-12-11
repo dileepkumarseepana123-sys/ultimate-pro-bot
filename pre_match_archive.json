@@ -274203,7 +274203,7 @@
         }
     },
     "cambodia 2nd t20i udayana cricket ground bali|indonesia|2026-12-11": {
-        "capturedAt": "2026-12-10T23:20:27.538839+00:00",
+        "capturedAt": "2026-12-11T15:34:02.582987+00:00",
         "matchDate": "2026-12-11",
         "report": {
             "teamA": "Indonesia",
@@ -274221,7 +274221,7 @@
             "sourceMatchUrl": "https://www.cricbuzz.com/live-cricket-scores/185747/idn-vs-cbd-2nd-t20i-cambodia-tour-of-indonesia-2026",
             "cricketDataMatchId": null,
             "liveScoreText": null,
-            "sourceStatus": "Scheduled",
+            "sourceStatus": "ARCHIVED PRE-MATCH",
             "marketTier": "LOW/UNKNOWN MARKET TIER",
             "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
             "liquidityProxyOnly": true,
@@ -274520,7 +274520,8 @@
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
             "badgeClass": "badge-yellow",
-            "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+            "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
+            "archivedOnly": true
         }
     },
     "cambodia 3rd t20i udayana cricket ground bali|indonesia|2026-12-11": {
