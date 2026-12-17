@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17T00:31:09.568954+00:00",
+    "last_updated": "2026-12-17T06:26:20.778328+00:00",
     "scanner_status": {
         "state": "OK",
         "stale": false,
@@ -23,13 +23,13 @@
         "current_matches_calls_this_run": 1,
         "match_list_calls_this_run": 2,
         "match_info_calls_this_run": 8,
-        "match_info_cache_hits_this_run": 122,
-        "match_info_enriched_rows": 130,
-        "match_info_cache_size": 999,
+        "match_info_cache_hits_this_run": 128,
+        "match_info_enriched_rows": 136,
+        "match_info_cache_size": 1007,
         "max_match_info_lookups_per_run": 8,
         "squad_calls_this_run": 4,
-        "squad_cache_hits_this_run": 0,
-        "squad_cache_size": 288,
+        "squad_cache_hits_this_run": 1,
+        "squad_cache_size": 290,
         "endpoint_calls_this_run": {
             "cricScore": 1,
             "currentMatches": 1,
@@ -38,10 +38,10 @@
             "match_squad": 4
         },
         "max_squad_calls_per_run": 4,
-        "hits_today_reported": 52,
+        "hits_today_reported": 104,
         "hits_limit_reported": 100,
-        "quota_exhausted": false,
-        "api_last_error": null
+        "quota_exhausted": true,
+        "api_last_error": "hits today exceeded hits limit"
     },
     "rules": {
         "standard_t20_only": true,
@@ -66,44 +66,44 @@
         "text_relay_today_t20_rows": 3,
         "text_relay_match_url_rows": 3,
         "text_relay_time_enriched_rows": 3,
-        "final_reports_with_known_time": 11,
-        "final_reports_with_weather": 8,
+        "final_reports_with_known_time": 10,
+        "final_reports_with_weather": 10,
         "current_matches_rows": 25,
         "current_matches_t20_rows": 4,
         "current_matches_today_t20_rows": 0,
-        "cricscore_rows": 251,
-        "cricscore_t20_rows": 141,
+        "cricscore_rows": 268,
+        "cricscore_t20_rows": 139,
         "cricscore_today_t20_rows": 8,
         "cricketdata_rows": 50,
         "cricketdata_t20_rows": 8,
         "cricketdata_today_t20_rows": 0,
-        "merged_candidates": 146,
-        "final_reports": 11
+        "merged_candidates": 144,
+        "final_reports": 10
     },
     "summary": {
-        "today_t20_count": 11,
-        "no_bet_or_high_caution": 0,
-        "wait": 7,
-        "data_clear": 4
+        "today_t20_count": 10,
+        "no_bet_or_high_caution": 2,
+        "wait": 6,
+        "data_clear": 2
     },
     "matches": [
         {
             "teamA": "Hobart Hurricanes",
             "teamB": "Brisbane Heat",
-            "name": "Hobart Hurricanes vs Brisbane Heat,4th Match Bellerive Oval , Hobart",
+            "name": "Hobart Hurricanes vs Brisbane Heat",
             "matchType": "T20",
-            "venue": "Bellerive Oval , Hobart",
-            "dateTimeGMT": "2026-12-17T08:15:00+00:00",
+            "venue": "Bellerive Oval, Hobart",
+            "dateTimeGMT": "2026-12-17T08:15:00",
             "sourceDate": "2026-12-17",
             "matchTimeIST": "2026-12-17T13:45:00+05:30",
             "indiaDate": "2026-12-17",
             "series": "Big Bash League 2026-27",
-            "sourceName": "Cricbuzz via text relay",
-            "supplementalSourceName": null,
+            "sourceName": "CricketData cricScore + match_info",
+            "supplementalSourceName": "Cricbuzz via text relay",
             "sourceMatchUrl": "https://www.cricbuzz.com/live-cricket-scores/167447/hbh-vs-brh-4th-match-big-bash-league-2026-27",
-            "cricketDataMatchId": null,
+            "cricketDataMatchId": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
             "liveScoreText": null,
-            "sourceStatus": "Scheduled",
+            "sourceStatus": "Match starts at Dec 17, 08:15 GMT",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
             "liquidityProxyOnly": true,
@@ -338,12 +338,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -594,16 +594,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-17T19:15:00+11:00",
-                "temperature_c": 16.3,
-                "humidity_pct": 51,
-                "dew_point_c": 6.1,
+                "temperature_c": 16.2,
+                "humidity_pct": 50,
+                "dew_point_c": 5.8,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 12.7,
+                "wind_kmh": 13.0,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "16.3°C | RH 51% | Rain 0% | Wind 12.7 km/h",
+            "weatherText": "16.2°C | RH 50% | Rain 0% | Wind 13.0 km/h",
             "dewRisk": "LOW",
             "tossBias": "51.18% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -617,7 +617,7 @@
             "spinIndex": "UNKNOWN",
             "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.17/match",
             "metricSources": {
-                "fixture": "Cricbuzz via text relay",
+                "fixture": "CricketData cricScore + match_info",
                 "weather": "Open-Meteo match-hour forecast",
                 "tossBias": "Cricsheet venue T20 history (n=133)",
                 "powerplay": "Cricsheet first-innings overs 1-6 (n=133)",
@@ -650,263 +650,11 @@
             "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
             "noBetReasons": [],
             "warnings": [
-                "CRICKETDATA FIXTURE ROW UNAVAILABLE — FALLBACK SOURCE USED",
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
             "badgeClass": "badge-green",
             "strategyText": "Hobart Hurricanes has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
-        },
-        {
-            "teamA": "Brisbane Heat [BRH]",
-            "teamB": "Hobart Hurricanes [HBH]",
-            "name": "Brisbane Heat [BRH] vs Hobart Hurricanes [HBH]",
-            "matchType": "T20",
-            "venue": "Bellerive Oval , Hobart",
-            "dateTimeGMT": "2026-12-17T08:15:00",
-            "sourceDate": "2026-12-17",
-            "matchTimeIST": "2026-12-17T13:45:00+05:30",
-            "indiaDate": "2026-12-17",
-            "series": "Big Bash League 2026-27",
-            "sourceName": "CricketData cricScore",
-            "supplementalSourceName": "Cricbuzz via text relay",
-            "sourceMatchUrl": "https://www.cricbuzz.com/live-cricket-scores/167447/hbh-vs-brh-4th-match-big-bash-league-2026-27",
-            "cricketDataMatchId": "e98dc474-0a03-42c3-b3ad-98d4130a545c",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 17, 08:15 GMT",
-            "marketTier": "PREMIUM COMPETITION",
-            "marketVisibility": "PREMIUM / LIKELY LISTED",
-            "liquidityProxyOnly": true,
-            "premiumMarketProxy": true,
-            "competitiveBalance": {
-                "label": "UNKNOWN",
-                "balanceScore": null,
-                "teamAElo": null,
-                "teamBElo": null,
-                "eloMatchesA": 0,
-                "eloMatchesB": 0,
-                "eloGap": null,
-                "recentWinRateA": null,
-                "recentWinRateB": null,
-                "recentFormGapPct": null,
-                "headToHead": {
-                    "matches": 0,
-                    "teamAWins": 0,
-                    "teamBWins": 0,
-                    "recent": []
-                },
-                "headToHeadGapPct": null,
-                "historicallyStrongerSide": null,
-                "signals": [],
-                "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
-                "officialRanking": "UNKNOWN / NOT CONNECTED",
-                "sourceLimitations": [],
-                "majorTeamAsymmetryProxyUsed": false
-            },
-            "skillGap": "UNKNOWN",
-            "swingScore": 65.7,
-            "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
-            "analysisEngineVersion": 4,
-            "tradeProfile": {
-                "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
-                "dataCompletenessPct": 50,
-                "swingProfile": "CONDITIONAL SWING PROFILE",
-                "swingScore": 65.7,
-                "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
-                "competitiveBalance": {
-                    "label": "UNKNOWN",
-                    "balanceScore": null,
-                    "teamAElo": null,
-                    "teamBElo": null,
-                    "eloMatchesA": 0,
-                    "eloMatchesB": 0,
-                    "eloGap": null,
-                    "recentWinRateA": null,
-                    "recentWinRateB": null,
-                    "recentFormGapPct": null,
-                    "headToHead": {
-                        "matches": 0,
-                        "teamAWins": 0,
-                        "teamBWins": 0,
-                        "recent": []
-                    },
-                    "headToHeadGapPct": null,
-                    "historicallyStrongerSide": null,
-                    "signals": [],
-                    "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
-                    "officialRanking": "UNKNOWN / NOT CONNECTED",
-                    "sourceLimitations": [],
-                    "majorTeamAsymmetryProxyUsed": false
-                },
-                "swingCatalysts": [
-                    "Historically two-way venue: 51.2% chasing wins",
-                    "Middle-overs wicket volatility: 4.17 wickets/match in overs 7-14"
-                ],
-                "swingPenalties": [],
-                "scoreComponents": [
-                    {
-                        "name": "venue_two_way",
-                        "score": 97.6,
-                        "weight": 0.2
-                    },
-                    {
-                        "name": "middle_over_volatility",
-                        "score": 69.5,
-                        "weight": 0.15
-                    },
-                    {
-                        "name": "weather",
-                        "score": 70.0,
-                        "weight": 0.1
-                    },
-                    {
-                        "name": "market_proxy",
-                        "score": 100.0,
-                        "weight": 0.2
-                    }
-                ],
-                "equalProfitTargetRequiresEntryOdds": true,
-                "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
-            },
-            "preMatchSnapshot": null,
-            "standardT20": true,
-            "playingXI": {
-                "status": "NOT CONFIRMED",
-                "teams": {},
-                "source": "No squad data"
-            },
-            "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "No squad data"
-            },
-            "initialAnalysis": {
-                "phase": "INITIAL PRE-TOSS READ",
-                "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 29,
-                "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
-                "edgeTeam": null,
-                "edgeStrength": "DATA LIMITED",
-                "edgeScore": null,
-                "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
-                "conditions": [
-                    "Historical first-innings baseline: 156.7",
-                    "Powerplay baseline: 44.6 runs / 1.48 wickets",
-                    "Two-way venue: 51.2% chasing wins",
-                    "Overs 7-14 wicket pressure: 4.17 wickets/match",
-                    "16th-over baseline: 8.4 runs; wicket in 31.8% of sampled innings",
-                    "Weather: rain 0%, dew LOW"
-                ],
-                "evidence": [],
-                "pendingGates": [
-                    "Toss result and batting/fielding decision",
-                    "Confirmed Playing XI",
-                    "Actual exchange BACK/LAY prices and matched liquidity"
-                ],
-                "tossCheckpoints": [
-                    "Compare the toss decision with the venue chasing/defending bias.",
-                    "Check whether final XI changes strengthen or weaken spin/pace resources.",
-                    "Only calculate equal-profit targets from the actual matched exchange entry price."
-                ],
-                "firstInningsBaseline": 156.73,
-                "powerplayBaseline": 44.61,
-                "powerplayWicketsBaseline": 1.48,
-                "chasingWinPct": 51.18,
-                "middleOversWicketsPerMatch": 4.17,
-                "over16AvgRuns": 8.4,
-                "over16WicketEventPct": 31.82,
-                "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
-                "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
-            },
-            "pendingGates": [
-                "Toss result and batting/fielding decision",
-                "Confirmed Playing XI",
-                "Actual exchange BACK/LAY prices and matched liquidity"
-            ],
-            "formA": {
-                "matches": 0,
-                "wins": 0,
-                "losses": 0,
-                "winRatePct": null,
-                "avgMarginImpact": null,
-                "recent": []
-            },
-            "formB": {
-                "matches": 0,
-                "wins": 0,
-                "losses": 0,
-                "winRatePct": null,
-                "avgMarginImpact": null,
-                "recent": []
-            },
-            "weather": {
-                "status": "OK",
-                "local_time": "2026-12-17T19:15:00+11:00",
-                "temperature_c": 16.3,
-                "humidity_pct": 51,
-                "dew_point_c": 6.1,
-                "rain_probability_pct": 0,
-                "precipitation_mm": 0.0,
-                "wind_kmh": 12.7,
-                "dew_risk": "LOW",
-                "rain_risk": "LOW"
-            },
-            "weatherText": "16.3°C | RH 51% | Rain 0% | Wind 12.7 km/h",
-            "dewRisk": "LOW",
-            "tossBias": "51.18% Chasing Wins",
-            "tossTrend": "Historical venue trend",
-            "ppScoreAvg": "44.61",
-            "ppWicketsAvg": 1.48,
-            "ppRunRate": "Historical first-innings PP",
-            "over16AvgRuns": 8.4,
-            "over16WicketsPerInnings": 0.368,
-            "over16WicketEventPct": 31.82,
-            "over16SampleInnings": 242,
-            "spinIndex": "UNKNOWN",
-            "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.17/match",
-            "metricSources": {
-                "fixture": "CricketData cricScore",
-                "weather": "Open-Meteo match-hour forecast",
-                "tossBias": "Cricsheet venue T20 history (n=133)",
-                "powerplay": "Cricsheet first-innings overs 1-6 (n=133)",
-                "over16": "Cricsheet 16th-over history (n=242)",
-                "spinChoke": "Cricsheet overs 7-14; bowler-style classification 2.54%"
-            },
-            "venueIntel": {
-                "status": "OK",
-                "matches": 133,
-                "venue_confidence": 1.0,
-                "avg_first_innings": 156.73,
-                "powerplay_avg": 44.61,
-                "powerplay_wickets_avg": 1.48,
-                "chasing_win_pct": 51.18,
-                "over16_sample_innings": 242,
-                "over16_avg_runs": 8.4,
-                "over16_wickets_per_innings": 0.368,
-                "over16_wicket_event_pct": 31.82,
-                "mid_overs_7_14_wickets": 554,
-                "mid_overs_7_14_wickets_per_match": 4.17,
-                "spin_classification_pct": 2.54,
-                "spinner_7_14_wickets": null,
-                "spin_wicket_share_pct": null,
-                "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
-            },
-            "midOversWickets": 554,
-            "midOversWicketsPerMatch": 4.17,
-            "spinnerWickets7to14": null,
-            "spinClassificationPct": 2.54,
-            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
-            "noBetReasons": [
-                "LIMITED RECENT T20 DATA FOR Brisbane Heat [BRH]",
-                "LIMITED RECENT T20 DATA FOR Hobart Hurricanes [HBH]"
-            ],
-            "warnings": [
-                "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
-                "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
-            ],
-            "badgeClass": "badge-yellow",
-            "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
         },
         {
             "teamA": "Italy",
@@ -924,7 +672,7 @@
             "sourceMatchUrl": null,
             "cricketDataMatchId": "e56f8d7e-6c8f-4e6b-9b8f-833e840aa750",
             "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 17, 03:15 GMT",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "LOW/UNKNOWN MARKET TIER",
             "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
             "liquidityProxyOnly": true,
@@ -1032,17 +780,468 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2026-12-17T00:31:09.225391+00:00",
+                "matchDate": "2026-12-17",
+                "report": {
+                    "teamA": "Italy",
+                    "teamB": "Kuwait",
+                    "name": "Italy vs Kuwait",
+                    "matchType": "T20",
+                    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+                    "dateTimeGMT": "2026-12-17T03:15:00",
+                    "sourceDate": "2026-12-17",
+                    "matchTimeIST": "2026-12-17T08:45:00+05:30",
+                    "indiaDate": "2026-12-17",
+                    "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "e56f8d7e-6c8f-4e6b-9b8f-833e840aa750",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Dec 17, 03:15 GMT",
+                    "marketTier": "LOW/UNKNOWN MARKET TIER",
+                    "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": false,
+                    "competitiveBalance": {
+                        "label": "BALANCED",
+                        "balanceScore": 97.4,
+                        "teamAElo": 1575.1,
+                        "teamBElo": 1563.1,
+                        "eloMatchesA": 50,
+                        "eloMatchesB": 77,
+                        "eloGap": 12.0,
+                        "recentWinRateA": 40.0,
+                        "recentWinRateB": 40.0,
+                        "recentFormGapPct": 0.0,
+                        "headToHead": {
+                            "matches": 0,
+                            "teamAWins": 0,
+                            "teamBWins": 0,
+                            "recent": []
+                        },
+                        "headToHeadGapPct": null,
+                        "historicallyStrongerSide": null,
+                        "signals": [
+                            "Derived Elo gap 12.0",
+                            "Recent win-rate gap 0.0 percentage points"
+                        ],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "BALANCED",
+                    "swingScore": 60.0,
+                    "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 67,
+                        "swingProfile": "CONDITIONAL SWING PROFILE",
+                        "swingScore": 60.0,
+                        "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                        "competitiveBalance": {
+                            "label": "BALANCED",
+                            "balanceScore": 97.4,
+                            "teamAElo": 1575.1,
+                            "teamBElo": 1563.1,
+                            "eloMatchesA": 50,
+                            "eloMatchesB": 77,
+                            "eloGap": 12.0,
+                            "recentWinRateA": 40.0,
+                            "recentWinRateB": 40.0,
+                            "recentFormGapPct": 0.0,
+                            "headToHead": {
+                                "matches": 0,
+                                "teamAWins": 0,
+                                "teamBWins": 0,
+                                "recent": []
+                            },
+                            "headToHeadGapPct": null,
+                            "historicallyStrongerSide": null,
+                            "signals": [
+                                "Derived Elo gap 12.0",
+                                "Recent win-rate gap 0.0 percentage points"
+                            ],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [
+                            "Historically two-way venue: 48.0% chasing wins",
+                            "Middle-overs wicket volatility: 4.54 wickets/match in overs 7-14"
+                        ],
+                        "swingPenalties": [
+                            "Liquidity/market depth is not verified"
+                        ],
+                        "scoreComponents": [
+                            {
+                                "name": "competitive_balance",
+                                "score": 97.4,
+                                "weight": 0.35
+                            },
+                            {
+                                "name": "venue_two_way",
+                                "score": 96.0,
+                                "weight": 0.2
+                            },
+                            {
+                                "name": "middle_over_volatility",
+                                "score": 75.7,
+                                "weight": 0.15
+                            },
+                            {
+                                "name": "weather",
+                                "score": 70.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 35.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "squadSummary": {
+                        "status": "NO SQUAD DATA",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS WATCHLIST",
+                        "dataConfidencePct": 57,
+                        "initialPrediction": "Pre-toss evidence is broadly balanced; no clear historical side edge.",
+                        "edgeTeam": null,
+                        "edgeStrength": "BALANCED",
+                        "edgeScore": 0.15,
+                        "swingRead": "GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check.",
+                        "conditions": [
+                            "Historical first-innings baseline: 148.2",
+                            "Powerplay baseline: 40.4 runs / 1.67 wickets",
+                            "Two-way venue: 48.0% chasing wins",
+                            "Overs 7-14 wicket pressure: 4.54 wickets/match",
+                            "16th-over baseline: 7.8 runs; wicket in 43.5% of sampled innings",
+                            "Weather: rain 0%, dew LOW"
+                        ],
+                        "evidence": [
+                            "Elo: Italy 1575.1 vs Kuwait 1563.1",
+                            "Recent form: 40.0% vs 40.0% wins"
+                        ],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity",
+                            "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": 148.21,
+                        "powerplayBaseline": 40.35,
+                        "powerplayWicketsBaseline": 1.67,
+                        "chasingWinPct": 48.0,
+                        "middleOversWicketsPerMatch": 4.54,
+                        "over16AvgRuns": 7.76,
+                        "over16WicketEventPct": 43.46,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "NO SQUAD DATA",
+                        "summary": "Pre-toss evidence is broadly balanced; no clear historical side edge. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity",
+                        "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 4,
+                        "losses": 6,
+                        "winRatePct": 40.0,
+                        "avgMarginImpact": -0.13,
+                        "recent": [
+                            {
+                                "date": "2026-02-19",
+                                "winner": "West Indies",
+                                "won": false,
+                                "venue": "Eden Gardens, Kolkata",
+                                "marginType": "runs",
+                                "marginValue": 42.0,
+                                "marginImpact": -0.7
+                            },
+                            {
+                                "date": "2026-02-16",
+                                "winner": "England",
+                                "won": false,
+                                "venue": "Eden Gardens, Kolkata",
+                                "marginType": "runs",
+                                "marginValue": 24.0,
+                                "marginImpact": -0.4
+                            },
+                            {
+                                "date": "2026-02-12",
+                                "winner": "Italy",
+                                "won": true,
+                                "venue": "Wankhede Stadium, Mumbai",
+                                "marginType": "wickets",
+                                "marginValue": 10.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-02-09",
+                                "winner": "Scotland",
+                                "won": false,
+                                "venue": "Eden Gardens, Kolkata",
+                                "marginType": "runs",
+                                "marginValue": 73.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-26",
+                                "winner": "Italy",
+                                "won": true,
+                                "venue": "7he Sevens Stadium, Dubai",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            },
+                            {
+                                "date": "2026-01-25",
+                                "winner": "Ireland",
+                                "won": false,
+                                "venue": "7he Sevens Stadium, Dubai",
+                                "marginType": "runs",
+                                "marginValue": 24.0,
+                                "marginImpact": -0.4
+                            },
+                            {
+                                "date": "2026-01-23",
+                                "winner": "Ireland",
+                                "won": false,
+                                "venue": "7he Sevens Stadium, Dubai",
+                                "marginType": "wickets",
+                                "marginValue": 3.0,
+                                "marginImpact": -0.375
+                            },
+                            {
+                                "date": "2025-07-11",
+                                "winner": "Netherlands",
+                                "won": false,
+                                "venue": "Sportpark Westvliet, Voorburg",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2025-07-09",
+                                "winner": "Italy",
+                                "won": true,
+                                "venue": "Sportpark Westvliet, Voorburg",
+                                "marginType": "runs",
+                                "marginValue": 12.0,
+                                "marginImpact": 0.2
+                            },
+                            {
+                                "date": "2025-07-05",
+                                "winner": "Italy",
+                                "won": true,
+                                "venue": "Sportpark Westvliet, Voorburg",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": 0.875
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 10,
+                        "wins": 4,
+                        "losses": 6,
+                        "winRatePct": 40.0,
+                        "avgMarginImpact": -0.207,
+                        "recent": [
+                            {
+                                "date": "2026-03-01",
+                                "winner": "Kuwait",
+                                "won": true,
+                                "venue": "Mission Road Ground, Mong Kok, Hong Kong",
+                                "marginType": "wickets",
+                                "marginValue": 3.0,
+                                "marginImpact": 0.375
+                            },
+                            {
+                                "date": "2026-02-26",
+                                "winner": "Hong Kong",
+                                "won": false,
+                                "venue": "Mission Road Ground, Mong Kok, Hong Kong",
+                                "marginType": "runs",
+                                "marginValue": 24.0,
+                                "marginImpact": -0.4
+                            },
+                            {
+                                "date": "2026-02-25",
+                                "winner": "Hong Kong",
+                                "won": false,
+                                "venue": "Mission Road Ground, Mong Kok, Hong Kong",
+                                "marginType": "wickets",
+                                "marginValue": 3.0,
+                                "marginImpact": -0.375
+                            },
+                            {
+                                "date": "2025-10-09",
+                                "winner": "Japan",
+                                "won": false,
+                                "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1)",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2025-10-08",
+                                "winner": "Nepal",
+                                "won": false,
+                                "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1)",
+                                "marginType": "runs",
+                                "marginValue": 58.0,
+                                "marginImpact": -0.967
+                            },
+                            {
+                                "date": "2025-09-29",
+                                "winner": "Oman",
+                                "won": false,
+                                "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1)",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2025-04-13",
+                                "winner": "Kuwait",
+                                "won": true,
+                                "venue": "Mission Road Ground, Mong Kok, Hong Kong",
+                                "marginType": "runs",
+                                "marginValue": 3.0,
+                                "marginImpact": 0.05
+                            },
+                            {
+                                "date": "2025-04-12",
+                                "winner": "Kuwait",
+                                "won": true,
+                                "venue": "Mission Road Ground, Mong Kok, Hong Kong",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2025-04-10",
+                                "winner": "Nepal",
+                                "won": false,
+                                "venue": "Mission Road Ground, Mong Kok, Hong Kong",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2025-04-09",
+                                "winner": "Kuwait",
+                                "won": true,
+                                "venue": "Mission Road Ground, Mong Kok, Hong Kong",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            }
+                        ]
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2026-12-17T09:00:00+05:45",
+                        "temperature_c": 11.5,
+                        "humidity_pct": 54,
+                        "dew_point_c": 2.5,
+                        "rain_probability_pct": 0,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 2.3,
+                        "dew_risk": "LOW",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "11.5°C | RH 54% | Rain 0% | Wind 2.3 km/h",
+                    "dewRisk": "LOW",
+                    "tossBias": "48.0% Chasing Wins",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "40.35",
+                    "ppWicketsAvg": 1.67,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": 7.76,
+                    "over16WicketsPerInnings": 0.544,
+                    "over16WicketEventPct": 43.46,
+                    "over16SampleInnings": 237,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.54/match",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue T20 history (n=129)",
+                        "powerplay": "Cricsheet first-innings overs 1-6 (n=129)",
+                        "over16": "Cricsheet 16th-over history (n=237)",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification 0.55%"
+                    },
+                    "venueIntel": {
+                        "status": "OK",
+                        "matches": 129,
+                        "venue_confidence": 1.0,
+                        "avg_first_innings": 148.21,
+                        "powerplay_avg": 40.35,
+                        "powerplay_wickets_avg": 1.67,
+                        "chasing_win_pct": 48.0,
+                        "over16_sample_innings": 237,
+                        "over16_avg_runs": 7.76,
+                        "over16_wickets_per_innings": 0.544,
+                        "over16_wicket_event_pct": 43.46,
+                        "mid_overs_7_14_wickets": 586,
+                        "mid_overs_7_14_wickets_per_match": 4.54,
+                        "spin_classification_pct": 0.55,
+                        "spinner_7_14_wickets": null,
+                        "spin_wicket_share_pct": null,
+                        "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
+                    },
+                    "midOversWickets": 586,
+                    "midOversWicketsPerMatch": 4.54,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": 0.55,
+                    "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
+                    "noBetReasons": [],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-green",
+                    "strategyText": "Pre-toss evidence is broadly balanced; no clear historical side edge. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -1294,16 +1493,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-17T09:00:00+05:45",
-                "temperature_c": 11.5,
+                "temperature_c": 11.4,
                 "humidity_pct": 54,
-                "dew_point_c": 2.5,
+                "dew_point_c": 2.4,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
                 "wind_kmh": 2.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "11.5°C | RH 54% | Rain 0% | Wind 2.3 km/h",
+            "weatherText": "11.4°C | RH 54% | Rain 0% | Wind 2.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "48.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -1347,13 +1546,15 @@
             "midOversWicketsPerMatch": 4.54,
             "spinnerWickets7to14": null,
             "spinClassificationPct": 0.55,
-            "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
-            "noBetReasons": [],
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
+            "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED"
+            ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
-            "badgeClass": "badge-green",
+            "badgeClass": "badge-red",
             "strategyText": "Pre-toss evidence is broadly balanced; no clear historical side edge. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
         },
         {
@@ -1867,16 +2068,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-17T18:30:00+04:00",
-                "temperature_c": 27.5,
+                "temperature_c": 27.2,
                 "humidity_pct": 33,
-                "dew_point_c": 9.8,
+                "dew_point_c": 9.5,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 4.6,
+                "wind_kmh": 4.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "27.5°C | RH 33% | Rain 0% | Wind 4.6 km/h",
+            "weatherText": "27.2°C | RH 33% | Rain 0% | Wind 4.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "54.58% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -1946,19 +2147,19 @@
             "sourceMatchUrl": null,
             "cricketDataMatchId": "7dc3948c-6806-4b8b-b371-244122da4e35",
             "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 17, 03:15 GMT",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "LOW/UNKNOWN MARKET TIER",
             "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
             "liquidityProxyOnly": true,
             "premiumMarketProxy": false,
             "competitiveBalance": {
                 "label": "BALANCED",
-                "balanceScore": 79.4,
-                "teamAElo": 1655.8,
-                "teamBElo": 1593.1,
+                "balanceScore": 79.3,
+                "teamAElo": 1656.6,
+                "teamBElo": 1593.2,
                 "eloMatchesA": 59,
                 "eloMatchesB": 87,
-                "eloGap": 62.7,
+                "eloGap": 63.4,
                 "recentWinRateA": 90.0,
                 "recentWinRateB": 70.0,
                 "recentFormGapPct": 20.0,
@@ -1978,7 +2179,7 @@
                 "headToHeadGapPct": null,
                 "historicallyStrongerSide": "Jersey",
                 "signals": [
-                    "Derived Elo gap 62.7",
+                    "Derived Elo gap 63.4",
                     "Recent win-rate gap 20.0 percentage points"
                 ],
                 "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
@@ -1987,23 +2188,23 @@
                 "majorTeamAsymmetryProxyUsed": false
             },
             "skillGap": "BALANCED",
-            "swingScore": 59.9,
+            "swingScore": 59.8,
             "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
             "analysisEngineVersion": 4,
             "tradeProfile": {
                 "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
                 "dataCompletenessPct": 67,
                 "swingProfile": "CONDITIONAL SWING PROFILE",
-                "swingScore": 59.9,
+                "swingScore": 59.8,
                 "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
                 "competitiveBalance": {
                     "label": "BALANCED",
-                    "balanceScore": 79.4,
-                    "teamAElo": 1655.8,
-                    "teamBElo": 1593.1,
+                    "balanceScore": 79.3,
+                    "teamAElo": 1656.6,
+                    "teamBElo": 1593.2,
                     "eloMatchesA": 59,
                     "eloMatchesB": 87,
-                    "eloGap": 62.7,
+                    "eloGap": 63.4,
                     "recentWinRateA": 90.0,
                     "recentWinRateB": 70.0,
                     "recentFormGapPct": 20.0,
@@ -2023,7 +2224,7 @@
                     "headToHeadGapPct": null,
                     "historicallyStrongerSide": "Jersey",
                     "signals": [
-                        "Derived Elo gap 62.7",
+                        "Derived Elo gap 63.4",
                         "Recent win-rate gap 20.0 percentage points"
                     ],
                     "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
@@ -2041,7 +2242,7 @@
                 "scoreComponents": [
                     {
                         "name": "competitive_balance",
-                        "score": 79.4,
+                        "score": 79.3,
                         "weight": 0.35
                     },
                     {
@@ -2068,17 +2269,482 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2026-12-17T00:31:09.225406+00:00",
+                "matchDate": "2026-12-17",
+                "report": {
+                    "teamA": "Jersey",
+                    "teamB": "Canada",
+                    "name": "Jersey vs Canada",
+                    "matchType": "T20",
+                    "venue": "Mulpani Cricket Ground, Kathmandu",
+                    "dateTimeGMT": "2026-12-17T03:15:00",
+                    "sourceDate": "2026-12-17",
+                    "matchTimeIST": "2026-12-17T08:45:00+05:30",
+                    "indiaDate": "2026-12-17",
+                    "series": "ICC Cricket World Cup Qualifier Play-off 2026",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "7dc3948c-6806-4b8b-b371-244122da4e35",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Dec 17, 03:15 GMT",
+                    "marketTier": "LOW/UNKNOWN MARKET TIER",
+                    "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": false,
+                    "competitiveBalance": {
+                        "label": "BALANCED",
+                        "balanceScore": 79.4,
+                        "teamAElo": 1655.8,
+                        "teamBElo": 1593.1,
+                        "eloMatchesA": 59,
+                        "eloMatchesB": 87,
+                        "eloGap": 62.7,
+                        "recentWinRateA": 90.0,
+                        "recentWinRateB": 70.0,
+                        "recentFormGapPct": 20.0,
+                        "headToHead": {
+                            "matches": 1,
+                            "teamAWins": 0,
+                            "teamBWins": 1,
+                            "recent": [
+                                {
+                                    "date": "2019-10-20",
+                                    "winner": "Canada",
+                                    "marginType": "runs",
+                                    "marginValue": 53.0
+                                }
+                            ]
+                        },
+                        "headToHeadGapPct": null,
+                        "historicallyStrongerSide": "Jersey",
+                        "signals": [
+                            "Derived Elo gap 62.7",
+                            "Recent win-rate gap 20.0 percentage points"
+                        ],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "BALANCED",
+                    "swingScore": 59.9,
+                    "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 67,
+                        "swingProfile": "CONDITIONAL SWING PROFILE",
+                        "swingScore": 59.9,
+                        "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                        "competitiveBalance": {
+                            "label": "BALANCED",
+                            "balanceScore": 79.4,
+                            "teamAElo": 1655.8,
+                            "teamBElo": 1593.1,
+                            "eloMatchesA": 59,
+                            "eloMatchesB": 87,
+                            "eloGap": 62.7,
+                            "recentWinRateA": 90.0,
+                            "recentWinRateB": 70.0,
+                            "recentFormGapPct": 20.0,
+                            "headToHead": {
+                                "matches": 1,
+                                "teamAWins": 0,
+                                "teamBWins": 1,
+                                "recent": [
+                                    {
+                                        "date": "2019-10-20",
+                                        "winner": "Canada",
+                                        "marginType": "runs",
+                                        "marginValue": 53.0
+                                    }
+                                ]
+                            },
+                            "headToHeadGapPct": null,
+                            "historicallyStrongerSide": "Jersey",
+                            "signals": [
+                                "Derived Elo gap 62.7",
+                                "Recent win-rate gap 20.0 percentage points"
+                            ],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [
+                            "Historically two-way venue: 48.1% chasing wins",
+                            "Middle-overs wicket volatility: 4.26 wickets/match in overs 7-14"
+                        ],
+                        "swingPenalties": [
+                            "Liquidity/market depth is not verified"
+                        ],
+                        "scoreComponents": [
+                            {
+                                "name": "competitive_balance",
+                                "score": 79.4,
+                                "weight": 0.35
+                            },
+                            {
+                                "name": "venue_two_way",
+                                "score": 96.3,
+                                "weight": 0.2
+                            },
+                            {
+                                "name": "middle_over_volatility",
+                                "score": 71.0,
+                                "weight": 0.15
+                            },
+                            {
+                                "name": "weather",
+                                "score": 70.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 35.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "squadSummary": {
+                        "status": "NO SQUAD DATA",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS WATCHLIST",
+                        "dataConfidencePct": 57,
+                        "initialPrediction": "Jersey has a moderate edge on the available pre-toss historical evidence.",
+                        "edgeTeam": "Jersey",
+                        "edgeStrength": "MODERATE EDGE",
+                        "edgeScore": 1.78,
+                        "swingRead": "GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check.",
+                        "conditions": [
+                            "Historical first-innings baseline: 141.6",
+                            "Powerplay baseline: 37.9 runs / 1.85 wickets",
+                            "Two-way venue: 48.1% chasing wins",
+                            "Overs 7-14 wicket pressure: 4.26 wickets/match",
+                            "16th-over baseline: 8.6 runs; wicket in 38.0% of sampled innings",
+                            "Weather: rain 0%, dew LOW"
+                        ],
+                        "evidence": [
+                            "Elo: Jersey 1655.8 vs Canada 1593.1",
+                            "Recent form: 90.0% vs 70.0% wins"
+                        ],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity",
+                            "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": 141.63,
+                        "powerplayBaseline": 37.89,
+                        "powerplayWicketsBaseline": 1.85,
+                        "chasingWinPct": 48.15,
+                        "middleOversWicketsPerMatch": 4.26,
+                        "over16AvgRuns": 8.58,
+                        "over16WicketEventPct": 38.0,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "NO SQUAD DATA",
+                        "summary": "Jersey has a moderate edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity",
+                        "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 9,
+                        "losses": 1,
+                        "winRatePct": 90.0,
+                        "avgMarginImpact": 0.491,
+                        "recent": [
+                            {
+                                "date": "2026-05-23",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Happy Valley Ground 2",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            },
+                            {
+                                "date": "2026-05-20",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Happy Valley Ground 2",
+                                "marginType": "runs",
+                                "marginValue": 109.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-05-19",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Happy Valley Ground",
+                                "marginType": "wickets",
+                                "marginValue": 8.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-05-17",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Happy Valley Ground 2",
+                                "marginType": "runs",
+                                "marginValue": 52.0,
+                                "marginImpact": 0.867
+                            },
+                            {
+                                "date": "2026-05-16",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Happy Valley Ground",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2025-07-11",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Sportpark Westvliet, Voorburg",
+                                "marginType": "wickets",
+                                "marginValue": 1.0,
+                                "marginImpact": 0.125
+                            },
+                            {
+                                "date": "2025-07-08",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Sportpark Westvliet, Voorburg",
+                                "marginType": "runs",
+                                "marginValue": 22.0,
+                                "marginImpact": 0.367
+                            },
+                            {
+                                "date": "2025-07-05",
+                                "winner": "Netherlands",
+                                "won": false,
+                                "venue": "Sportpark Westvliet, Voorburg",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": -0.875
+                            },
+                            {
+                                "date": "2025-06-07",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Grainville, St Saviour",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": 0.875
+                            },
+                            {
+                                "date": "2025-06-07",
+                                "winner": "Jersey",
+                                "won": true,
+                                "venue": "Grainville, St Saviour",
+                                "marginType": "runs",
+                                "marginValue": 3.0,
+                                "marginImpact": 0.05
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 10,
+                        "wins": 7,
+                        "losses": 3,
+                        "winRatePct": 70.0,
+                        "avgMarginImpact": 0.398,
+                        "recent": [
+                            {
+                                "date": "2026-02-17",
+                                "winner": "New Zealand",
+                                "won": false,
+                                "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+                                "marginType": "wickets",
+                                "marginValue": 8.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-02-13",
+                                "winner": "United Arab Emirates",
+                                "won": false,
+                                "venue": "Arun Jaitley Stadium, Delhi",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2026-02-09",
+                                "winner": "South Africa",
+                                "won": false,
+                                "venue": "Narendra Modi Stadium, Ahmedabad",
+                                "marginType": "runs",
+                                "marginValue": 57.0,
+                                "marginImpact": -0.95
+                            },
+                            {
+                                "date": "2025-06-21",
+                                "winner": "Canada",
+                                "won": true,
+                                "venue": "Maple Leaf North-West Ground, King City",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": 0.875
+                            },
+                            {
+                                "date": "2025-06-19",
+                                "winner": "Canada",
+                                "won": true,
+                                "venue": "Maple Leaf North-West Ground, King City",
+                                "marginType": "runs",
+                                "marginValue": 42.0,
+                                "marginImpact": 0.7
+                            },
+                            {
+                                "date": "2025-06-18",
+                                "winner": "Canada",
+                                "won": true,
+                                "venue": "Maple Leaf North-West Ground, King City",
+                                "marginType": "wickets",
+                                "marginValue": 10.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2025-06-16",
+                                "winner": "Canada",
+                                "won": true,
+                                "venue": "Maple Leaf North-West Ground, King City",
+                                "marginType": "runs",
+                                "marginValue": 59.0,
+                                "marginImpact": 0.983
+                            },
+                            {
+                                "date": "2025-06-15",
+                                "winner": "Canada",
+                                "won": true,
+                                "venue": "Maple Leaf North-West Ground, King City",
+                                "marginType": "runs",
+                                "marginValue": 110.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2025-06-13",
+                                "winner": "Canada",
+                                "won": true,
+                                "venue": "Maple Leaf North-East Ground, King City",
+                                "marginType": "runs",
+                                "marginValue": 126.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2025-06-12",
+                                "winner": "Canada",
+                                "won": true,
+                                "venue": "Maple Leaf North-East Ground, King City",
+                                "marginType": "runs",
+                                "marginValue": 107.0,
+                                "marginImpact": 1.0
+                            }
+                        ]
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2026-12-17T09:00:00+05:45",
+                        "temperature_c": 12.2,
+                        "humidity_pct": 58,
+                        "dew_point_c": 4.1,
+                        "rain_probability_pct": 0,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 2.4,
+                        "dew_risk": "LOW",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "12.2°C | RH 58% | Rain 0% | Wind 2.4 km/h",
+                    "dewRisk": "LOW",
+                    "tossBias": "48.15% Chasing Wins",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "37.89",
+                    "ppWicketsAvg": 1.85,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": 8.58,
+                    "over16WicketsPerInnings": 0.38,
+                    "over16WicketEventPct": 38.0,
+                    "over16SampleInnings": 50,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.26/match",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue T20 history (n=27)",
+                        "powerplay": "Cricsheet first-innings overs 1-6 (n=27)",
+                        "over16": "Cricsheet 16th-over history (n=50)",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification 0.0%"
+                    },
+                    "venueIntel": {
+                        "status": "OK",
+                        "matches": 27,
+                        "venue_confidence": 1.0,
+                        "avg_first_innings": 141.63,
+                        "powerplay_avg": 37.89,
+                        "powerplay_wickets_avg": 1.85,
+                        "chasing_win_pct": 48.15,
+                        "over16_sample_innings": 50,
+                        "over16_avg_runs": 8.58,
+                        "over16_wickets_per_innings": 0.38,
+                        "over16_wicket_event_pct": 38.0,
+                        "mid_overs_7_14_wickets": 115,
+                        "mid_overs_7_14_wickets_per_match": 4.26,
+                        "spin_classification_pct": 0.0,
+                        "spinner_7_14_wickets": null,
+                        "spin_wicket_share_pct": null,
+                        "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
+                    },
+                    "midOversWickets": 115,
+                    "midOversWicketsPerMatch": 4.26,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": 0.0,
+                    "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
+                    "noBetReasons": [],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-green",
+                    "strategyText": "Jersey has a moderate edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -2087,7 +2753,7 @@
                 "initialPrediction": "Jersey has a moderate edge on the available pre-toss historical evidence.",
                 "edgeTeam": "Jersey",
                 "edgeStrength": "MODERATE EDGE",
-                "edgeScore": 1.78,
+                "edgeScore": 1.79,
                 "swingRead": "GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check.",
                 "conditions": [
                     "Historical first-innings baseline: 141.6",
@@ -2098,7 +2764,7 @@
                     "Weather: rain 0%, dew LOW"
                 ],
                 "evidence": [
-                    "Elo: Jersey 1655.8 vs Canada 1593.1",
+                    "Elo: Jersey 1656.6 vs Canada 1593.2",
                     "Recent form: 90.0% vs 70.0% wins"
                 ],
                 "pendingGates": [
@@ -2331,15 +2997,15 @@
                 "status": "OK",
                 "local_time": "2026-12-17T09:00:00+05:45",
                 "temperature_c": 12.2,
-                "humidity_pct": 58,
-                "dew_point_c": 4.1,
+                "humidity_pct": 60,
+                "dew_point_c": 4.6,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 2.4,
+                "wind_kmh": 2.2,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "12.2°C | RH 58% | Rain 0% | Wind 2.4 km/h",
+            "weatherText": "12.2°C | RH 60% | Rain 0% | Wind 2.2 km/h",
             "dewRisk": "LOW",
             "tossBias": "48.15% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -2383,14 +3049,461 @@
             "midOversWicketsPerMatch": 4.26,
             "spinnerWickets7to14": null,
             "spinClassificationPct": 0.0,
-            "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
-            "noBetReasons": [],
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
+            "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED"
+            ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
-            "badgeClass": "badge-green",
+            "badgeClass": "badge-red",
             "strategyText": "Jersey has a moderate edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+        },
+        {
+            "teamA": "Gambia",
+            "teamB": "Mali",
+            "name": "Gambia vs Mali",
+            "matchType": "T20",
+            "venue": "MRC Cricket Oval, Serrekunda",
+            "dateTimeGMT": "2026-12-17T13:00:00",
+            "sourceDate": "2026-12-17",
+            "matchTimeIST": "2026-12-17T18:30:00+05:30",
+            "indiaDate": "2026-12-17",
+            "series": "Mali tour of Gambia, 2026",
+            "sourceName": "CricketData cricScore + match_info",
+            "supplementalSourceName": "Cricbuzz via text relay",
+            "sourceMatchUrl": "https://www.cricbuzz.com/live-cricket-scores/177931/gm-vs-mali-5th-t20i-mali-tour-of-gambia-2026",
+            "cricketDataMatchId": "80cfa4a0-30b3-4469-bff0-6b2cc9773712",
+            "liveScoreText": null,
+            "sourceStatus": "Match starts at Dec 17, 13:00 GMT",
+            "marketTier": "LOW/UNKNOWN MARKET TIER",
+            "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
+            "liquidityProxyOnly": true,
+            "premiumMarketProxy": false,
+            "competitiveBalance": {
+                "label": "BALANCED",
+                "balanceScore": 89.3,
+                "teamAElo": 1400.7,
+                "teamBElo": 1351.0,
+                "eloMatchesA": 11,
+                "eloMatchesB": 15,
+                "eloGap": 49.7,
+                "recentWinRateA": 10.0,
+                "recentWinRateB": 10.0,
+                "recentFormGapPct": 0.0,
+                "headToHead": {
+                    "matches": 0,
+                    "teamAWins": 0,
+                    "teamBWins": 0,
+                    "recent": []
+                },
+                "headToHeadGapPct": null,
+                "historicallyStrongerSide": "Gambia",
+                "signals": [
+                    "Derived Elo gap 49.7",
+                    "Recent win-rate gap 0.0 percentage points"
+                ],
+                "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                "officialRanking": "UNKNOWN / NOT CONNECTED",
+                "sourceLimitations": [],
+                "majorTeamAsymmetryProxyUsed": false
+            },
+            "skillGap": "BALANCED",
+            "swingScore": 52.2,
+            "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+            "analysisEngineVersion": 4,
+            "tradeProfile": {
+                "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                "dataCompletenessPct": 50,
+                "swingProfile": "CONDITIONAL SWING PROFILE",
+                "swingScore": 52.2,
+                "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                "competitiveBalance": {
+                    "label": "BALANCED",
+                    "balanceScore": 89.3,
+                    "teamAElo": 1400.7,
+                    "teamBElo": 1351.0,
+                    "eloMatchesA": 11,
+                    "eloMatchesB": 15,
+                    "eloGap": 49.7,
+                    "recentWinRateA": 10.0,
+                    "recentWinRateB": 10.0,
+                    "recentFormGapPct": 0.0,
+                    "headToHead": {
+                        "matches": 0,
+                        "teamAWins": 0,
+                        "teamBWins": 0,
+                        "recent": []
+                    },
+                    "headToHeadGapPct": null,
+                    "historicallyStrongerSide": "Gambia",
+                    "signals": [
+                        "Derived Elo gap 49.7",
+                        "Recent win-rate gap 0.0 percentage points"
+                    ],
+                    "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                    "officialRanking": "UNKNOWN / NOT CONNECTED",
+                    "sourceLimitations": [],
+                    "majorTeamAsymmetryProxyUsed": false
+                },
+                "swingCatalysts": [],
+                "swingPenalties": [
+                    "Liquidity/market depth is not verified"
+                ],
+                "scoreComponents": [
+                    {
+                        "name": "competitive_balance",
+                        "score": 89.3,
+                        "weight": 0.35
+                    },
+                    {
+                        "name": "weather",
+                        "score": 70.0,
+                        "weight": 0.1
+                    },
+                    {
+                        "name": "market_proxy",
+                        "score": 35.0,
+                        "weight": 0.2
+                    }
+                ],
+                "equalProfitTargetRequiresEntryOdds": true,
+                "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+            },
+            "preMatchSnapshot": null,
+            "standardT20": true,
+            "playingXI": {
+                "status": "NOT CONFIRMED",
+                "teams": {},
+                "source": "CricketData match_squad"
+            },
+            "squadSummary": {
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Gambia": {
+                        "players": 14,
+                        "knownBowlingStyles": 4,
+                        "spinOptions": 0,
+                        "paceOptions": 4,
+                        "roleCounts": {
+                            "batters": 6,
+                            "allRounders": 1,
+                            "bowlers": 2,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Mali": {
+                        "players": 13,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 9,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
+            },
+            "initialAnalysis": {
+                "phase": "INITIAL PRE-TOSS READ",
+                "preTossStatus": "PRE-TOSS DATA LIMITED",
+                "dataConfidencePct": 57,
+                "initialPrediction": "Pre-toss evidence is broadly balanced; no clear historical side edge.",
+                "edgeTeam": null,
+                "edgeStrength": "BALANCED",
+                "edgeScore": 0.62,
+                "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
+                "conditions": [
+                    "Weather: rain 0%, dew LOW"
+                ],
+                "evidence": [
+                    "Elo: Gambia 1400.7 vs Mali 1351.0",
+                    "Recent form: 10.0% vs 10.0% wins"
+                ],
+                "pendingGates": [
+                    "Toss result and batting/fielding decision",
+                    "Confirmed Playing XI",
+                    "Actual exchange BACK/LAY prices and matched liquidity",
+                    "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+                ],
+                "tossCheckpoints": [
+                    "Compare the toss decision with the venue chasing/defending bias.",
+                    "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                    "Only calculate equal-profit targets from the actual matched exchange entry price."
+                ],
+                "firstInningsBaseline": null,
+                "powerplayBaseline": null,
+                "powerplayWicketsBaseline": null,
+                "chasingWinPct": null,
+                "middleOversWicketsPerMatch": null,
+                "over16AvgRuns": null,
+                "over16WicketEventPct": null,
+                "spinWicketSharePct": null,
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                "summary": "Pre-toss evidence is broadly balanced; no clear historical side edge. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+            },
+            "pendingGates": [
+                "Toss result and batting/fielding decision",
+                "Confirmed Playing XI",
+                "Actual exchange BACK/LAY prices and matched liquidity",
+                "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+            ],
+            "formA": {
+                "matches": 10,
+                "wins": 1,
+                "losses": 9,
+                "winRatePct": 10.0,
+                "avgMarginImpact": -0.786,
+                "recent": [
+                    {
+                        "date": "2024-10-24",
+                        "winner": "Mozambique",
+                        "won": false,
+                        "venue": "Ruaraka Sports Club Ground, Nairobi",
+                        "marginType": "wickets",
+                        "marginValue": 6.0,
+                        "marginImpact": -0.75
+                    },
+                    {
+                        "date": "2024-10-23",
+                        "winner": "Zimbabwe",
+                        "won": false,
+                        "venue": "Ruaraka Sports Club Ground, Nairobi",
+                        "marginType": "runs",
+                        "marginValue": 290.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2024-10-22",
+                        "winner": "Kenya",
+                        "won": false,
+                        "venue": "Gymkhana Club Ground, Nairobi",
+                        "marginType": "runs",
+                        "marginValue": 129.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2022-12-09",
+                        "winner": "Gambia",
+                        "won": true,
+                        "venue": "Integrated Polytechnic Regional Centre",
+                        "marginType": "runs",
+                        "marginValue": 11.0,
+                        "marginImpact": 0.183
+                    },
+                    {
+                        "date": "2022-12-08",
+                        "winner": "Ghana",
+                        "won": false,
+                        "venue": "Gahanga International Cricket Stadium. Rwanda",
+                        "marginType": "runs",
+                        "marginValue": 138.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2022-12-08",
+                        "winner": "Mozambique",
+                        "won": false,
+                        "venue": "Integrated Polytechnic Regional Centre",
+                        "marginType": "runs",
+                        "marginValue": 40.0,
+                        "marginImpact": -0.667
+                    },
+                    {
+                        "date": "2022-12-06",
+                        "winner": "Tanzania",
+                        "won": false,
+                        "venue": "Gahanga International Cricket Stadium. Rwanda",
+                        "marginType": "wickets",
+                        "marginValue": 10.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2022-12-06",
+                        "winner": "Sierra Leone",
+                        "won": false,
+                        "venue": "Integrated Polytechnic Regional Centre",
+                        "marginType": "wickets",
+                        "marginValue": 8.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2022-12-01",
+                        "winner": "Eswatini",
+                        "won": false,
+                        "venue": "Integrated Polytechnic Regional Centre",
+                        "marginType": "wickets",
+                        "marginValue": 5.0,
+                        "marginImpact": -0.625
+                    },
+                    {
+                        "date": "2018-04-21",
+                        "winner": "Sierra Leone",
+                        "won": false,
+                        "venue": "Tafawa Balewa Square Cricket Oval",
+                        "marginType": "wickets",
+                        "marginValue": 8.0,
+                        "marginImpact": -1.0
+                    }
+                ]
+            },
+            "formB": {
+                "matches": 10,
+                "wins": 1,
+                "losses": 9,
+                "winRatePct": 10.0,
+                "avgMarginImpact": -0.775,
+                "recent": [
+                    {
+                        "date": "2026-05-30",
+                        "winner": "Sierra Leone",
+                        "won": false,
+                        "venue": "Botswana Cricket Association Oval 1, Gaborone",
+                        "marginType": "wickets",
+                        "marginValue": 6.0,
+                        "marginImpact": -0.75
+                    },
+                    {
+                        "date": "2026-05-29",
+                        "winner": "Cameroon",
+                        "won": false,
+                        "venue": "Botswana Cricket Association Oval 1, Gaborone",
+                        "marginType": "runs",
+                        "marginValue": 90.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2026-05-26",
+                        "winner": "Rwanda",
+                        "won": false,
+                        "venue": "Botswana Cricket Association Oval 2, Gaborone",
+                        "marginType": "wickets",
+                        "marginValue": 8.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2026-05-25",
+                        "winner": "Mali",
+                        "won": true,
+                        "venue": "Botswana Cricket Association Oval 2, Gaborone",
+                        "marginType": "wickets",
+                        "marginValue": 6.0,
+                        "marginImpact": 0.75
+                    },
+                    {
+                        "date": "2026-05-24",
+                        "winner": "Botswana",
+                        "won": false,
+                        "venue": "Botswana Cricket Association Oval 1, Gaborone",
+                        "marginType": "wickets",
+                        "marginValue": 10.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2026-05-23",
+                        "winner": "Kenya",
+                        "won": false,
+                        "venue": "Botswana Cricket Association Oval 2, Gaborone",
+                        "marginType": "runs",
+                        "marginValue": 172.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2024-09-26",
+                        "winner": "Ghana",
+                        "won": false,
+                        "venue": "Gymkhana Club Ground, Dar-es-Salaam",
+                        "marginType": "wickets",
+                        "marginValue": 10.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2024-09-25",
+                        "winner": "Lesotho",
+                        "won": false,
+                        "venue": "Gymkhana Club Ground, Dar-es-Salaam",
+                        "marginType": "runs",
+                        "marginValue": 112.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2024-09-24",
+                        "winner": "Malawi",
+                        "won": false,
+                        "venue": "University of Dar-es-Salaam Ground",
+                        "marginType": "wickets",
+                        "marginValue": 9.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2024-09-22",
+                        "winner": "Cameroon",
+                        "won": false,
+                        "venue": "Gymkhana Club Ground, Dar-es-Salaam",
+                        "marginType": "wickets",
+                        "marginValue": 6.0,
+                        "marginImpact": -0.75
+                    }
+                ]
+            },
+            "weather": {
+                "status": "OK",
+                "local_time": "2026-12-17T13:00:00+00:00",
+                "temperature_c": 32.1,
+                "humidity_pct": 16,
+                "dew_point_c": 3.0,
+                "rain_probability_pct": 0,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 16.3,
+                "dew_risk": "LOW",
+                "rain_risk": "LOW"
+            },
+            "weatherText": "32.1°C | RH 16% | Rain 0% | Wind 16.3 km/h",
+            "dewRisk": "LOW",
+            "tossBias": "UNKNOWN",
+            "tossTrend": "Historical venue trend",
+            "ppScoreAvg": "UNKNOWN",
+            "ppWicketsAvg": null,
+            "ppRunRate": "Historical first-innings PP",
+            "over16AvgRuns": null,
+            "over16WicketsPerInnings": null,
+            "over16WicketEventPct": null,
+            "over16SampleInnings": null,
+            "spinIndex": "UNKNOWN",
+            "spinNote": "UNKNOWN",
+            "metricSources": {
+                "fixture": "CricketData cricScore + match_info",
+                "weather": "Open-Meteo match-hour forecast",
+                "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
+                "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
+                "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
+                "spinChoke": "Cricsheet overs 7-14; bowler-style classification UNKNOWN"
+            },
+            "venueIntel": {
+                "status": "NO DATA / UNKNOWN VENUE",
+                "matches": 0,
+                "venue_confidence": 0.778
+            },
+            "midOversWickets": null,
+            "midOversWicketsPerMatch": null,
+            "spinnerWickets7to14": null,
+            "spinClassificationPct": null,
+            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
+            "noBetReasons": [
+                "NO DATA / UNKNOWN VENUE"
+            ],
+            "warnings": [
+                "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+            ],
+            "badgeClass": "badge-yellow",
+            "strategyText": "Pre-toss evidence is broadly balanced; no clear historical side edge. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
         },
         {
             "teamA": "Dubai Capitals [DC]",
@@ -2510,12 +3623,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -2582,16 +3695,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-17T18:30:00+04:00",
-                "temperature_c": 27.5,
+                "temperature_c": 27.2,
                 "humidity_pct": 33,
-                "dew_point_c": 9.8,
+                "dew_point_c": 9.5,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 4.6,
+                "wind_kmh": 4.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "27.5°C | RH 33% | Rain 0% | Wind 4.6 km/h",
+            "weatherText": "27.2°C | RH 33% | Rain 0% | Wind 4.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "54.58% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -2648,22 +3761,22 @@
             "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
         },
         {
-            "teamA": "Gambia [GAM]",
-            "teamB": "Mali [ML]",
-            "name": "Gambia [GAM] vs Mali [ML]",
+            "teamA": "Uttara Raptors",
+            "teamB": "Kerala Kathakali Kings XI",
+            "name": "Uttara Raptors vs Kerala Kathakali Kings XI",
             "matchType": "T20",
-            "venue": "5th T20I MRC Cricket Oval , Serrekunda",
-            "dateTimeGMT": "2026-12-17T13:00:00",
+            "venue": "Acharya Stadium, Bengaluru",
+            "dateTimeGMT": "2026-12-17T09:30:00",
             "sourceDate": "2026-12-17",
-            "matchTimeIST": "2026-12-17T18:30:00+05:30",
+            "matchTimeIST": "2026-12-17T15:00:00+05:30",
             "indiaDate": "2026-12-17",
-            "series": "Mali tour of Gambia, 2026",
-            "sourceName": "CricketData cricScore",
-            "supplementalSourceName": "Cricbuzz via text relay",
-            "sourceMatchUrl": "https://www.cricbuzz.com/live-cricket-scores/177931/gm-vs-mali-5th-t20i-mali-tour-of-gambia-2026",
-            "cricketDataMatchId": "80cfa4a0-30b3-4469-bff0-6b2cc9773712",
+            "series": "Indian Softball Cricket League 2026",
+            "sourceName": "CricketData cricScore + match_info",
+            "supplementalSourceName": null,
+            "sourceMatchUrl": null,
+            "cricketDataMatchId": "4534b09e-f89e-4a1f-bb26-693c99f37760",
             "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 17, 13:00 GMT",
+            "sourceStatus": "Match starts at Dec 17, 09:30 GMT",
             "marketTier": "LOW/UNKNOWN MARKET TIER",
             "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
             "liquidityProxyOnly": true,
@@ -2752,17 +3865,44 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Kerala Kathakali Kings Xi": {
+                        "players": 15,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Uttara Raptors": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 14,
+                "dataConfidencePct": 29,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
@@ -2791,7 +3931,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -2818,17 +3958,17 @@
             },
             "weather": {
                 "status": "OK",
-                "local_time": "2026-12-17T13:00:00+00:00",
-                "temperature_c": 31.5,
-                "humidity_pct": 16,
-                "dew_point_c": 3.0,
+                "local_time": "2026-12-17T15:00:00+05:30",
+                "temperature_c": 29.2,
+                "humidity_pct": 27,
+                "dew_point_c": 8.0,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 15.7,
+                "wind_kmh": 9.7,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "31.5°C | RH 16% | Rain 0% | Wind 15.7 km/h",
+            "weatherText": "29.2°C | RH 27% | Rain 0% | Wind 9.7 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -2842,7 +3982,7 @@
             "spinIndex": "UNKNOWN",
             "spinNote": "UNKNOWN",
             "metricSources": {
-                "fixture": "CricketData cricScore",
+                "fixture": "CricketData cricScore + match_info",
                 "weather": "Open-Meteo match-hour forecast",
                 "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
                 "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
@@ -2852,7 +3992,7 @@
             "venueIntel": {
                 "status": "NO DATA / UNKNOWN VENUE",
                 "matches": 0,
-                "venue_confidence": 0.667
+                "venue_confidence": 0.846
             },
             "midOversWickets": null,
             "midOversWicketsPerMatch": null,
@@ -2861,8 +4001,259 @@
             "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
             "noBetReasons": [
                 "NO DATA / UNKNOWN VENUE",
-                "LIMITED RECENT T20 DATA FOR Gambia [GAM]",
-                "LIMITED RECENT T20 DATA FOR Mali [ML]"
+                "LIMITED RECENT T20 DATA FOR Uttara Raptors",
+                "LIMITED RECENT T20 DATA FOR Kerala Kathakali Kings XI"
+            ],
+            "warnings": [
+                "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+            ],
+            "badgeClass": "badge-yellow",
+            "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+        },
+        {
+            "teamA": "Mumbai Royals",
+            "teamB": "Chhattisgarh Cheetahs",
+            "name": "Mumbai Royals vs Chhattisgarh Cheetahs",
+            "matchType": "T20",
+            "venue": "Acharya Stadium, Bengaluru",
+            "dateTimeGMT": "2026-12-17T11:30:00",
+            "sourceDate": "2026-12-17",
+            "matchTimeIST": "2026-12-17T17:00:00+05:30",
+            "indiaDate": "2026-12-17",
+            "series": "Indian Softball Cricket League 2026",
+            "sourceName": "CricketData cricScore + match_info",
+            "supplementalSourceName": null,
+            "sourceMatchUrl": null,
+            "cricketDataMatchId": "e63659c8-69a9-43f5-b240-34ea9c2cf997",
+            "liveScoreText": null,
+            "sourceStatus": "Match starts at Dec 17, 11:30 GMT",
+            "marketTier": "LOW/UNKNOWN MARKET TIER",
+            "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
+            "liquidityProxyOnly": true,
+            "premiumMarketProxy": false,
+            "competitiveBalance": {
+                "label": "UNKNOWN",
+                "balanceScore": null,
+                "teamAElo": null,
+                "teamBElo": null,
+                "eloMatchesA": 0,
+                "eloMatchesB": 0,
+                "eloGap": null,
+                "recentWinRateA": null,
+                "recentWinRateB": null,
+                "recentFormGapPct": null,
+                "headToHead": {
+                    "matches": 0,
+                    "teamAWins": 0,
+                    "teamBWins": 0,
+                    "recent": []
+                },
+                "headToHeadGapPct": null,
+                "historicallyStrongerSide": null,
+                "signals": [],
+                "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                "officialRanking": "UNKNOWN / NOT CONNECTED",
+                "sourceLimitations": [],
+                "majorTeamAsymmetryProxyUsed": false
+            },
+            "skillGap": "UNKNOWN",
+            "swingScore": 27.3,
+            "strategyLabel": "INSUFFICIENT DATA",
+            "analysisEngineVersion": 4,
+            "tradeProfile": {
+                "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                "dataCompletenessPct": 17,
+                "swingProfile": "INSUFFICIENT PRE-MATCH DATA",
+                "swingScore": 27.3,
+                "strategyLabel": "INSUFFICIENT DATA",
+                "competitiveBalance": {
+                    "label": "UNKNOWN",
+                    "balanceScore": null,
+                    "teamAElo": null,
+                    "teamBElo": null,
+                    "eloMatchesA": 0,
+                    "eloMatchesB": 0,
+                    "eloGap": null,
+                    "recentWinRateA": null,
+                    "recentWinRateB": null,
+                    "recentFormGapPct": null,
+                    "headToHead": {
+                        "matches": 0,
+                        "teamAWins": 0,
+                        "teamBWins": 0,
+                        "recent": []
+                    },
+                    "headToHeadGapPct": null,
+                    "historicallyStrongerSide": null,
+                    "signals": [],
+                    "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                    "officialRanking": "UNKNOWN / NOT CONNECTED",
+                    "sourceLimitations": [],
+                    "majorTeamAsymmetryProxyUsed": false
+                },
+                "swingCatalysts": [],
+                "swingPenalties": [
+                    "Liquidity/market depth is not verified"
+                ],
+                "scoreComponents": [
+                    {
+                        "name": "weather",
+                        "score": 70.0,
+                        "weight": 0.1
+                    },
+                    {
+                        "name": "market_proxy",
+                        "score": 35.0,
+                        "weight": 0.2
+                    }
+                ],
+                "equalProfitTargetRequiresEntryOdds": true,
+                "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+            },
+            "preMatchSnapshot": null,
+            "standardT20": true,
+            "playingXI": {
+                "status": "NOT CONFIRMED",
+                "teams": {},
+                "source": "CricketData match_squad"
+            },
+            "squadSummary": {
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Chhattisgarh Cheetahs": {
+                        "players": 22,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Mumbai Royals": {
+                        "players": 15,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
+            },
+            "initialAnalysis": {
+                "phase": "INITIAL PRE-TOSS READ",
+                "preTossStatus": "PRE-TOSS DATA LIMITED",
+                "dataConfidencePct": 29,
+                "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
+                "edgeTeam": null,
+                "edgeStrength": "DATA LIMITED",
+                "edgeScore": null,
+                "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
+                "conditions": [
+                    "Weather: rain 0%, dew LOW"
+                ],
+                "evidence": [],
+                "pendingGates": [
+                    "Toss result and batting/fielding decision",
+                    "Confirmed Playing XI",
+                    "Actual exchange BACK/LAY prices and matched liquidity",
+                    "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+                ],
+                "tossCheckpoints": [
+                    "Compare the toss decision with the venue chasing/defending bias.",
+                    "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                    "Only calculate equal-profit targets from the actual matched exchange entry price."
+                ],
+                "firstInningsBaseline": null,
+                "powerplayBaseline": null,
+                "powerplayWicketsBaseline": null,
+                "chasingWinPct": null,
+                "middleOversWicketsPerMatch": null,
+                "over16AvgRuns": null,
+                "over16WicketEventPct": null,
+                "spinWicketSharePct": null,
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+            },
+            "pendingGates": [
+                "Toss result and batting/fielding decision",
+                "Confirmed Playing XI",
+                "Actual exchange BACK/LAY prices and matched liquidity",
+                "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
+            ],
+            "formA": {
+                "matches": 0,
+                "wins": 0,
+                "losses": 0,
+                "winRatePct": null,
+                "avgMarginImpact": null,
+                "recent": []
+            },
+            "formB": {
+                "matches": 0,
+                "wins": 0,
+                "losses": 0,
+                "winRatePct": null,
+                "avgMarginImpact": null,
+                "recent": []
+            },
+            "weather": {
+                "status": "OK",
+                "local_time": "2026-12-17T17:00:00+05:30",
+                "temperature_c": 27.1,
+                "humidity_pct": 33,
+                "dew_point_c": 9.5,
+                "rain_probability_pct": 0,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 9.2,
+                "dew_risk": "LOW",
+                "rain_risk": "LOW"
+            },
+            "weatherText": "27.1°C | RH 33% | Rain 0% | Wind 9.2 km/h",
+            "dewRisk": "LOW",
+            "tossBias": "UNKNOWN",
+            "tossTrend": "Historical venue trend",
+            "ppScoreAvg": "UNKNOWN",
+            "ppWicketsAvg": null,
+            "ppRunRate": "Historical first-innings PP",
+            "over16AvgRuns": null,
+            "over16WicketsPerInnings": null,
+            "over16WicketEventPct": null,
+            "over16SampleInnings": null,
+            "spinIndex": "UNKNOWN",
+            "spinNote": "UNKNOWN",
+            "metricSources": {
+                "fixture": "CricketData cricScore + match_info",
+                "weather": "Open-Meteo match-hour forecast",
+                "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
+                "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
+                "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
+                "spinChoke": "Cricsheet overs 7-14; bowler-style classification UNKNOWN"
+            },
+            "venueIntel": {
+                "status": "NO DATA / UNKNOWN VENUE",
+                "matches": 0,
+                "venue_confidence": 0.846
+            },
+            "midOversWickets": null,
+            "midOversWicketsPerMatch": null,
+            "spinnerWickets7to14": null,
+            "spinClassificationPct": null,
+            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
+            "noBetReasons": [
+                "NO DATA / UNKNOWN VENUE",
+                "LIMITED RECENT T20 DATA FOR Mumbai Royals",
+                "LIMITED RECENT T20 DATA FOR Chhattisgarh Cheetahs"
             ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
@@ -3069,6 +4460,15 @@
                     },
                     {
                         "date": "2022-12-08",
+                        "winner": "Ghana",
+                        "won": false,
+                        "venue": "Gahanga International Cricket Stadium. Rwanda",
+                        "marginType": "runs",
+                        "marginValue": 138.0,
+                        "marginImpact": -1.0
+                    },
+                    {
+                        "date": "2022-12-08",
                         "winner": "Mozambique",
                         "won": false,
                         "venue": "Integrated Polytechnic Regional Centre",
@@ -3077,12 +4477,12 @@
                         "marginImpact": -0.667
                     },
                     {
-                        "date": "2022-12-08",
-                        "winner": "Ghana",
+                        "date": "2022-12-06",
+                        "winner": "Tanzania",
                         "won": false,
                         "venue": "Gahanga International Cricket Stadium. Rwanda",
-                        "marginType": "runs",
-                        "marginValue": 138.0,
+                        "marginType": "wickets",
+                        "marginValue": 10.0,
                         "marginImpact": -1.0
                     },
                     {
@@ -3092,15 +4492,6 @@
                         "venue": "Integrated Polytechnic Regional Centre",
                         "marginType": "wickets",
                         "marginValue": 8.0,
-                        "marginImpact": -1.0
-                    },
-                    {
-                        "date": "2022-12-06",
-                        "winner": "Tanzania",
-                        "won": false,
-                        "venue": "Gahanga International Cricket Stadium. Rwanda",
-                        "marginType": "wickets",
-                        "marginValue": 10.0,
                         "marginImpact": -1.0
                     },
                     {
@@ -3134,16 +4525,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-17T13:00:00+00:00",
-                "temperature_c": 31.5,
+                "temperature_c": 32.1,
                 "humidity_pct": 16,
                 "dew_point_c": 3.0,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 15.7,
+                "wind_kmh": 16.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "31.5°C | RH 16% | Rain 0% | Wind 15.7 km/h",
+            "weatherText": "32.1°C | RH 16% | Rain 0% | Wind 16.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -3187,460 +4578,17 @@
             "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
         },
         {
-            "teamA": "Kerala Kathakali Kings Xi",
-            "teamB": "Uttara Raptors",
-            "name": "Kerala Kathakali Kings Xi vs Uttara Raptors",
+            "teamA": "Vidarbha Kesari",
+            "teamB": "Kadhamba Kings Goa",
+            "name": "Vidarbha Kesari vs Kadhamba Kings Goa",
             "matchType": "T20",
-            "venue": "UNKNOWN VENUE",
-            "dateTimeGMT": "2026-12-17T09:30:00",
-            "sourceDate": null,
-            "matchTimeIST": "2026-12-17T15:00:00+05:30",
-            "indiaDate": "2026-12-17",
-            "series": "Indian Softball Cricket League 2026",
-            "sourceName": "CricketData cricScore",
-            "supplementalSourceName": null,
-            "sourceMatchUrl": null,
-            "cricketDataMatchId": "4534b09e-f89e-4a1f-bb26-693c99f37760",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 17, 09:30 GMT",
-            "marketTier": "LOW/UNKNOWN MARKET TIER",
-            "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
-            "liquidityProxyOnly": true,
-            "premiumMarketProxy": false,
-            "competitiveBalance": {
-                "label": "UNKNOWN",
-                "balanceScore": null,
-                "teamAElo": null,
-                "teamBElo": null,
-                "eloMatchesA": 0,
-                "eloMatchesB": 0,
-                "eloGap": null,
-                "recentWinRateA": null,
-                "recentWinRateB": null,
-                "recentFormGapPct": null,
-                "headToHead": {
-                    "matches": 0,
-                    "teamAWins": 0,
-                    "teamBWins": 0,
-                    "recent": []
-                },
-                "headToHeadGapPct": null,
-                "historicallyStrongerSide": null,
-                "signals": [],
-                "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
-                "officialRanking": "UNKNOWN / NOT CONNECTED",
-                "sourceLimitations": [],
-                "majorTeamAsymmetryProxyUsed": false
-            },
-            "skillGap": "UNKNOWN",
-            "swingScore": 17.5,
-            "strategyLabel": "INSUFFICIENT DATA",
-            "analysisEngineVersion": 4,
-            "tradeProfile": {
-                "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
-                "dataCompletenessPct": 0,
-                "swingProfile": "INSUFFICIENT PRE-MATCH DATA",
-                "swingScore": 17.5,
-                "strategyLabel": "INSUFFICIENT DATA",
-                "competitiveBalance": {
-                    "label": "UNKNOWN",
-                    "balanceScore": null,
-                    "teamAElo": null,
-                    "teamBElo": null,
-                    "eloMatchesA": 0,
-                    "eloMatchesB": 0,
-                    "eloGap": null,
-                    "recentWinRateA": null,
-                    "recentWinRateB": null,
-                    "recentFormGapPct": null,
-                    "headToHead": {
-                        "matches": 0,
-                        "teamAWins": 0,
-                        "teamBWins": 0,
-                        "recent": []
-                    },
-                    "headToHeadGapPct": null,
-                    "historicallyStrongerSide": null,
-                    "signals": [],
-                    "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
-                    "officialRanking": "UNKNOWN / NOT CONNECTED",
-                    "sourceLimitations": [],
-                    "majorTeamAsymmetryProxyUsed": false
-                },
-                "swingCatalysts": [],
-                "swingPenalties": [
-                    "Liquidity/market depth is not verified"
-                ],
-                "scoreComponents": [
-                    {
-                        "name": "market_proxy",
-                        "score": 35.0,
-                        "weight": 0.2
-                    }
-                ],
-                "equalProfitTargetRequiresEntryOdds": true,
-                "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
-            },
-            "preMatchSnapshot": null,
-            "standardT20": true,
-            "playingXI": {
-                "status": "NOT CONFIRMED",
-                "teams": {},
-                "source": "CricketData match_squad"
-            },
-            "squadSummary": {
-                "status": "SQUAD AVAILABLE — XI PENDING",
-                "teams": {
-                    "Kerala Kathakali Kings Xi": {
-                        "players": 15,
-                        "knownBowlingStyles": 0,
-                        "spinOptions": 0,
-                        "paceOptions": 0,
-                        "roleCounts": {
-                            "batters": 0,
-                            "allRounders": 0,
-                            "bowlers": 0,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    },
-                    "Uttara Raptors": {
-                        "players": 14,
-                        "knownBowlingStyles": 0,
-                        "spinOptions": 0,
-                        "paceOptions": 0,
-                        "roleCounts": {
-                            "batters": 0,
-                            "allRounders": 0,
-                            "bowlers": 0,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    }
-                },
-                "source": "CricketData match_squad"
-            },
-            "initialAnalysis": {
-                "phase": "INITIAL PRE-TOSS READ",
-                "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 14,
-                "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
-                "edgeTeam": null,
-                "edgeStrength": "DATA LIMITED",
-                "edgeScore": null,
-                "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
-                "conditions": [],
-                "evidence": [],
-                "pendingGates": [
-                    "Toss result and batting/fielding decision",
-                    "Confirmed Playing XI",
-                    "Actual exchange BACK/LAY prices and matched liquidity",
-                    "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
-                ],
-                "tossCheckpoints": [
-                    "Compare the toss decision with the venue chasing/defending bias.",
-                    "Check whether final XI changes strengthen or weaken spin/pace resources.",
-                    "Only calculate equal-profit targets from the actual matched exchange entry price."
-                ],
-                "firstInningsBaseline": null,
-                "powerplayBaseline": null,
-                "powerplayWicketsBaseline": null,
-                "chasingWinPct": null,
-                "middleOversWicketsPerMatch": null,
-                "over16AvgRuns": null,
-                "over16WicketEventPct": null,
-                "spinWicketSharePct": null,
-                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
-                "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
-            },
-            "pendingGates": [
-                "Toss result and batting/fielding decision",
-                "Confirmed Playing XI",
-                "Actual exchange BACK/LAY prices and matched liquidity",
-                "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
-            ],
-            "formA": {
-                "matches": 0,
-                "wins": 0,
-                "losses": 0,
-                "winRatePct": null,
-                "avgMarginImpact": null,
-                "recent": []
-            },
-            "formB": {
-                "matches": 0,
-                "wins": 0,
-                "losses": 0,
-                "winRatePct": null,
-                "avgMarginImpact": null,
-                "recent": []
-            },
-            "weather": {
-                "status": "UNKNOWN",
-                "reason": "No usable venue"
-            },
-            "weatherText": "NO DATA",
-            "dewRisk": "UNKNOWN",
-            "tossBias": "UNKNOWN",
-            "tossTrend": "Historical venue trend",
-            "ppScoreAvg": "UNKNOWN",
-            "ppWicketsAvg": null,
-            "ppRunRate": "Historical first-innings PP",
-            "over16AvgRuns": null,
-            "over16WicketsPerInnings": null,
-            "over16WicketEventPct": null,
-            "over16SampleInnings": null,
-            "spinIndex": "UNKNOWN",
-            "spinNote": "UNKNOWN",
-            "metricSources": {
-                "fixture": "CricketData cricScore",
-                "weather": "Open-Meteo unavailable/UNKNOWN",
-                "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
-                "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
-                "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
-                "spinChoke": "Cricsheet overs 7-14; bowler-style classification UNKNOWN"
-            },
-            "venueIntel": {
-                "status": "NO DATA / UNKNOWN VENUE"
-            },
-            "midOversWickets": null,
-            "midOversWicketsPerMatch": null,
-            "spinnerWickets7to14": null,
-            "spinClassificationPct": null,
-            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
-            "noBetReasons": [
-                "NO DATA / UNKNOWN VENUE",
-                "WEATHER DATA UNKNOWN",
-                "LIMITED RECENT T20 DATA FOR Kerala Kathakali Kings Xi",
-                "LIMITED RECENT T20 DATA FOR Uttara Raptors"
-            ],
-            "warnings": [
-                "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
-                "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
-            ],
-            "badgeClass": "badge-yellow",
-            "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
-        },
-        {
-            "teamA": "Chhattisgarh Cheetahs",
-            "teamB": "Mumbai Royals",
-            "name": "Chhattisgarh Cheetahs vs Mumbai Royals",
-            "matchType": "T20",
-            "venue": "UNKNOWN VENUE",
-            "dateTimeGMT": "2026-12-17T11:30:00",
-            "sourceDate": null,
-            "matchTimeIST": "2026-12-17T17:00:00+05:30",
-            "indiaDate": "2026-12-17",
-            "series": "Indian Softball Cricket League 2026",
-            "sourceName": "CricketData cricScore",
-            "supplementalSourceName": null,
-            "sourceMatchUrl": null,
-            "cricketDataMatchId": "e63659c8-69a9-43f5-b240-34ea9c2cf997",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 17, 11:30 GMT",
-            "marketTier": "LOW/UNKNOWN MARKET TIER",
-            "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
-            "liquidityProxyOnly": true,
-            "premiumMarketProxy": false,
-            "competitiveBalance": {
-                "label": "UNKNOWN",
-                "balanceScore": null,
-                "teamAElo": null,
-                "teamBElo": null,
-                "eloMatchesA": 0,
-                "eloMatchesB": 0,
-                "eloGap": null,
-                "recentWinRateA": null,
-                "recentWinRateB": null,
-                "recentFormGapPct": null,
-                "headToHead": {
-                    "matches": 0,
-                    "teamAWins": 0,
-                    "teamBWins": 0,
-                    "recent": []
-                },
-                "headToHeadGapPct": null,
-                "historicallyStrongerSide": null,
-                "signals": [],
-                "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
-                "officialRanking": "UNKNOWN / NOT CONNECTED",
-                "sourceLimitations": [],
-                "majorTeamAsymmetryProxyUsed": false
-            },
-            "skillGap": "UNKNOWN",
-            "swingScore": 17.5,
-            "strategyLabel": "INSUFFICIENT DATA",
-            "analysisEngineVersion": 4,
-            "tradeProfile": {
-                "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
-                "dataCompletenessPct": 0,
-                "swingProfile": "INSUFFICIENT PRE-MATCH DATA",
-                "swingScore": 17.5,
-                "strategyLabel": "INSUFFICIENT DATA",
-                "competitiveBalance": {
-                    "label": "UNKNOWN",
-                    "balanceScore": null,
-                    "teamAElo": null,
-                    "teamBElo": null,
-                    "eloMatchesA": 0,
-                    "eloMatchesB": 0,
-                    "eloGap": null,
-                    "recentWinRateA": null,
-                    "recentWinRateB": null,
-                    "recentFormGapPct": null,
-                    "headToHead": {
-                        "matches": 0,
-                        "teamAWins": 0,
-                        "teamBWins": 0,
-                        "recent": []
-                    },
-                    "headToHeadGapPct": null,
-                    "historicallyStrongerSide": null,
-                    "signals": [],
-                    "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
-                    "officialRanking": "UNKNOWN / NOT CONNECTED",
-                    "sourceLimitations": [],
-                    "majorTeamAsymmetryProxyUsed": false
-                },
-                "swingCatalysts": [],
-                "swingPenalties": [
-                    "Liquidity/market depth is not verified"
-                ],
-                "scoreComponents": [
-                    {
-                        "name": "market_proxy",
-                        "score": 35.0,
-                        "weight": 0.2
-                    }
-                ],
-                "equalProfitTargetRequiresEntryOdds": true,
-                "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
-            },
-            "preMatchSnapshot": null,
-            "standardT20": true,
-            "playingXI": {
-                "status": "NOT CONFIRMED",
-                "teams": {},
-                "source": "No squad data"
-            },
-            "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "No squad data"
-            },
-            "initialAnalysis": {
-                "phase": "INITIAL PRE-TOSS READ",
-                "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 0,
-                "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
-                "edgeTeam": null,
-                "edgeStrength": "DATA LIMITED",
-                "edgeScore": null,
-                "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
-                "conditions": [],
-                "evidence": [],
-                "pendingGates": [
-                    "Toss result and batting/fielding decision",
-                    "Confirmed Playing XI",
-                    "Actual exchange BACK/LAY prices and matched liquidity",
-                    "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
-                ],
-                "tossCheckpoints": [
-                    "Compare the toss decision with the venue chasing/defending bias.",
-                    "Check whether final XI changes strengthen or weaken spin/pace resources.",
-                    "Only calculate equal-profit targets from the actual matched exchange entry price."
-                ],
-                "firstInningsBaseline": null,
-                "powerplayBaseline": null,
-                "powerplayWicketsBaseline": null,
-                "chasingWinPct": null,
-                "middleOversWicketsPerMatch": null,
-                "over16AvgRuns": null,
-                "over16WicketEventPct": null,
-                "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
-                "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
-            },
-            "pendingGates": [
-                "Toss result and batting/fielding decision",
-                "Confirmed Playing XI",
-                "Actual exchange BACK/LAY prices and matched liquidity",
-                "Market depth is unverified; LOW/UNKNOWN tier is only a competition proxy"
-            ],
-            "formA": {
-                "matches": 0,
-                "wins": 0,
-                "losses": 0,
-                "winRatePct": null,
-                "avgMarginImpact": null,
-                "recent": []
-            },
-            "formB": {
-                "matches": 0,
-                "wins": 0,
-                "losses": 0,
-                "winRatePct": null,
-                "avgMarginImpact": null,
-                "recent": []
-            },
-            "weather": {
-                "status": "UNKNOWN",
-                "reason": "No usable venue"
-            },
-            "weatherText": "NO DATA",
-            "dewRisk": "UNKNOWN",
-            "tossBias": "UNKNOWN",
-            "tossTrend": "Historical venue trend",
-            "ppScoreAvg": "UNKNOWN",
-            "ppWicketsAvg": null,
-            "ppRunRate": "Historical first-innings PP",
-            "over16AvgRuns": null,
-            "over16WicketsPerInnings": null,
-            "over16WicketEventPct": null,
-            "over16SampleInnings": null,
-            "spinIndex": "UNKNOWN",
-            "spinNote": "UNKNOWN",
-            "metricSources": {
-                "fixture": "CricketData cricScore",
-                "weather": "Open-Meteo unavailable/UNKNOWN",
-                "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
-                "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
-                "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
-                "spinChoke": "Cricsheet overs 7-14; bowler-style classification UNKNOWN"
-            },
-            "venueIntel": {
-                "status": "NO DATA / UNKNOWN VENUE"
-            },
-            "midOversWickets": null,
-            "midOversWicketsPerMatch": null,
-            "spinnerWickets7to14": null,
-            "spinClassificationPct": null,
-            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
-            "noBetReasons": [
-                "NO DATA / UNKNOWN VENUE",
-                "WEATHER DATA UNKNOWN",
-                "LIMITED RECENT T20 DATA FOR Chhattisgarh Cheetahs",
-                "LIMITED RECENT T20 DATA FOR Mumbai Royals"
-            ],
-            "warnings": [
-                "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
-                "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
-            ],
-            "badgeClass": "badge-yellow",
-            "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
-        },
-        {
-            "teamA": "Kadhamba Kings Goa",
-            "teamB": "Vidarbha Kesari",
-            "name": "Kadhamba Kings Goa vs Vidarbha Kesari",
-            "matchType": "T20",
-            "venue": "UNKNOWN VENUE",
+            "venue": "Acharya Stadium, Bengaluru",
             "dateTimeGMT": "2026-12-17T13:30:00",
-            "sourceDate": null,
+            "sourceDate": "2026-12-17",
             "matchTimeIST": "2026-12-17T19:00:00+05:30",
             "indiaDate": "2026-12-17",
             "series": "Indian Softball Cricket League 2026",
-            "sourceName": "CricketData cricScore",
+            "sourceName": "CricketData cricScore + match_info",
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "a0110d19-9500-40f7-a11d-8e4f6caee9a1",
@@ -3676,14 +4624,14 @@
                 "majorTeamAsymmetryProxyUsed": false
             },
             "skillGap": "UNKNOWN",
-            "swingScore": 17.5,
+            "swingScore": 27.3,
             "strategyLabel": "INSUFFICIENT DATA",
             "analysisEngineVersion": 4,
             "tradeProfile": {
                 "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
-                "dataCompletenessPct": 0,
+                "dataCompletenessPct": 17,
                 "swingProfile": "INSUFFICIENT PRE-MATCH DATA",
-                "swingScore": 17.5,
+                "swingScore": 27.3,
                 "strategyLabel": "INSUFFICIENT DATA",
                 "competitiveBalance": {
                     "label": "UNKNOWN",
@@ -3716,6 +4664,11 @@
                 ],
                 "scoreComponents": [
                     {
+                        "name": "weather",
+                        "score": 70.0,
+                        "weight": 0.1
+                    },
+                    {
                         "name": "market_proxy",
                         "score": 35.0,
                         "weight": 0.2
@@ -3729,23 +4682,25 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 0,
+                "dataConfidencePct": 14,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
-                "conditions": [],
+                "conditions": [
+                    "Weather: rain 0%, dew LOW"
+                ],
                 "evidence": [],
                 "pendingGates": [
                     "Toss result and batting/fielding decision",
@@ -3792,11 +4747,19 @@
                 "recent": []
             },
             "weather": {
-                "status": "UNKNOWN",
-                "reason": "No usable venue"
+                "status": "OK",
+                "local_time": "2026-12-17T19:00:00+05:30",
+                "temperature_c": 24.8,
+                "humidity_pct": 42,
+                "dew_point_c": 11.2,
+                "rain_probability_pct": 0,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 8.7,
+                "dew_risk": "LOW",
+                "rain_risk": "LOW"
             },
-            "weatherText": "NO DATA",
-            "dewRisk": "UNKNOWN",
+            "weatherText": "24.8°C | RH 42% | Rain 0% | Wind 8.7 km/h",
+            "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
             "ppScoreAvg": "UNKNOWN",
@@ -3809,15 +4772,17 @@
             "spinIndex": "UNKNOWN",
             "spinNote": "UNKNOWN",
             "metricSources": {
-                "fixture": "CricketData cricScore",
-                "weather": "Open-Meteo unavailable/UNKNOWN",
+                "fixture": "CricketData cricScore + match_info",
+                "weather": "Open-Meteo match-hour forecast",
                 "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
                 "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
                 "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
                 "spinChoke": "Cricsheet overs 7-14; bowler-style classification UNKNOWN"
             },
             "venueIntel": {
-                "status": "NO DATA / UNKNOWN VENUE"
+                "status": "NO DATA / UNKNOWN VENUE",
+                "matches": 0,
+                "venue_confidence": 0.846
             },
             "midOversWickets": null,
             "midOversWicketsPerMatch": null,
@@ -3826,9 +4791,8 @@
             "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
             "noBetReasons": [
                 "NO DATA / UNKNOWN VENUE",
-                "WEATHER DATA UNKNOWN",
-                "LIMITED RECENT T20 DATA FOR Kadhamba Kings Goa",
-                "LIMITED RECENT T20 DATA FOR Vidarbha Kesari"
+                "LIMITED RECENT T20 DATA FOR Vidarbha Kesari",
+                "LIMITED RECENT T20 DATA FOR Kadhamba Kings Goa"
             ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",

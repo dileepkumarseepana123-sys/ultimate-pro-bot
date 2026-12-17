@@ -21510,18 +21510,18 @@
     }
   },
   "e98dc474-0a03-42c3-b3ad-98d4130a545c": {
-    "cachedAt": "2026-12-17T00:30:52.968634+00:00",
+    "cachedAt": "2026-12-17T06:26:00.110720+00:00",
     "payload": {
       "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
       "data": [],
       "status": "success",
       "info": {
-        "hitsToday": 42,
+        "hitsToday": 74,
         "hitsUsed": 10,
         "hitsLimit": 100,
         "credits": 0,
-        "server": 6,
-        "queryTime": 25.2348,
+        "server": 1,
+        "queryTime": 11.8981,
         "s": 0,
         "cache": 0
       }
@@ -21727,6 +21727,494 @@
         "credits": 0,
         "server": 15,
         "queryTime": 29.0156,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "e63659c8-69a9-43f5-b240-34ea9c2cf997": {
+    "cachedAt": "2026-12-17T06:26:04.752772+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Chhattisgarh Cheetahs",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "19cf79d0-bb71-42d8-978a-16708aff75be",
+              "name": "M Ganesh Rao",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "8dde5df0-4d49-49fe-9761-24ae36c2141e",
+              "name": "Nilesh Kumar Mishra",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "a218bf91-1eaf-4ee5-99b6-3695072ea04a",
+              "name": "Rohit Bajaj",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "c6f3fb09-5be0-444e-950a-695099d89e66",
+              "name": "Gopi Patel",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "90706a51-ae10-4556-822c-74460ce2f4ed",
+              "name": "Nagesh Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "afdd2473-5fd5-4304-966e-766f95378be9",
+              "name": "Lokesh Kumar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "96d182ff-ed4b-4478-a878-8548eedee621",
+              "name": "Neeraj Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9de44f00-bc78-4311-b3a5-8e52dfb9139c",
+              "name": "Ishu Verma",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "859c475f-b7d3-4c29-b5a3-93cb41d51d03",
+              "name": "Ali Hussain",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9262860a-b30a-4da2-a3c5-95263a9465c3",
+              "name": "Nihal Sarthi",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5da421dc-ff37-4cb1-b4ea-970f3f64b279",
+              "name": "Rajesh Kumar Pandit",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "263cfa01-4219-47c8-ac1b-98a8c07f08bf",
+              "name": "Abhishek Yadav",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "dde3bc34-da07-47f0-be52-9f900b8e9819",
+              "name": "Raghuveer Baghel",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "6ea01368-d76a-49b0-b520-a166f6a8bd84",
+              "name": "Balchand Rajwade",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "dd4a0a0b-3b2e-4b43-91b1-c6acb5a703fe",
+              "name": "Charanjeet Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "8a7e4128-8502-41e1-9fa5-c794af0c146a",
+              "name": "Roshan Sonu",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "d1aa236d-b958-4007-8c31-c7ee660dba76",
+              "name": "Jagdish Tandon",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "403da56a-5a40-4e65-9cd4-d587f38a376b",
+              "name": "Faiz Siddiqui",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "662aa798-bd8d-4609-bac6-e2a053686143",
+              "name": "Somen Majumdar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "b72da42c-c966-41b9-ad9e-eb9770a88043",
+              "name": "Karthik S Pillai",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "937d443c-9306-4ff8-9869-f0bb97c1959b",
+              "name": "Kaushal Verma",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "962afde8-7609-4225-8a33-fae9ac4c6d7d",
+              "name": "Jayant Jagat",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        },
+        {
+          "teamName": "Mumbai Royals",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "cf8503bf-30c1-42d9-b618-0b36365a9da1",
+              "name": "Arjun Vasita",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f72936b3-3633-4a92-81e6-28c6e9f9aeff",
+              "name": "Dhananjay Naik",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f0e38a9c-638c-42da-86ce-5071423d8d28",
+              "name": "Karan Dhule",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "ef7f1627-1ff1-427d-b2b9-6d9aa29654e0",
+              "name": "Rohit Patil",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2990cb4f-8d87-4a21-bea3-997859f3e767",
+              "name": "Ajinkya Beloshe",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "feb34ee4-032d-4592-ba0b-a5275bba505a",
+              "name": "Amit Patil",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4e8743a5-cac3-431e-8e4c-afbafd4ad520",
+              "name": "Pranav Bhoir",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "032ac0e0-8c87-4248-90e4-bceb3cd3b4c3",
+              "name": "Prem Bhoir",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "25c0616b-bbc5-42a1-9a1d-c2f28a3d0780",
+              "name": "Anwar Ali",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "d7425df3-055f-4d1c-94df-dbdaff234855",
+              "name": "Krishna Satpute",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2f94c4a7-5f0b-4d08-ba88-e023a53b2887",
+              "name": "Sameer Shaikh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "34ba5f16-6817-4bbe-ad90-e0b6e81545bc",
+              "name": "Sohail Shaikh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "03ae047e-661c-4b69-b626-e38906ea5849",
+              "name": "Mukesh Gaikar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "373b84b1-ddcd-42e7-ae4d-f06482122b27",
+              "name": "Maniratnam Surya",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "e2a07781-7cf9-4a4b-b3f9-f338e35357d7",
+              "name": "Amey Agashe",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 84,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 4,
+        "queryTime": 20.5282,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "80cfa4a0-30b3-4469-bff0-6b2cc9773712": {
+    "cachedAt": "2026-12-17T06:26:06.365254+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Gambia",
+          "shortname": "GAM",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "a1cc3601-a430-4def-86b5-134dd85c75a0",
+              "name": "Muhammed Manga",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "d7364881-0d86-4a54-9d84-16cad34bd639",
+              "name": "Muhammed Barrow",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "0c1a167b-ddec-4a7e-b046-416bce665a81",
+              "name": "Alieu Gibba",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "bf4b9e05-b718-43ec-b911-41a9acf8961a",
+              "name": "Modou Bojang",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f401db4d-b0cb-473b-8784-478ea510e7b4",
+              "name": "Michael Demba",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "22277056-a8d8-4e5c-a22c-484daef1499f",
+              "name": "David Demba",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9d5e015f-2a1a-4057-bf1f-71f36ad8bf8f",
+              "name": "Baboucarr Jaye",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "6dde4b61-a848-48ac-9aad-8dd5d3389e18",
+              "name": "Abubacarr Kuyateh",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2fc6e02f-62cc-4be4-b518-8f0407070719",
+              "name": "Malang Touray",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "d0a7c388-69d1-4e05-a1a0-a57cb3037a0b",
+              "name": "Mustapha Suwareh",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "0b05fbe4-70a5-4834-9159-d71b954b31df",
+              "name": "Ismaila Tamba",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "e3e152e2-a2c0-403b-8c84-dfabcde51295",
+              "name": "Musa Jobarteh",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "dc7963ad-34f9-4b0a-b526-ebbb4a05b7f5",
+              "name": "Pa Assan Faye",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "cdbffd15-2198-4b05-a86d-f688ef390851",
+              "name": "Frank Campbell",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "Gambia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        },
+        {
+          "teamName": "Mali",
+          "shortname": "ML",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "e87aa6a1-0268-423b-9d07-33d7a82c1b0a",
+              "name": "Vamshi Reddy",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f858fd8d-303e-4339-8c02-3ae3995e3cd4",
+              "name": "Mohamed Coulibaly",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "0cd0d1c3-5f17-4d36-b2c5-502833d5155b",
+              "name": "Lassina Berthe",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f7c3e38d-e753-43a4-9db6-57b90e07a61d",
+              "name": "Moustapha Diakite",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2b6b98b9-6dfb-4bb9-8aef-70724c28a1e4",
+              "name": "Lamissa Sanogo",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2b788904-5e6c-4652-ae7a-8afc8c64f1c2",
+              "name": "Shetty Shailesh",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5a455295-dd94-4839-86e8-8fdcef659a0c",
+              "name": "Sekou Diaby",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "a3a531b4-e146-4bf2-8215-b0febbbd5a8b",
+              "name": "Sanze Kamate",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "eb489268-678e-4917-b02d-c819232fca38",
+              "name": "Theodore Macalou",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "72a5be55-a945-4c48-b8bb-c99f7b2c24fe",
+              "name": "Akshaykumar Prajapati",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "398ff655-a376-4cdf-b11c-c9c20dc88ca5",
+              "name": "Babjee Botcha",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "16a32845-822f-4132-88de-dc77326d14f8",
+              "name": "Zakaria Makadji",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "15a6c1c5-ccfc-40d2-9044-f6ee7cbfbbb2",
+              "name": "Cheick Keita",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Mali",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 94,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 8,
+        "queryTime": 46.5444,
         "s": 0,
         "cache": 0
       }
