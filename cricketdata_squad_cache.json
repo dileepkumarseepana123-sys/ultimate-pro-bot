@@ -22726,18 +22726,18 @@
     }
   },
   "3ea967bb-e850-4e54-a8c7-8cd654e3af1d": {
-    "cachedAt": "2026-12-20T19:27:58.943053+00:00",
+    "cachedAt": "2026-12-21T06:01:27.085257+00:00",
     "payload": {
       "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
       "data": [],
       "status": "success",
       "info": {
-        "hitsToday": 42,
+        "hitsToday": 74,
         "hitsUsed": 10,
         "hitsLimit": 100,
         "credits": 0,
-        "server": 12,
-        "queryTime": 12.7357,
+        "server": 9,
+        "queryTime": 12.3021,
         "s": 0,
         "cache": 0
       }
@@ -22756,6 +22756,42 @@
         "credits": 0,
         "server": 1,
         "queryTime": 17.7742,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "900e2e65-ac60-4d50-bbbb-719af33f1e9b": {
+    "cachedAt": "2026-12-21T06:01:29.554511+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 84,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 15,
+        "queryTime": 12.4065,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "df58766b-0f94-436b-8e56-fd1e82ad19be": {
+    "cachedAt": "2026-12-21T06:01:29.958410+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 94,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 11,
+        "queryTime": 12.079,
         "s": 0,
         "cache": 0
       }
