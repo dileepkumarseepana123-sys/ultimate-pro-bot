@@ -318123,7 +318123,7 @@
         }
     },
     "mp malwa royals|south zone pdc|2026-12-23": {
-        "capturedAt": "2026-12-23T06:23:28.071803+00:00",
+        "capturedAt": "2026-12-23T14:12:08.120298+00:00",
         "matchDate": "2026-12-23",
         "report": {
             "teamA": "South Zone Pdc",
@@ -318230,17 +318230,44 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "No squad data"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "No squad data"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Mp Malwa Royals": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Pondicherry Pitchers": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 14,
+                "dataConfidencePct": 29,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
@@ -318269,7 +318296,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -318297,16 +318324,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-23T21:00:00+05:30",
-                "temperature_c": 20.9,
-                "humidity_pct": 64,
-                "dew_point_c": 14.0,
+                "temperature_c": 21.1,
+                "humidity_pct": 62,
+                "dew_point_c": 13.5,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 9.7,
+                "wind_kmh": 10.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "20.9°C | RH 64% | Rain 0% | Wind 9.7 km/h",
+            "weatherText": "21.1°C | RH 62% | Rain 0% | Wind 10.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -318351,7 +318378,7 @@
         }
     },
     "thailand|uzbekistan 1st t20i terdthai cricket ground bangkok|2026-12-23": {
-        "capturedAt": "2026-12-23T06:23:28.071813+00:00",
+        "capturedAt": "2026-12-23T14:12:08.120321+00:00",
         "matchDate": "2026-12-23",
         "report": {
             "teamA": "Thailand",
