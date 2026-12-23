@@ -23141,18 +23141,524 @@
     }
   },
   "3d5b1a9a-e75e-4492-8950-cfe97cca0d08": {
-    "cachedAt": "2026-12-22T20:59:24.219526+00:00",
+    "cachedAt": "2026-12-23T06:23:20.666795+00:00",
     "payload": {
       "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
       "data": [],
       "status": "success",
       "info": {
-        "hitsToday": 22,
+        "hitsToday": 44,
         "hitsUsed": 10,
         "hitsLimit": 100,
         "credits": 0,
-        "server": 15,
-        "queryTime": 28.0204,
+        "server": 4,
+        "queryTime": 12.3784,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "605227a9-48b3-452f-ac33-0d0ef1c7df89": {
+    "cachedAt": "2026-12-23T06:23:23.521519+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Jharkhand Vanguard",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "8e85f141-5b01-4326-aaba-0c71147529b5",
+              "name": "Sudeep Paswan",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "dac70256-6a7d-4369-ae44-1ae2e42ea59d",
+              "name": "Krishn Kumar Dubey",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "db66dbbf-0ead-45b0-a153-1ec9184f46fc",
+              "name": "Sonu Kumar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f9590e50-9e23-4122-9427-229182bd58d9",
+              "name": "Vivek Khalkho",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "53b0343f-7560-4894-9a31-24a99a9e545f",
+              "name": "Deepak Toppo",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "178fb7eb-18a9-49b3-ac7d-24c6662f34eb",
+              "name": "Chandan Kumar Mukhi",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4a6e032c-e828-4e0c-9c30-2c8206265b64",
+              "name": "Rohit Kumar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "42594373-5a26-49f3-8b57-4c70ba708012",
+              "name": "Md Dastageer Ansari",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9edcbab2-3e45-478f-b7ae-4d03111cf85c",
+              "name": "Vineet Kumar Tanti",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "6ea14697-36c2-4eed-a184-8888c3960c55",
+              "name": "Rahul Nath Sahi",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "581965b6-b178-43ec-b683-b2b43653d57a",
+              "name": "Panchanand Kumar Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "d391d5b8-e4b4-4717-b6b4-b733bef347f7",
+              "name": "Pramod Tuddu",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "38fb0a44-8671-4ff7-af7d-c738cced0d09",
+              "name": "Tushar Karan",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f6c50aaf-5dc7-4350-811d-eaf8280b16f8",
+              "name": "Sandeep Kumar Yadav",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        },
+        {
+          "teamName": "Mp Malwa Royals",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "723540e0-aa31-4b5a-b3ec-068de258f9ac",
+              "name": "Saket Lanjeewar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "1cb6bc88-2b8b-4454-ad8d-0a22e942667f",
+              "name": "Ayaz Anwar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "cb25cb22-c704-456c-a80e-0c79184ebb86",
+              "name": "Rakshak Tyagi",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "02fed77a-3c02-4d36-981e-36730785ca93",
+              "name": "Rahul Choungad",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "1daf8265-4356-47c9-a50f-4fa9c1caa868",
+              "name": "Rahul Nirmal",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "e4125122-9c20-4e65-82ed-4fc0f7af84e7",
+              "name": "Ajay Parmar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "cff5510d-bfac-4f21-ba0c-686bfa620408",
+              "name": "Jitendra Kumar Jaiswal",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "12f2b274-e968-4877-a424-6a9e3b8d218f",
+              "name": "Akash Mishra Ankit Yoddha",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "ec8dc3e2-559b-492b-9cfb-732eb0c492dd",
+              "name": "Shubham Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "04612638-efb4-4792-9628-7dfddd0bbb50",
+              "name": "Mohammad Farhan Khan",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "feb67c33-0539-44e5-b4f5-7ea38ea230a3",
+              "name": "Wasif Ahmed Shah",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2e85df8b-a134-492b-8174-dca80d1df8f0",
+              "name": "Mahendra Kanare",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9214b451-9f86-4bc3-96e3-e80d6d42b161",
+              "name": "Himanshu Tailor",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "242dfdab-4e3f-40e3-980f-ea5f8101c095",
+              "name": "Shubham Patel",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 54,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 2,
+        "queryTime": 16.7268,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "4de9bd38-692c-4f33-b899-95c241c64b40": {
+    "cachedAt": "2026-12-23T06:23:24.926645+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Punjab Golden Fighters",
+          "players": [
+            {
+              "id": "210ba8a3-8bfc-4ec5-9ef0-041daea2c2b8",
+              "name": "Balwinder Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "31870410-69c1-4a4d-9df2-04df556b34c3",
+              "name": "Ravinder Kumar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "adf193c0-be2d-4b0c-a6a9-15426bef04b7",
+              "name": "Shivam Kohara Kumar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4fe4ef32-e235-460a-b976-1cad0bb0fe7e",
+              "name": "Suraj Singla",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "20724e2b-b2e2-414b-9e5a-4759760b9042",
+              "name": "Davinder Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "c5dce51a-b7e1-4b69-b0d4-5318a8ec58f3",
+              "name": "Sahil Sharma",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "76cb8587-90a2-4f74-b86b-54256b5fd008",
+              "name": "Abdur Rehman",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5fd3549d-665a-4d95-bd15-54d6946248c9",
+              "name": "Sandeep Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4511b1fc-1142-4649-a3bf-7142438ed06b",
+              "name": "Feeroj Khan",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4f42b095-b509-4165-8393-76d68de5ec90",
+              "name": "Pardeep lehal kalan Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "6e0eb47c-1dde-443b-8a77-9ba62f7ff5d9",
+              "name": "Rohit Kalsi",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "8e7543cd-f377-4c01-becd-b29721d6dbe8",
+              "name": "Gurjot Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "dd62287c-238e-4900-a58e-c0c4d1cdec71",
+              "name": "Mohit Singh",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "40802b19-dab6-4075-b31f-fe675da2b5da",
+              "name": "Ajay Sharma",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 64,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 8,
+        "queryTime": 17.4018,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "024fe0cf-9684-4fdd-a644-6233a9495522": {
+    "cachedAt": "2026-12-23T06:23:26.066100+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Coral Strikers Lakshadweep",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "cf2f2bc6-86b4-4096-9cc3-0207bd659069",
+              "name": "Sayyid Afzal",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "fc8499f1-0b15-4f6b-b65f-0365e13c3d24",
+              "name": "Salman",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "42aaa703-9aff-4140-bea4-063bef9e3c76",
+              "name": "Ali Akbar",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9d586571-d21c-4701-af6f-130d59d9d3a8",
+              "name": "Mohammad Athab",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "7fb532ed-9c88-4029-844f-14fe9a1ad535",
+              "name": "Sayyid Mohammed Junaid",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "b4801182-32c5-4c06-b7e8-1b0d916835e2",
+              "name": "Mohammed irshad",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9de3c9ec-74fa-4b92-a608-2ca32ab40d6e",
+              "name": "Naseem Sha",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "038cebfe-1f4e-4a1e-bf49-36c3408930a2",
+              "name": "Adnan",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "8f991f0a-88b5-4e78-aec9-7649b9a8b49c",
+              "name": "Mohammed Madani",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "67d895a4-316a-4ae6-9124-843a4c425f6b",
+              "name": "Sayyid Mohammed Moinudheen",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "95141d26-45c5-4151-a28f-857facc2805c",
+              "name": "Mohammad Sahil",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2a6fa660-c516-4444-8301-aee72a0c2a7a",
+              "name": "Shamzeer Ali",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5e3f7850-5229-43c2-9aaf-b17a72e5aa13",
+              "name": "Mohammed Shambheel",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f3405c08-1d75-49b9-be5f-e1743251f8ad",
+              "name": "Mohammed Shuaib",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        },
+        {
+          "teamName": "Hima Hawks North East",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "46a6df24-f0a9-4ee8-b3b2-006756e3dbea",
+              "name": "Ayan Khan",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "7ead4404-765a-48ef-b488-039bdcfe20e0",
+              "name": "Bishnu Mahato",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "77803525-04b6-4df3-8f69-0ebf98ee923d",
+              "name": "Subrata Sinha",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9e00ed9b-30b9-49ab-a5cc-0ffc0abe26c4",
+              "name": "Sagar Debbarma",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "42c6f612-99c9-4c85-aab7-236d1e4a61f9",
+              "name": "Krishna Thapa",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "1af01165-771a-498f-9b30-3dab80a41a35",
+              "name": "Anuj Chhetri",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "3bce8c54-b38c-4de5-9c59-4039a759c05b",
+              "name": "Mahammad Wahid",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "40bb3075-a8a6-47b9-bfc8-64a221423129",
+              "name": "Samir Shah",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "6659e85a-3835-4a2e-8689-a37d5737a317",
+              "name": "Srimanta Saikia",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2d8655a2-8c27-4c11-b398-a5afd446b506",
+              "name": "S M Sohail Ahmed",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "352a88b5-a1b9-4293-988e-a746b1233c28",
+              "name": "Omprakash Mahanta",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "1ecdd99c-b1aa-40bf-ab57-b95981006cf5",
+              "name": "Priyottam Das",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "3629c7c5-7a2b-4bf8-8e8e-d157b9d92703",
+              "name": "Rohit Rai",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4c755957-c0ce-448d-b3fb-f8d102a44123",
+              "name": "Basant Chetri",
+              "country": "India",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 74,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 12,
+        "queryTime": 16.6271,
         "s": 0,
         "cache": 0
       }
