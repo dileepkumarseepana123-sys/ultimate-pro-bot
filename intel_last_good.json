@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-23T20:51:03.530407+00:00",
+    "last_updated": "2026-12-24T06:32:57.205626+00:00",
     "scanner_status": {
         "state": "OK",
         "stale": false,
@@ -23,22 +23,22 @@
         "current_matches_calls_this_run": 1,
         "match_list_calls_this_run": 2,
         "match_info_calls_this_run": 8,
-        "match_info_cache_hits_this_run": 89,
-        "match_info_enriched_rows": 97,
-        "match_info_cache_size": 1111,
+        "match_info_cache_hits_this_run": 94,
+        "match_info_enriched_rows": 102,
+        "match_info_cache_size": 1119,
         "max_match_info_lookups_per_run": 8,
-        "squad_calls_this_run": 1,
+        "squad_calls_this_run": 4,
         "squad_cache_hits_this_run": 0,
-        "squad_cache_size": 322,
+        "squad_cache_size": 325,
         "endpoint_calls_this_run": {
             "cricScore": 1,
             "currentMatches": 1,
             "match_info": 8,
             "matches": 2,
-            "match_squad": 1
+            "match_squad": 4
         },
         "max_squad_calls_per_run": 4,
-        "hits_today_reported": 22,
+        "hits_today_reported": 74,
         "hits_limit_reported": 100,
         "quota_exhausted": false,
         "api_last_error": null
@@ -69,15 +69,15 @@
         "final_reports_with_known_time": 6,
         "final_reports_with_weather": 0,
         "current_matches_rows": 25,
-        "current_matches_t20_rows": 9,
+        "current_matches_t20_rows": 3,
         "current_matches_today_t20_rows": 0,
-        "cricscore_rows": 199,
-        "cricscore_t20_rows": 85,
+        "cricscore_rows": 196,
+        "cricscore_t20_rows": 83,
         "cricscore_today_t20_rows": 6,
         "cricketdata_rows": 50,
         "cricketdata_t20_rows": 16,
         "cricketdata_today_t20_rows": 0,
-        "merged_candidates": 90,
+        "merged_candidates": 88,
         "final_reports": 6
     },
     "summary": {
@@ -389,12 +389,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -595,12 +595,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -803,17 +803,44 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Hima Hawks North East": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Punjab Golden Fighters": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 0,
+                "dataConfidencePct": 14,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
@@ -840,7 +867,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -1011,17 +1038,44 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Coral Strikers Lakshadweep": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Jharkhand Vanguard": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 0,
+                "dataConfidencePct": 14,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
@@ -1048,7 +1102,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -1219,12 +1273,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",

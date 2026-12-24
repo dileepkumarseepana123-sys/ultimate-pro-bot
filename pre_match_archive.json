@@ -319003,7 +319003,7 @@
         }
     },
     "hobart hurricanes hbh|melbourne renegades mlr|2026-12-24": {
-        "capturedAt": "2026-12-23T20:51:03.256239+00:00",
+        "capturedAt": "2026-12-24T06:32:56.904990+00:00",
         "matchDate": "2026-12-24",
         "report": {
             "teamA": "Hobart Hurricanes [HBH]",
@@ -319211,7 +319211,7 @@
         }
     },
     "jharkhand vanguard|maharashtra super strikers|2026-12-24": {
-        "capturedAt": "2026-12-23T20:51:03.256257+00:00",
+        "capturedAt": "2026-12-24T06:32:56.905024+00:00",
         "matchDate": "2026-12-24",
         "report": {
             "teamA": "Jharkhand Vanguard",
@@ -319313,12 +319313,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -319423,7 +319423,7 @@
         }
     },
     "hima hawks north east|punjab golden fighters|2026-12-24": {
-        "capturedAt": "2026-12-23T20:51:03.256264+00:00",
+        "capturedAt": "2026-12-24T06:32:56.905039+00:00",
         "matchDate": "2026-12-24",
         "report": {
             "teamA": "Hima Hawks North East",
@@ -319525,17 +319525,44 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Hima Hawks North East": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Punjab Golden Fighters": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 0,
+                "dataConfidencePct": 14,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
@@ -319562,7 +319589,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -319635,7 +319662,7 @@
         }
     },
     "coral strikers lakshadweep|jharkhand vanguard|2026-12-24": {
-        "capturedAt": "2026-12-23T20:51:03.256272+00:00",
+        "capturedAt": "2026-12-24T06:32:56.905052+00:00",
         "matchDate": "2026-12-24",
         "report": {
             "teamA": "Coral Strikers Lakshadweep",
@@ -319737,17 +319764,44 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Coral Strikers Lakshadweep": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Jharkhand Vanguard": {
+                        "players": 14,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 0,
+                "dataConfidencePct": 14,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
@@ -319774,7 +319828,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -319847,7 +319901,7 @@
         }
     },
     "india ind|sri lanka sl|2026-12-24": {
-        "capturedAt": "2026-12-23T20:51:03.256279+00:00",
+        "capturedAt": "2026-12-24T06:32:56.905065+00:00",
         "matchDate": "2026-12-24",
         "report": {
             "teamA": "India [IND]",
@@ -319947,12 +320001,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -320055,7 +320109,7 @@
         }
     },
     "maharashtra super strikers|mp malwa royals|2026-12-24": {
-        "capturedAt": "2026-12-23T20:51:03.256285+00:00",
+        "capturedAt": "2026-12-24T06:32:56.905076+00:00",
         "matchDate": "2026-12-24",
         "report": {
             "teamA": "Maharashtra Super Strikers",
@@ -320157,12 +320211,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
