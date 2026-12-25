@@ -24548,5 +24548,41 @@
         "cache": 0
       }
     }
+  },
+  "367da571-b359-46b1-a429-a22d10786eb4": {
+    "cachedAt": "2026-12-25T23:08:03.192064+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 22,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 10,
+        "queryTime": 12.188,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "7938840e-ef01-4724-acbb-271c992160e9": {
+    "cachedAt": "2026-12-25T23:08:05.432460+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 32,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 2,
+        "queryTime": 13.2181,
+        "s": 0,
+        "cache": 0
+      }
+    }
   }
 }
