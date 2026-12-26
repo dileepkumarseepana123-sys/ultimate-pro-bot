@@ -323448,7 +323448,7 @@
         }
     },
     "andhra warriors|maharashtra super strikers|2026-12-26": {
-        "capturedAt": "2026-12-26T06:25:56.915277+00:00",
+        "capturedAt": "2026-12-26T13:35:29.107405+00:00",
         "matchDate": "2026-12-26",
         "report": {
             "teamA": "Andhra Warriors",
@@ -323572,7 +323572,7 @@
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 1%, dew LOW"
+                    "Weather: rain 2%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -323622,16 +323622,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T21:00:00+05:30",
-                "temperature_c": 22.2,
-                "humidity_pct": 62,
-                "dew_point_c": 14.6,
-                "rain_probability_pct": 1,
+                "temperature_c": 22.5,
+                "humidity_pct": 63,
+                "dew_point_c": 15.0,
+                "rain_probability_pct": 2,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 11.9,
+                "wind_kmh": 12.4,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "22.2°C | RH 62% | Rain 1% | Wind 11.9 km/h",
+            "weatherText": "22.5°C | RH 63% | Rain 2% | Wind 12.4 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -323676,7 +323676,7 @@
         }
     },
     "india women|south africa women|2026-12-26": {
-        "capturedAt": "2026-12-26T06:25:56.915289+00:00",
+        "capturedAt": "2026-12-26T13:35:29.107435+00:00",
         "matchDate": "2026-12-26",
         "report": {
             "teamA": "South Africa Women",
@@ -323951,7 +323951,7 @@
                     "Two-way venue: 50.0% chasing wins",
                     "Overs 7-14 wicket pressure: 4.27 wickets/match",
                     "16th-over baseline: 8.3 runs; wicket in 41.1% of sampled innings",
-                    "Weather: rain 39%, dew LOW"
+                    "Weather: rain 8%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: South Africa Women 1676.9 vs India Women 1742.9",
@@ -324185,16 +324185,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T18:00:00+02:00",
-                "temperature_c": 25.3,
-                "humidity_pct": 41,
-                "dew_point_c": 11.3,
-                "rain_probability_pct": 39,
-                "precipitation_mm": 0.0,
-                "wind_kmh": 7.6,
+                "temperature_c": 25.4,
+                "humidity_pct": 42,
+                "dew_point_c": 11.5,
+                "rain_probability_pct": 8,
+                "precipitation_mm": 0.1,
+                "wind_kmh": 5.7,
                 "dew_risk": "LOW",
-                "rain_risk": "MEDIUM"
+                "rain_risk": "LOW"
             },
-            "weatherText": "25.3°C | RH 41% | Rain 39% | Wind 7.6 km/h",
+            "weatherText": "25.4°C | RH 42% | Rain 8% | Wind 5.7 km/h",
             "dewRisk": "LOW",
             "tossBias": "50.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
