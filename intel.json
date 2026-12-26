@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-25T23:08:10.377164+00:00",
+    "last_updated": "2026-12-26T06:25:57.208329+00:00",
     "scanner_status": {
         "state": "OK",
         "stale": false,
@@ -23,22 +23,22 @@
         "current_matches_calls_this_run": 1,
         "match_list_calls_this_run": 2,
         "match_info_calls_this_run": 8,
-        "match_info_cache_hits_this_run": 101,
-        "match_info_enriched_rows": 109,
-        "match_info_cache_size": 1159,
+        "match_info_cache_hits_this_run": 87,
+        "match_info_enriched_rows": 95,
+        "match_info_cache_size": 1167,
         "max_match_info_lookups_per_run": 8,
-        "squad_calls_this_run": 2,
+        "squad_calls_this_run": 4,
         "squad_cache_hits_this_run": 0,
-        "squad_cache_size": 331,
+        "squad_cache_size": 333,
         "endpoint_calls_this_run": {
             "cricScore": 1,
             "currentMatches": 1,
             "match_info": 8,
             "matches": 2,
-            "match_squad": 2
+            "match_squad": 4
         },
         "max_squad_calls_per_run": 4,
-        "hits_today_reported": 32,
+        "hits_today_reported": 84,
         "hits_limit_reported": 100,
         "quota_exhausted": false,
         "api_last_error": null
@@ -71,13 +71,13 @@
         "current_matches_rows": 25,
         "current_matches_t20_rows": 9,
         "current_matches_today_t20_rows": 0,
-        "cricscore_rows": 177,
-        "cricscore_t20_rows": 75,
+        "cricscore_rows": 158,
+        "cricscore_t20_rows": 76,
         "cricscore_today_t20_rows": 5,
         "cricketdata_rows": 50,
         "cricketdata_t20_rows": 20,
         "cricketdata_today_t20_rows": 0,
-        "merged_candidates": 84,
+        "merged_candidates": 87,
         "final_reports": 5
     },
     "summary": {
@@ -338,12 +338,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -360,7 +360,7 @@
                     "Two-way venue: 50.0% chasing wins",
                     "Overs 7-14 wicket pressure: 4.27 wickets/match",
                     "16th-over baseline: 8.3 runs; wicket in 41.1% of sampled innings",
-                    "Weather: rain 30%, dew LOW"
+                    "Weather: rain 39%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: South Africa Women 1676.9 vs India Women 1742.9",
@@ -594,16 +594,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T18:00:00+02:00",
-                "temperature_c": 25.1,
-                "humidity_pct": 44,
-                "dew_point_c": 11.8,
-                "rain_probability_pct": 30,
-                "precipitation_mm": 0.1,
-                "wind_kmh": 5.4,
+                "temperature_c": 25.3,
+                "humidity_pct": 41,
+                "dew_point_c": 11.3,
+                "rain_probability_pct": 39,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 7.6,
                 "dew_risk": "LOW",
                 "rain_risk": "MEDIUM"
             },
-            "weatherText": "25.1°C | RH 44% | Rain 30% | Wind 5.4 km/h",
+            "weatherText": "25.3°C | RH 41% | Rain 39% | Wind 7.6 km/h",
             "dewRisk": "LOW",
             "tossBias": "50.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -929,7 +929,7 @@
                     "Two-way venue: 48.9% chasing wins",
                     "Overs 7-14 wicket pressure: 4.40 wickets/match",
                     "16th-over baseline: 8.9 runs; wicket in 28.2% of sampled innings",
-                    "Weather: rain 30%, dew LOW"
+                    "Weather: rain 22%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Sydney Sixers 1586.4 vs Brisbane Heat 1508.0",
@@ -1164,15 +1164,15 @@
                 "status": "OK",
                 "local_time": "2026-12-26T18:00:00+11:00",
                 "temperature_c": 21.8,
-                "humidity_pct": 73,
-                "dew_point_c": 16.8,
-                "rain_probability_pct": 30,
+                "humidity_pct": 76,
+                "dew_point_c": 17.4,
+                "rain_probability_pct": 22,
                 "precipitation_mm": 0.0,
                 "wind_kmh": 9.3,
                 "dew_risk": "LOW",
-                "rain_risk": "MEDIUM"
+                "rain_risk": "LOW"
             },
-            "weatherText": "21.8°C | RH 73% | Rain 30% | Wind 9.3 km/h",
+            "weatherText": "21.8°C | RH 76% | Rain 22% | Wind 9.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "48.94% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -1734,16 +1734,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T18:15:00+08:00",
-                "temperature_c": 22.9,
+                "temperature_c": 22.8,
                 "humidity_pct": 56,
-                "dew_point_c": 13.7,
+                "dew_point_c": 13.5,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 18.8,
+                "wind_kmh": 19.2,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "22.9°C | RH 56% | Rain 0% | Wind 18.8 km/h",
+            "weatherText": "22.8°C | RH 56% | Rain 0% | Wind 19.2 km/h",
             "dewRisk": "LOW",
             "tossBias": "53.45% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -1902,12 +1902,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -1919,7 +1919,7 @@
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 0%, dew LOW"
+                    "Weather: rain 2%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -1969,16 +1969,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T19:00:00+05:30",
-                "temperature_c": 23.8,
+                "temperature_c": 23.9,
                 "humidity_pct": 58,
-                "dew_point_c": 15.2,
-                "rain_probability_pct": 0,
+                "dew_point_c": 15.1,
+                "rain_probability_pct": 2,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 13.6,
+                "wind_kmh": 15.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "23.8°C | RH 58% | Rain 0% | Wind 13.6 km/h",
+            "weatherText": "23.9°C | RH 58% | Rain 2% | Wind 15.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -2126,12 +2126,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -2143,7 +2143,7 @@
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 0%, dew LOW"
+                    "Weather: rain 1%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -2193,16 +2193,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T21:00:00+05:30",
-                "temperature_c": 22.1,
-                "humidity_pct": 64,
-                "dew_point_c": 15.1,
-                "rain_probability_pct": 0,
+                "temperature_c": 22.2,
+                "humidity_pct": 62,
+                "dew_point_c": 14.6,
+                "rain_probability_pct": 1,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 13.0,
+                "wind_kmh": 11.9,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "22.1°C | RH 64% | Rain 0% | Wind 13.0 km/h",
+            "weatherText": "22.2°C | RH 62% | Rain 1% | Wind 11.9 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",

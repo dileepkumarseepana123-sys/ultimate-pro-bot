@@ -322071,7 +322071,7 @@
         }
     },
     "brisbane heat|sydney sixers|2026-12-26": {
-        "capturedAt": "2026-12-25T23:08:10.083359+00:00",
+        "capturedAt": "2026-12-26T06:25:56.915198+00:00",
         "matchDate": "2026-12-26",
         "report": {
             "teamA": "Sydney Sixers",
@@ -322346,7 +322346,7 @@
                     "Two-way venue: 48.9% chasing wins",
                     "Overs 7-14 wicket pressure: 4.40 wickets/match",
                     "16th-over baseline: 8.9 runs; wicket in 28.2% of sampled innings",
-                    "Weather: rain 30%, dew LOW"
+                    "Weather: rain 22%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Sydney Sixers 1586.4 vs Brisbane Heat 1508.0",
@@ -322581,15 +322581,15 @@
                 "status": "OK",
                 "local_time": "2026-12-26T18:00:00+11:00",
                 "temperature_c": 21.8,
-                "humidity_pct": 73,
-                "dew_point_c": 16.8,
-                "rain_probability_pct": 30,
+                "humidity_pct": 76,
+                "dew_point_c": 17.4,
+                "rain_probability_pct": 22,
                 "precipitation_mm": 0.0,
                 "wind_kmh": 9.3,
                 "dew_risk": "LOW",
-                "rain_risk": "MEDIUM"
+                "rain_risk": "LOW"
             },
-            "weatherText": "21.8°C | RH 73% | Rain 30% | Wind 9.3 km/h",
+            "weatherText": "21.8°C | RH 76% | Rain 22% | Wind 9.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "48.94% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -322644,7 +322644,7 @@
         }
     },
     "melbourne stars|perth scorchers|2026-12-26": {
-        "capturedAt": "2026-12-25T23:08:10.083377+00:00",
+        "capturedAt": "2026-12-26T06:25:56.915234+00:00",
         "matchDate": "2026-12-26",
         "report": {
             "teamA": "Perth Scorchers",
@@ -323155,16 +323155,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T18:15:00+08:00",
-                "temperature_c": 22.9,
+                "temperature_c": 22.8,
                 "humidity_pct": 56,
-                "dew_point_c": 13.7,
+                "dew_point_c": 13.5,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 18.8,
+                "wind_kmh": 19.2,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "22.9°C | RH 56% | Rain 0% | Wind 18.8 km/h",
+            "weatherText": "22.8°C | RH 56% | Rain 0% | Wind 19.2 km/h",
             "dewRisk": "LOW",
             "tossBias": "53.45% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -323220,7 +323220,7 @@
         }
     },
     "real challengers bengaluru|up kings|2026-12-26": {
-        "capturedAt": "2026-12-25T23:08:10.083386+00:00",
+        "capturedAt": "2026-12-26T06:25:56.915264+00:00",
         "matchDate": "2026-12-26",
         "report": {
             "teamA": "Up Kings",
@@ -323327,12 +323327,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -323344,7 +323344,7 @@
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 0%, dew LOW"
+                    "Weather: rain 2%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -323394,16 +323394,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T19:00:00+05:30",
-                "temperature_c": 23.8,
+                "temperature_c": 23.9,
                 "humidity_pct": 58,
-                "dew_point_c": 15.2,
-                "rain_probability_pct": 0,
+                "dew_point_c": 15.1,
+                "rain_probability_pct": 2,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 13.6,
+                "wind_kmh": 15.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "23.8°C | RH 58% | Rain 0% | Wind 13.6 km/h",
+            "weatherText": "23.9°C | RH 58% | Rain 2% | Wind 15.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -323448,7 +323448,7 @@
         }
     },
     "andhra warriors|maharashtra super strikers|2026-12-26": {
-        "capturedAt": "2026-12-25T23:08:10.083393+00:00",
+        "capturedAt": "2026-12-26T06:25:56.915277+00:00",
         "matchDate": "2026-12-26",
         "report": {
             "teamA": "Andhra Warriors",
@@ -323555,12 +323555,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -323572,7 +323572,7 @@
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 0%, dew LOW"
+                    "Weather: rain 1%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -323622,16 +323622,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T21:00:00+05:30",
-                "temperature_c": 22.1,
-                "humidity_pct": 64,
-                "dew_point_c": 15.1,
-                "rain_probability_pct": 0,
+                "temperature_c": 22.2,
+                "humidity_pct": 62,
+                "dew_point_c": 14.6,
+                "rain_probability_pct": 1,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 13.0,
+                "wind_kmh": 11.9,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "22.1°C | RH 64% | Rain 0% | Wind 13.0 km/h",
+            "weatherText": "22.2°C | RH 62% | Rain 1% | Wind 11.9 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -323676,7 +323676,7 @@
         }
     },
     "india women|south africa women|2026-12-26": {
-        "capturedAt": "2026-12-25T23:08:10.083399+00:00",
+        "capturedAt": "2026-12-26T06:25:56.915289+00:00",
         "matchDate": "2026-12-26",
         "report": {
             "teamA": "South Africa Women",
@@ -323929,12 +323929,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -323951,7 +323951,7 @@
                     "Two-way venue: 50.0% chasing wins",
                     "Overs 7-14 wicket pressure: 4.27 wickets/match",
                     "16th-over baseline: 8.3 runs; wicket in 41.1% of sampled innings",
-                    "Weather: rain 30%, dew LOW"
+                    "Weather: rain 39%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: South Africa Women 1676.9 vs India Women 1742.9",
@@ -324185,16 +324185,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-26T18:00:00+02:00",
-                "temperature_c": 25.1,
-                "humidity_pct": 44,
-                "dew_point_c": 11.8,
-                "rain_probability_pct": 30,
-                "precipitation_mm": 0.1,
-                "wind_kmh": 5.4,
+                "temperature_c": 25.3,
+                "humidity_pct": 41,
+                "dew_point_c": 11.3,
+                "rain_probability_pct": 39,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 7.6,
                 "dew_risk": "LOW",
                 "rain_risk": "MEDIUM"
             },
-            "weatherText": "25.1°C | RH 44% | Rain 30% | Wind 5.4 km/h",
+            "weatherText": "25.3°C | RH 41% | Rain 39% | Wind 7.6 km/h",
             "dewRisk": "LOW",
             "tossBias": "50.0% Chasing Wins",
             "tossTrend": "Historical venue trend",

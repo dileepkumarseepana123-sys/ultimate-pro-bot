@@ -24550,36 +24550,72 @@
     }
   },
   "367da571-b359-46b1-a429-a22d10786eb4": {
-    "cachedAt": "2026-12-25T23:08:03.192064+00:00",
+    "cachedAt": "2026-12-26T06:25:48.764674+00:00",
     "payload": {
       "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
       "data": [],
       "status": "success",
       "info": {
-        "hitsToday": 22,
+        "hitsToday": 54,
         "hitsUsed": 10,
         "hitsLimit": 100,
         "credits": 0,
-        "server": 10,
-        "queryTime": 12.188,
+        "server": 7,
+        "queryTime": 11.8038,
         "s": 0,
         "cache": 0
       }
     }
   },
   "7938840e-ef01-4724-acbb-271c992160e9": {
-    "cachedAt": "2026-12-25T23:08:05.432460+00:00",
+    "cachedAt": "2026-12-26T06:25:51.129833+00:00",
     "payload": {
       "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
       "data": [],
       "status": "success",
       "info": {
-        "hitsToday": 32,
+        "hitsToday": 64,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 15,
+        "queryTime": 11.8343,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "1fb2d3b8-7574-4519-9bc7-b85852b6c372": {
+    "cachedAt": "2026-12-26T06:25:52.798637+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 74,
         "hitsUsed": 10,
         "hitsLimit": 100,
         "credits": 0,
         "server": 2,
-        "queryTime": 13.2181,
+        "queryTime": 12.2758,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "06bfc7d6-733b-4e30-b8d7-3d3533dc7643": {
+    "cachedAt": "2026-12-26T06:25:54.468221+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 84,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 7,
+        "queryTime": 277.0915,
         "s": 0,
         "cache": 0
       }
