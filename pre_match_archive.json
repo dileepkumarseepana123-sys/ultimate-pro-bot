@@ -326398,7 +326398,7 @@
         }
     },
     "gujarat badgers|mumbai royals|2026-12-27": {
-        "capturedAt": "2026-12-27T06:16:30.597013+00:00",
+        "capturedAt": "2026-12-27T13:48:21.752908+00:00",
         "matchDate": "2026-12-27",
         "report": {
             "teamA": "Gujarat Badgers",
@@ -326415,8 +326415,8 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "f0a95c5c-c9ce-4bf5-b48d-e29a9ed698c2",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 27, 13:30 GMT",
+            "liveScoreText": "3/1 (1.2)",
+            "sourceStatus": "Mumbai Royals opt to bowl",
             "marketTier": "LOW/UNKNOWN MARKET TIER",
             "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
             "liquidityProxyOnly": true,
@@ -326500,44 +326500,17 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "CricketData match_squad"
+                "source": "No squad data"
             },
             "squadSummary": {
-                "status": "SQUAD AVAILABLE — XI PENDING",
-                "teams": {
-                    "Gujarat Badgers": {
-                        "players": 14,
-                        "knownBowlingStyles": 1,
-                        "spinOptions": 0,
-                        "paceOptions": 1,
-                        "roleCounts": {
-                            "batters": 0,
-                            "allRounders": 1,
-                            "bowlers": 0,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    },
-                    "Mumbai Royals": {
-                        "players": 15,
-                        "knownBowlingStyles": 0,
-                        "spinOptions": 0,
-                        "paceOptions": 0,
-                        "roleCounts": {
-                            "batters": 0,
-                            "allRounders": 0,
-                            "bowlers": 0,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    }
-                },
-                "source": "CricketData match_squad"
+                "status": "NO SQUAD DATA",
+                "teams": {},
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 14,
+                "dataConfidencePct": 0,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
@@ -326564,7 +326537,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                "squadStatus": "NO SQUAD DATA",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [

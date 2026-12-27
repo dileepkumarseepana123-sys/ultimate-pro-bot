@@ -20160,5 +20160,73 @@
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678"
     }
+  },
+  "9ef632ea-4bca-4a4b-a4c5-e58496dbe983": {
+    "cachedAt": "2026-12-27T13:48:13.865738+00:00",
+    "data": {
+      "id": "9ef632ea-4bca-4a4b-a4c5-e58496dbe983",
+      "name": "Boland vs Western Province, 26th Match, CSA Four-Day Series Division One 2026-27",
+      "matchType": "test",
+      "status": "Western Province opt to bat",
+      "venue": "Boland Park, Paarl",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T08:00:00",
+      "teams": [
+        "Boland",
+        "Western Province"
+      ],
+      "series_id": "4e9b136f-04eb-4f34-a30a-26f954576a12"
+    }
+  },
+  "ed454d9e-7b45-492d-8f13-b5187da44baa": {
+    "cachedAt": "2026-12-27T13:48:14.028122+00:00",
+    "data": {
+      "id": "ed454d9e-7b45-492d-8f13-b5187da44baa",
+      "name": "Knights vs Titans, 27th Match, CSA Four-Day Series Division One 2026-27",
+      "matchType": "test",
+      "status": "Knights opt to bat",
+      "venue": "Mangaung Oval, Bloemfontein",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T08:00:00",
+      "teams": [
+        "Knights",
+        "Titans"
+      ],
+      "series_id": "4e9b136f-04eb-4f34-a30a-26f954576a12"
+    }
+  },
+  "9dede525-3c0a-4b60-99cf-68bf2457fcff": {
+    "cachedAt": "2026-12-27T13:48:14.189135+00:00",
+    "data": {
+      "id": "9dede525-3c0a-4b60-99cf-68bf2457fcff",
+      "name": "North West",
+      "matchType": "test",
+      "status": "Dolphins opt to bowl",
+      "venue": "Senwes Park, Potchefstroom",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T08:00:00",
+      "teams": [
+        "North West - Eastvaal Renault Dragons",
+        "Dolphins"
+      ],
+      "series_id": "4e9b136f-04eb-4f34-a30a-26f954576a12"
+    }
+  },
+  "80718e75-246e-4bc0-a974-f7f27564031d": {
+    "cachedAt": "2026-12-27T13:48:14.352196+00:00",
+    "data": {
+      "id": "80718e75-246e-4bc0-a974-f7f27564031d",
+      "name": "Sydney Thunder vs Melbourne Renegades, 14th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Sydney Thunder won by 35 runs",
+      "venue": "Sydney Showground Stadium, Sydney",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T08:15:00",
+      "teams": [
+        "Sydney Thunder",
+        "Melbourne Renegades"
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2"
+    }
   }
 }
