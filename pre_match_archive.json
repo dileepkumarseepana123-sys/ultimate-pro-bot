@@ -326608,5 +326608,551 @@
             "badgeClass": "badge-yellow",
             "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
         }
+    },
+    "adelaide strikers|brisbane heat|2026-12-28": {
+        "capturedAt": "2026-12-27T19:56:41.899653+00:00",
+        "matchDate": "2026-12-28",
+        "report": {
+            "teamA": "Brisbane Heat",
+            "teamB": "Adelaide Strikers",
+            "name": "Brisbane Heat vs Adelaide Strikers",
+            "matchType": "T20",
+            "venue": "The Gabba, Brisbane",
+            "dateTimeGMT": "2026-12-28T08:15:00",
+            "sourceDate": "2026-12-28",
+            "matchTimeIST": "2026-12-28T13:45:00+05:30",
+            "indiaDate": "2026-12-28",
+            "series": "Big Bash League 2026-27",
+            "sourceName": "CricketData cricScore + match_info",
+            "supplementalSourceName": null,
+            "sourceMatchUrl": null,
+            "cricketDataMatchId": "2d49471a-aa74-4ab0-b901-11c80f044013",
+            "liveScoreText": null,
+            "sourceStatus": "Match starts at Dec 28, 08:15 GMT",
+            "marketTier": "PREMIUM COMPETITION",
+            "marketVisibility": "PREMIUM / LIKELY LISTED",
+            "liquidityProxyOnly": true,
+            "premiumMarketProxy": true,
+            "competitiveBalance": {
+                "label": "BALANCED",
+                "balanceScore": 80.5,
+                "teamAElo": 1508.0,
+                "teamBElo": 1450.7,
+                "eloMatchesA": 160,
+                "eloMatchesB": 161,
+                "eloGap": 57.3,
+                "recentWinRateA": 50.0,
+                "recentWinRateB": 40.0,
+                "recentFormGapPct": 10.0,
+                "headToHead": {
+                    "matches": 10,
+                    "teamAWins": 7,
+                    "teamBWins": 3,
+                    "recent": [
+                        {
+                            "date": "2025-12-31",
+                            "winner": "Adelaide Strikers",
+                            "marginType": "wickets",
+                            "marginValue": 7.0
+                        },
+                        {
+                            "date": "2025-12-27",
+                            "winner": "Brisbane Heat",
+                            "marginType": "runs",
+                            "marginValue": 7.0
+                        },
+                        {
+                            "date": "2025-01-11",
+                            "winner": "Adelaide Strikers",
+                            "marginType": "runs",
+                            "marginValue": 56.0
+                        },
+                        {
+                            "date": "2024-12-22",
+                            "winner": "Brisbane Heat",
+                            "marginType": "wickets",
+                            "marginValue": 3.0
+                        },
+                        {
+                            "date": "2024-01-22",
+                            "winner": "Brisbane Heat",
+                            "marginType": "runs",
+                            "marginValue": 54.0
+                        },
+                        {
+                            "date": "2023-01-14",
+                            "winner": "Brisbane Heat",
+                            "marginType": "runs",
+                            "marginValue": 17.0
+                        },
+                        {
+                            "date": "2022-12-23",
+                            "winner": "Brisbane Heat",
+                            "marginType": "runs",
+                            "marginValue": 6.0
+                        },
+                        {
+                            "date": "2022-01-12",
+                            "winner": "Adelaide Strikers",
+                            "marginType": "runs",
+                            "marginValue": 71.0
+                        },
+                        {
+                            "date": "2021-12-23",
+                            "winner": "Brisbane Heat",
+                            "marginType": "runs",
+                            "marginValue": 39.0
+                        },
+                        {
+                            "date": "2021-01-29",
+                            "winner": "Brisbane Heat",
+                            "marginType": "wickets",
+                            "marginValue": 6.0
+                        }
+                    ]
+                },
+                "headToHeadGapPct": 40.0,
+                "historicallyStrongerSide": "Brisbane Heat",
+                "signals": [
+                    "Derived Elo gap 57.3",
+                    "Recent win-rate gap 10.0 percentage points",
+                    "Recent H2H win-share gap 40.0 percentage points"
+                ],
+                "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                "officialRanking": "UNKNOWN / NOT CONNECTED",
+                "sourceLimitations": [],
+                "majorTeamAsymmetryProxyUsed": false
+            },
+            "skillGap": "BALANCED",
+            "swingScore": 73.4,
+            "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+            "analysisEngineVersion": 4,
+            "tradeProfile": {
+                "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                "dataCompletenessPct": 67,
+                "swingProfile": "CONDITIONAL SWING PROFILE",
+                "swingScore": 73.4,
+                "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                "competitiveBalance": {
+                    "label": "BALANCED",
+                    "balanceScore": 80.5,
+                    "teamAElo": 1508.0,
+                    "teamBElo": 1450.7,
+                    "eloMatchesA": 160,
+                    "eloMatchesB": 161,
+                    "eloGap": 57.3,
+                    "recentWinRateA": 50.0,
+                    "recentWinRateB": 40.0,
+                    "recentFormGapPct": 10.0,
+                    "headToHead": {
+                        "matches": 10,
+                        "teamAWins": 7,
+                        "teamBWins": 3,
+                        "recent": [
+                            {
+                                "date": "2025-12-31",
+                                "winner": "Adelaide Strikers",
+                                "marginType": "wickets",
+                                "marginValue": 7.0
+                            },
+                            {
+                                "date": "2025-12-27",
+                                "winner": "Brisbane Heat",
+                                "marginType": "runs",
+                                "marginValue": 7.0
+                            },
+                            {
+                                "date": "2025-01-11",
+                                "winner": "Adelaide Strikers",
+                                "marginType": "runs",
+                                "marginValue": 56.0
+                            },
+                            {
+                                "date": "2024-12-22",
+                                "winner": "Brisbane Heat",
+                                "marginType": "wickets",
+                                "marginValue": 3.0
+                            },
+                            {
+                                "date": "2024-01-22",
+                                "winner": "Brisbane Heat",
+                                "marginType": "runs",
+                                "marginValue": 54.0
+                            },
+                            {
+                                "date": "2023-01-14",
+                                "winner": "Brisbane Heat",
+                                "marginType": "runs",
+                                "marginValue": 17.0
+                            },
+                            {
+                                "date": "2022-12-23",
+                                "winner": "Brisbane Heat",
+                                "marginType": "runs",
+                                "marginValue": 6.0
+                            },
+                            {
+                                "date": "2022-01-12",
+                                "winner": "Adelaide Strikers",
+                                "marginType": "runs",
+                                "marginValue": 71.0
+                            },
+                            {
+                                "date": "2021-12-23",
+                                "winner": "Brisbane Heat",
+                                "marginType": "runs",
+                                "marginValue": 39.0
+                            },
+                            {
+                                "date": "2021-01-29",
+                                "winner": "Brisbane Heat",
+                                "marginType": "wickets",
+                                "marginValue": 6.0
+                            }
+                        ]
+                    },
+                    "headToHeadGapPct": 40.0,
+                    "historicallyStrongerSide": "Brisbane Heat",
+                    "signals": [
+                        "Derived Elo gap 57.3",
+                        "Recent win-rate gap 10.0 percentage points",
+                        "Recent H2H win-share gap 40.0 percentage points"
+                    ],
+                    "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                    "officialRanking": "UNKNOWN / NOT CONNECTED",
+                    "sourceLimitations": [],
+                    "majorTeamAsymmetryProxyUsed": false
+                },
+                "swingCatalysts": [
+                    "Medium dew can change second-innings conditions"
+                ],
+                "swingPenalties": [],
+                "scoreComponents": [
+                    {
+                        "name": "competitive_balance",
+                        "score": 80.5,
+                        "weight": 0.35
+                    },
+                    {
+                        "name": "weather",
+                        "score": 90.0,
+                        "weight": 0.1
+                    },
+                    {
+                        "name": "market_proxy",
+                        "score": 100.0,
+                        "weight": 0.2
+                    }
+                ],
+                "equalProfitTargetRequiresEntryOdds": true,
+                "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+            },
+            "preMatchSnapshot": null,
+            "standardT20": true,
+            "playingXI": {
+                "status": "NOT CONFIRMED",
+                "teams": {},
+                "source": "Not queried"
+            },
+            "squadSummary": {
+                "status": "NO SQUAD DATA",
+                "teams": {},
+                "source": "Not queried"
+            },
+            "initialAnalysis": {
+                "phase": "INITIAL PRE-TOSS READ",
+                "preTossStatus": "PRE-TOSS DATA LIMITED",
+                "dataConfidencePct": 57,
+                "initialPrediction": "Brisbane Heat has a moderate edge on the available pre-toss historical evidence.",
+                "edgeTeam": "Brisbane Heat",
+                "edgeStrength": "MODERATE EDGE",
+                "edgeScore": 1.82,
+                "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
+                "conditions": [
+                    "Weather: rain 6%, dew MEDIUM"
+                ],
+                "evidence": [
+                    "Elo: Brisbane Heat 1508.0 vs Adelaide Strikers 1450.7",
+                    "Recent form: 50.0% vs 40.0% wins",
+                    "H2H: 7-3 across 10 recent meetings"
+                ],
+                "pendingGates": [
+                    "Toss result and batting/fielding decision",
+                    "Confirmed Playing XI",
+                    "Actual exchange BACK/LAY prices and matched liquidity"
+                ],
+                "tossCheckpoints": [
+                    "Compare the toss decision with the venue chasing/defending bias.",
+                    "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                    "Only calculate equal-profit targets from the actual matched exchange entry price."
+                ],
+                "firstInningsBaseline": null,
+                "powerplayBaseline": null,
+                "powerplayWicketsBaseline": null,
+                "chasingWinPct": null,
+                "middleOversWicketsPerMatch": null,
+                "over16AvgRuns": null,
+                "over16WicketEventPct": null,
+                "spinWicketSharePct": null,
+                "squadStatus": "NO SQUAD DATA",
+                "summary": "Brisbane Heat has a moderate edge on the available pre-toss historical evidence. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+            },
+            "pendingGates": [
+                "Toss result and batting/fielding decision",
+                "Confirmed Playing XI",
+                "Actual exchange BACK/LAY prices and matched liquidity"
+            ],
+            "formA": {
+                "matches": 10,
+                "wins": 5,
+                "losses": 5,
+                "winRatePct": 50.0,
+                "avgMarginImpact": -0.013,
+                "recent": [
+                    {
+                        "date": "2026-01-18",
+                        "winner": "Sydney Sixers",
+                        "won": false,
+                        "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                        "marginType": "wickets",
+                        "marginValue": 5.0,
+                        "marginImpact": -0.625
+                    },
+                    {
+                        "date": "2026-01-14",
+                        "winner": "Brisbane Heat",
+                        "won": true,
+                        "venue": "Bellerive Oval, Hobart",
+                        "marginType": "runs",
+                        "marginValue": 3.0,
+                        "marginImpact": 0.05
+                    },
+                    {
+                        "date": "2026-01-10",
+                        "winner": "Brisbane Heat",
+                        "won": true,
+                        "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                        "marginType": "wickets",
+                        "marginValue": 7.0,
+                        "marginImpact": 0.875
+                    },
+                    {
+                        "date": "2026-01-05",
+                        "winner": "Sydney Sixers",
+                        "won": false,
+                        "venue": "International Sports Stadium, Coffs Harbour",
+                        "marginType": "wickets",
+                        "marginValue": 3.0,
+                        "marginImpact": -0.375
+                    },
+                    {
+                        "date": "2026-01-02",
+                        "winner": "Brisbane Heat",
+                        "won": true,
+                        "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                        "marginType": "wickets",
+                        "marginValue": 4.0,
+                        "marginImpact": 0.5
+                    },
+                    {
+                        "date": "2025-12-31",
+                        "winner": "Adelaide Strikers",
+                        "won": false,
+                        "venue": "Adelaide Oval",
+                        "marginType": "wickets",
+                        "marginValue": 7.0,
+                        "marginImpact": -0.875
+                    },
+                    {
+                        "date": "2025-12-27",
+                        "winner": "Brisbane Heat",
+                        "won": true,
+                        "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                        "marginType": "runs",
+                        "marginValue": 7.0,
+                        "marginImpact": 0.117
+                    },
+                    {
+                        "date": "2025-12-22",
+                        "winner": "Sydney Thunder",
+                        "won": false,
+                        "venue": "Manuka Oval, Canberra",
+                        "marginType": "runs",
+                        "marginValue": 34.0,
+                        "marginImpact": -0.567
+                    },
+                    {
+                        "date": "2025-12-19",
+                        "winner": "Brisbane Heat",
+                        "won": true,
+                        "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                        "marginType": "wickets",
+                        "marginValue": 8.0,
+                        "marginImpact": 1.0
+                    },
+                    {
+                        "date": "2025-12-15",
+                        "winner": "Melbourne Renegades",
+                        "won": false,
+                        "venue": "GMHBA Stadium, South Geelong, Victoria",
+                        "marginType": "runs",
+                        "marginValue": 14.0,
+                        "marginImpact": -0.233
+                    }
+                ]
+            },
+            "formB": {
+                "matches": 10,
+                "wins": 4,
+                "losses": 6,
+                "winRatePct": 40.0,
+                "avgMarginImpact": -0.097,
+                "recent": [
+                    {
+                        "date": "2026-01-17",
+                        "winner": "Adelaide Strikers",
+                        "won": true,
+                        "venue": "Adelaide Oval",
+                        "marginType": "wickets",
+                        "marginValue": 8.0,
+                        "marginImpact": 1.0
+                    },
+                    {
+                        "date": "2026-01-13",
+                        "winner": "Melbourne Stars",
+                        "won": false,
+                        "venue": "Melbourne Cricket Ground",
+                        "marginType": "wickets",
+                        "marginValue": 6.0,
+                        "marginImpact": -0.75
+                    },
+                    {
+                        "date": "2026-01-11",
+                        "winner": "Perth Scorchers",
+                        "won": false,
+                        "venue": "Adelaide Oval",
+                        "marginType": "runs",
+                        "marginValue": 32.0,
+                        "marginImpact": -0.533
+                    },
+                    {
+                        "date": "2026-01-09",
+                        "winner": "Hobart Hurricanes",
+                        "won": false,
+                        "venue": "Bellerive Oval, Hobart",
+                        "marginType": "runs",
+                        "marginValue": 37.0,
+                        "marginImpact": -0.617
+                    },
+                    {
+                        "date": "2026-01-06",
+                        "winner": "Adelaide Strikers",
+                        "won": true,
+                        "venue": "Adelaide Oval",
+                        "marginType": "runs",
+                        "marginValue": 6.0,
+                        "marginImpact": 0.1
+                    },
+                    {
+                        "date": "2026-01-04",
+                        "winner": "Perth Scorchers",
+                        "won": false,
+                        "venue": "Perth Stadium",
+                        "marginType": "runs",
+                        "marginValue": 33.0,
+                        "marginImpact": -0.55
+                    },
+                    {
+                        "date": "2025-12-31",
+                        "winner": "Adelaide Strikers",
+                        "won": true,
+                        "venue": "Adelaide Oval",
+                        "marginType": "wickets",
+                        "marginValue": 7.0,
+                        "marginImpact": 0.875
+                    },
+                    {
+                        "date": "2025-12-27",
+                        "winner": "Brisbane Heat",
+                        "won": false,
+                        "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                        "marginType": "runs",
+                        "marginValue": 7.0,
+                        "marginImpact": -0.117
+                    },
+                    {
+                        "date": "2025-12-23",
+                        "winner": "Melbourne Stars",
+                        "won": false,
+                        "venue": "Adelaide Oval",
+                        "marginType": "wickets",
+                        "marginValue": 6.0,
+                        "marginImpact": -0.75
+                    },
+                    {
+                        "date": "2025-12-17",
+                        "winner": "Adelaide Strikers",
+                        "won": true,
+                        "venue": "Sydney Cricket Ground",
+                        "marginType": "wickets",
+                        "marginValue": 3.0,
+                        "marginImpact": 0.375
+                    }
+                ]
+            },
+            "weather": {
+                "status": "OK",
+                "local_time": "2026-12-28T18:15:00+10:00",
+                "temperature_c": 26.5,
+                "humidity_pct": 84,
+                "dew_point_c": 23.6,
+                "rain_probability_pct": 6,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 13.2,
+                "dew_risk": "MEDIUM",
+                "rain_risk": "LOW"
+            },
+            "weatherText": "26.5°C | RH 84% | Rain 6% | Wind 13.2 km/h",
+            "dewRisk": "MEDIUM",
+            "tossBias": "UNKNOWN",
+            "tossTrend": "Historical venue trend",
+            "ppScoreAvg": "UNKNOWN",
+            "ppWicketsAvg": null,
+            "ppRunRate": "Historical first-innings PP",
+            "over16AvgRuns": null,
+            "over16WicketsPerInnings": null,
+            "over16WicketEventPct": null,
+            "over16SampleInnings": null,
+            "spinIndex": "UNKNOWN",
+            "spinNote": "UNKNOWN",
+            "metricSources": {
+                "fixture": "CricketData cricScore + match_info",
+                "weather": "Open-Meteo match-hour forecast",
+                "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
+                "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
+                "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
+                "spinChoke": "Cricsheet overs 7-14; bowler-style classification UNKNOWN"
+            },
+            "venueIntel": {
+                "status": "NO DATA / UNKNOWN VENUE",
+                "matches": 0,
+                "venue_confidence": 0.556
+            },
+            "midOversWickets": null,
+            "midOversWicketsPerMatch": null,
+            "spinnerWickets7to14": null,
+            "spinClassificationPct": null,
+            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
+            "noBetReasons": [
+                "NO DATA / UNKNOWN VENUE"
+            ],
+            "warnings": [
+                "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                "MEDIUM DEW RISK",
+                "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+            ],
+            "badgeClass": "badge-yellow",
+            "strategyText": "Brisbane Heat has a moderate edge on the available pre-toss historical evidence. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+        }
     }
 }
