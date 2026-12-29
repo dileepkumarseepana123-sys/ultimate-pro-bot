@@ -25420,18 +25420,54 @@
     }
   },
   "dbaf472f-8b80-442d-b9c4-7f88260c609b": {
-    "cachedAt": "2026-12-28T20:59:41.109771+00:00",
+    "cachedAt": "2026-12-29T07:32:29.007410+00:00",
     "payload": {
       "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
       "data": [],
       "status": "success",
       "info": {
-        "hitsToday": 32,
+        "hitsToday": 54,
         "hitsUsed": 10,
         "hitsLimit": 100,
         "credits": 0,
-        "server": 11,
-        "queryTime": 18.0271,
+        "server": 6,
+        "queryTime": 14.9254,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "b5a9d89a-e24a-4b46-9b06-4784fa9fbd81": {
+    "cachedAt": "2026-12-29T07:32:31.836466+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 64,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 13,
+        "queryTime": 13.0138,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "a95c896c-a958-4171-bb90-104cf24e9d8a": {
+    "cachedAt": "2026-12-29T07:32:33.603605+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [],
+      "status": "success",
+      "info": {
+        "hitsToday": 74,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 7,
+        "queryTime": 15.371,
         "s": 0,
         "cache": 0
       }
