@@ -21043,5 +21043,90 @@
       ],
       "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba"
     }
+  },
+  "c49c1bac-b815-49f0-b5c7-c489304a07b0": {
+    "cachedAt": "2026-12-30T06:58:58.115853+00:00",
+    "data": {
+      "id": "c49c1bac-b815-49f0-b5c7-c489304a07b0",
+      "name": "Canterbury vs Otago, 12th Match, Super Smash 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 04, 04:45 GMT",
+      "venue": "Hagley Oval, Christchurch",
+      "date": "2027-01-04",
+      "dateTimeGMT": "2027-01-04T04:45:00",
+      "teams": [
+        "Canterbury",
+        "Otago"
+      ],
+      "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba"
+    }
+  },
+  "2f261ff6-2aba-4591-b572-a1def987980d": {
+    "cachedAt": "2026-12-30T06:58:58.323625+00:00",
+    "data": {
+      "id": "2f261ff6-2aba-4591-b572-a1def987980d",
+      "name": "Melbourne Stars vs Melbourne Renegades, 23rd Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 04, 07:05 GMT",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "date": "2027-01-04",
+      "dateTimeGMT": "2027-01-04T07:05:00",
+      "teams": [
+        "Melbourne Stars",
+        "Melbourne Renegades"
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2"
+    }
+  },
+  "7de61205-d558-4e1d-9535-94d2ba824585": {
+    "cachedAt": "2026-12-30T06:58:58.518952+00:00",
+    "data": {
+      "id": "7de61205-d558-4e1d-9535-94d2ba824585",
+      "name": "Perth Scorchers vs Brisbane Heat, 24th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 04, 10:15 GMT",
+      "venue": "Perth Stadium, Perth",
+      "date": "2027-01-04",
+      "dateTimeGMT": "2027-01-04T10:15:00",
+      "teams": [
+        "Perth Scorchers",
+        "Brisbane Heat"
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2"
+    }
+  },
+  "98afe783-4363-4def-9252-ab9e891952c5": {
+    "cachedAt": "2026-12-30T06:58:58.777318+00:00",
+    "data": {
+      "id": "98afe783-4363-4def-9252-ab9e891952c5",
+      "name": "Australia vs New Zealand, 4th Test, New Zealand tour of Australia, 2026-27",
+      "matchType": "test",
+      "status": "Match starts at Jan 03, 23:30 GMT",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "date": "2027-01-04",
+      "dateTimeGMT": "2027-01-04T23:30:00",
+      "teams": [
+        "Australia",
+        "New Zealand"
+      ],
+      "series_id": "5bb37247-d995-429a-b269-3a5f8517c4f2"
+    }
+  },
+  "ee538329-2f05-410b-8a82-6ae71f235f0a": {
+    "cachedAt": "2026-12-30T06:58:58.972428+00:00",
+    "data": {
+      "id": "ee538329-2f05-410b-8a82-6ae71f235f0a",
+      "name": "Hobart Hurricanes vs Sydney Thunder, 25th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 05, 08:15 GMT",
+      "venue": "Bellerive Oval, Hobart",
+      "date": "2027-01-05",
+      "dateTimeGMT": "2027-01-05T08:15:00",
+      "teams": [
+        "Hobart Hurricanes",
+        "Sydney Thunder"
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2"
+    }
   }
 }

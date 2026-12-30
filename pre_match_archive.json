@@ -330970,7 +330970,7 @@
         }
     },
     "perth scorchers|sydney thunder|2026-12-30": {
-        "capturedAt": "2026-12-29T23:51:34.792657+00:00",
+        "capturedAt": "2026-12-30T06:59:10.845911+00:00",
         "matchDate": "2026-12-30",
         "report": {
             "teamA": "Perth Scorchers",
@@ -331482,15 +331482,15 @@
                 "status": "OK",
                 "local_time": "2026-12-30T16:15:00+08:00",
                 "temperature_c": 24.2,
-                "humidity_pct": 48,
-                "dew_point_c": 12.5,
+                "humidity_pct": 49,
+                "dew_point_c": 12.7,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 23.4,
+                "wind_kmh": 23.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "24.2°C | RH 48% | Rain 0% | Wind 23.4 km/h",
+            "weatherText": "24.2°C | RH 49% | Rain 0% | Wind 23.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "53.45% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -331546,7 +331546,7 @@
         }
     },
     "gujarat badgers|rajasthani yodhas|2026-12-30": {
-        "capturedAt": "2026-12-29T23:51:34.792667+00:00",
+        "capturedAt": "2026-12-30T06:59:10.845946+00:00",
         "matchDate": "2026-12-30",
         "report": {
             "teamA": "Rajasthani Yodhas",
@@ -331653,24 +331653,51 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Gujarat Badgers": {
+                        "players": 14,
+                        "knownBowlingStyles": 1,
+                        "spinOptions": 0,
+                        "paceOptions": 1,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 1,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Rajasthani Yodhas": {
+                        "players": 18,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 14,
+                "dataConfidencePct": 29,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 9%, dew LOW"
+                    "Weather: rain 3%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -331692,7 +331719,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -331720,16 +331747,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-30T19:00:00+05:30",
-                "temperature_c": 25.0,
-                "humidity_pct": 61,
+                "temperature_c": 24.3,
+                "humidity_pct": 64,
                 "dew_point_c": 17.0,
-                "rain_probability_pct": 9,
+                "rain_probability_pct": 3,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 13.2,
+                "wind_kmh": 15.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "25.0°C | RH 61% | Rain 9% | Wind 13.2 km/h",
+            "weatherText": "24.3°C | RH 64% | Rain 3% | Wind 15.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -331774,7 +331801,7 @@
         }
     },
     "india women|south africa women|2026-12-30": {
-        "capturedAt": "2026-12-29T23:51:34.792677+00:00",
+        "capturedAt": "2026-12-30T06:59:10.845960+00:00",
         "matchDate": "2026-12-30",
         "report": {
             "teamA": "South Africa Women",
@@ -332027,12 +332054,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -332049,7 +332076,7 @@
                     "Two-way venue: 46.0% chasing wins",
                     "Overs 7-14 wicket pressure: 4.26 wickets/match",
                     "16th-over baseline: 8.3 runs; wicket in 33.0% of sampled innings",
-                    "Weather: rain 11%, dew LOW"
+                    "Weather: rain 22%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: South Africa Women 1676.9 vs India Women 1742.9",
@@ -332283,16 +332310,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-30T18:00:00+02:00",
-                "temperature_c": 29.1,
-                "humidity_pct": 53,
-                "dew_point_c": 18.6,
-                "rain_probability_pct": 11,
-                "precipitation_mm": 0.1,
-                "wind_kmh": 3.4,
+                "temperature_c": 28.4,
+                "humidity_pct": 54,
+                "dew_point_c": 18.2,
+                "rain_probability_pct": 22,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 5.1,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "29.1°C | RH 53% | Rain 11% | Wind 3.4 km/h",
+            "weatherText": "28.4°C | RH 54% | Rain 22% | Wind 5.1 km/h",
             "dewRisk": "LOW",
             "tossBias": "46.0% Chasing Wins",
             "tossTrend": "Historical venue trend",

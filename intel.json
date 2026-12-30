@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-29T23:51:35.161945+00:00",
+    "last_updated": "2026-12-30T06:59:11.147475+00:00",
     "scanner_status": {
         "state": "OK",
         "stale": false,
@@ -22,23 +22,23 @@
         "cricscore_calls_this_run": 1,
         "current_matches_calls_this_run": 1,
         "match_list_calls_this_run": 2,
-        "match_info_calls_this_run": 8,
-        "match_info_cache_hits_this_run": 107,
-        "match_info_enriched_rows": 115,
-        "match_info_cache_size": 1243,
+        "match_info_calls_this_run": 5,
+        "match_info_cache_hits_this_run": 114,
+        "match_info_enriched_rows": 119,
+        "match_info_cache_size": 1248,
         "max_match_info_lookups_per_run": 8,
-        "squad_calls_this_run": 4,
+        "squad_calls_this_run": 3,
         "squad_cache_hits_this_run": 0,
-        "squad_cache_size": 350,
+        "squad_cache_size": 352,
         "endpoint_calls_this_run": {
             "cricScore": 1,
             "currentMatches": 1,
-            "match_info": 8,
+            "match_info": 5,
             "matches": 2,
-            "match_squad": 4
+            "match_squad": 3
         },
         "max_squad_calls_per_run": 4,
-        "hits_today_reported": 52,
+        "hits_today_reported": 91,
         "hits_limit_reported": 100,
         "quota_exhausted": false,
         "api_last_error": null
@@ -71,7 +71,7 @@
         "current_matches_rows": 25,
         "current_matches_t20_rows": 2,
         "current_matches_today_t20_rows": 0,
-        "cricscore_rows": 120,
+        "cricscore_rows": 119,
         "cricscore_t20_rows": 55,
         "cricscore_today_t20_rows": 6,
         "cricketdata_rows": 50,
@@ -82,9 +82,9 @@
     },
     "summary": {
         "today_t20_count": 6,
-        "no_bet_or_high_caution": 1,
-        "wait": 2,
-        "data_clear": 3
+        "no_bet_or_high_caution": 4,
+        "wait": 1,
+        "data_clear": 1
     },
     "matches": [
         {
@@ -102,8 +102,8 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "6442870e-580e-4a15-98d3-436b827cdfb6",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 30, 02:45 GMT",
+            "liveScoreText": "188/7 (20) | 189/4 (19)",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
             "liquidityProxyOnly": true,
@@ -199,14 +199,14 @@
                 "majorTeamAsymmetryProxyUsed": false
             },
             "skillGap": "BALANCED",
-            "swingScore": 81.1,
+            "swingScore": 82.9,
             "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
             "analysisEngineVersion": 4,
             "tradeProfile": {
                 "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
                 "dataCompletenessPct": 83,
                 "swingProfile": "TWO-WAY SWING PROFILE",
-                "swingScore": 81.1,
+                "swingScore": 82.9,
                 "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
                 "competitiveBalance": {
                     "label": "BALANCED",
@@ -300,7 +300,8 @@
                 },
                 "swingCatalysts": [
                     "Historically two-way venue: 48.9% chasing wins",
-                    "Middle-overs wicket volatility: 4.26 wickets/match in overs 7-14"
+                    "Middle-overs wicket volatility: 4.26 wickets/match in overs 7-14",
+                    "Medium dew can change second-innings conditions"
                 ],
                 "swingPenalties": [],
                 "scoreComponents": [
@@ -321,7 +322,7 @@
                     },
                     {
                         "name": "weather",
-                        "score": 70.0,
+                        "score": 90.0,
                         "weight": 0.1
                     },
                     {
@@ -333,17 +334,589 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2026-12-29T23:51:34.792614+00:00",
+                "matchDate": "2026-12-30",
+                "report": {
+                    "teamA": "Canterbury",
+                    "teamB": "Auckland",
+                    "name": "Canterbury vs Auckland",
+                    "matchType": "T20",
+                    "venue": "Hagley Oval, Christchurch",
+                    "dateTimeGMT": "2026-12-30T02:45:00",
+                    "sourceDate": "2026-12-30",
+                    "matchTimeIST": "2026-12-30T08:15:00+05:30",
+                    "indiaDate": "2026-12-30",
+                    "series": "Super Smash 2026-27",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "6442870e-580e-4a15-98d3-436b827cdfb6",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Dec 30, 02:45 GMT",
+                    "marketTier": "PREMIUM COMPETITION",
+                    "marketVisibility": "PREMIUM / LIKELY LISTED",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": true,
+                    "competitiveBalance": {
+                        "label": "BALANCED",
+                        "balanceScore": 89.8,
+                        "teamAElo": 1522.8,
+                        "teamBElo": 1494.8,
+                        "eloMatchesA": 92,
+                        "eloMatchesB": 81,
+                        "eloGap": 28.0,
+                        "recentWinRateA": 44.4,
+                        "recentWinRateB": 55.6,
+                        "recentFormGapPct": 11.2,
+                        "headToHead": {
+                            "matches": 10,
+                            "teamAWins": 4,
+                            "teamBWins": 5,
+                            "recent": [
+                                {
+                                    "date": "2026-01-30",
+                                    "winner": "Canterbury",
+                                    "marginType": "wickets",
+                                    "marginValue": 9.0
+                                },
+                                {
+                                    "date": "2026-01-14",
+                                    "winner": "Auckland",
+                                    "marginType": "wickets",
+                                    "marginValue": 9.0
+                                },
+                                {
+                                    "date": "2026-01-10",
+                                    "winner": "Canterbury",
+                                    "marginType": "runs",
+                                    "marginValue": 17.0
+                                },
+                                {
+                                    "date": "2025-01-10",
+                                    "winner": "Canterbury",
+                                    "marginType": "runs",
+                                    "marginValue": 41.0
+                                },
+                                {
+                                    "date": "2025-01-03",
+                                    "winner": "Auckland",
+                                    "marginType": "runs",
+                                    "marginValue": 13.0
+                                },
+                                {
+                                    "date": "2024-01-28",
+                                    "winner": null,
+                                    "marginType": null,
+                                    "marginValue": null
+                                },
+                                {
+                                    "date": "2024-01-07",
+                                    "winner": "Auckland",
+                                    "marginType": "wickets",
+                                    "marginValue": 8.0
+                                },
+                                {
+                                    "date": "2023-12-19",
+                                    "winner": "Auckland",
+                                    "marginType": "runs",
+                                    "marginValue": 27.0
+                                },
+                                {
+                                    "date": "2023-01-08",
+                                    "winner": "Canterbury",
+                                    "marginType": "runs",
+                                    "marginValue": 14.0
+                                },
+                                {
+                                    "date": "2022-12-26",
+                                    "winner": "Auckland",
+                                    "marginType": "wickets",
+                                    "marginValue": 4.0
+                                }
+                            ]
+                        },
+                        "headToHeadGapPct": 11.1,
+                        "historicallyStrongerSide": null,
+                        "signals": [
+                            "Derived Elo gap 28.0",
+                            "Recent win-rate gap 11.2 percentage points",
+                            "Recent H2H win-share gap 11.1 percentage points"
+                        ],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "BALANCED",
+                    "swingScore": 81.1,
+                    "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 83,
+                        "swingProfile": "TWO-WAY SWING PROFILE",
+                        "swingScore": 81.1,
+                        "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                        "competitiveBalance": {
+                            "label": "BALANCED",
+                            "balanceScore": 89.8,
+                            "teamAElo": 1522.8,
+                            "teamBElo": 1494.8,
+                            "eloMatchesA": 92,
+                            "eloMatchesB": 81,
+                            "eloGap": 28.0,
+                            "recentWinRateA": 44.4,
+                            "recentWinRateB": 55.6,
+                            "recentFormGapPct": 11.2,
+                            "headToHead": {
+                                "matches": 10,
+                                "teamAWins": 4,
+                                "teamBWins": 5,
+                                "recent": [
+                                    {
+                                        "date": "2026-01-30",
+                                        "winner": "Canterbury",
+                                        "marginType": "wickets",
+                                        "marginValue": 9.0
+                                    },
+                                    {
+                                        "date": "2026-01-14",
+                                        "winner": "Auckland",
+                                        "marginType": "wickets",
+                                        "marginValue": 9.0
+                                    },
+                                    {
+                                        "date": "2026-01-10",
+                                        "winner": "Canterbury",
+                                        "marginType": "runs",
+                                        "marginValue": 17.0
+                                    },
+                                    {
+                                        "date": "2025-01-10",
+                                        "winner": "Canterbury",
+                                        "marginType": "runs",
+                                        "marginValue": 41.0
+                                    },
+                                    {
+                                        "date": "2025-01-03",
+                                        "winner": "Auckland",
+                                        "marginType": "runs",
+                                        "marginValue": 13.0
+                                    },
+                                    {
+                                        "date": "2024-01-28",
+                                        "winner": null,
+                                        "marginType": null,
+                                        "marginValue": null
+                                    },
+                                    {
+                                        "date": "2024-01-07",
+                                        "winner": "Auckland",
+                                        "marginType": "wickets",
+                                        "marginValue": 8.0
+                                    },
+                                    {
+                                        "date": "2023-12-19",
+                                        "winner": "Auckland",
+                                        "marginType": "runs",
+                                        "marginValue": 27.0
+                                    },
+                                    {
+                                        "date": "2023-01-08",
+                                        "winner": "Canterbury",
+                                        "marginType": "runs",
+                                        "marginValue": 14.0
+                                    },
+                                    {
+                                        "date": "2022-12-26",
+                                        "winner": "Auckland",
+                                        "marginType": "wickets",
+                                        "marginValue": 4.0
+                                    }
+                                ]
+                            },
+                            "headToHeadGapPct": 11.1,
+                            "historicallyStrongerSide": null,
+                            "signals": [
+                                "Derived Elo gap 28.0",
+                                "Recent win-rate gap 11.2 percentage points",
+                                "Recent H2H win-share gap 11.1 percentage points"
+                            ],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [
+                            "Historically two-way venue: 48.9% chasing wins",
+                            "Middle-overs wicket volatility: 4.26 wickets/match in overs 7-14"
+                        ],
+                        "swingPenalties": [],
+                        "scoreComponents": [
+                            {
+                                "name": "competitive_balance",
+                                "score": 89.8,
+                                "weight": 0.35
+                            },
+                            {
+                                "name": "venue_two_way",
+                                "score": 97.8,
+                                "weight": 0.2
+                            },
+                            {
+                                "name": "middle_over_volatility",
+                                "score": 71.0,
+                                "weight": 0.15
+                            },
+                            {
+                                "name": "weather",
+                                "score": 70.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 100.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "squadSummary": {
+                        "status": "NO SQUAD DATA",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS WATCHLIST",
+                        "dataConfidencePct": 71,
+                        "initialPrediction": "Pre-toss evidence is broadly balanced; no clear historical side edge.",
+                        "edgeTeam": null,
+                        "edgeStrength": "BALANCED",
+                        "edgeScore": -0.38,
+                        "swingRead": "GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check.",
+                        "conditions": [
+                            "Historical first-innings baseline: 146.9",
+                            "Powerplay baseline: 44.3 runs / 1.63 wickets",
+                            "Two-way venue: 48.9% chasing wins",
+                            "Overs 7-14 wicket pressure: 4.26 wickets/match",
+                            "16th-over baseline: 7.9 runs; wicket in 34.5% of sampled innings",
+                            "Weather: rain 0%, dew LOW"
+                        ],
+                        "evidence": [
+                            "Elo: Canterbury 1522.8 vs Auckland 1494.8",
+                            "Recent form: 44.4% vs 55.6% wins",
+                            "H2H: 4-5 across 10 recent meetings"
+                        ],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": 146.95,
+                        "powerplayBaseline": 44.34,
+                        "powerplayWicketsBaseline": 1.63,
+                        "chasingWinPct": 48.89,
+                        "middleOversWicketsPerMatch": 4.26,
+                        "over16AvgRuns": 7.88,
+                        "over16WicketEventPct": 34.5,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "NO SQUAD DATA",
+                        "summary": "Pre-toss evidence is broadly balanced; no clear historical side edge. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 4,
+                        "losses": 5,
+                        "winRatePct": 44.4,
+                        "avgMarginImpact": -0.107,
+                        "recent": [
+                            {
+                                "date": "2026-01-31",
+                                "winner": "Northern Districts",
+                                "won": false,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2026-01-30",
+                                "winner": "Canterbury",
+                                "won": true,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-01-25",
+                                "winner": null,
+                                "won": null,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": null,
+                                "marginValue": null,
+                                "marginImpact": 0.0
+                            },
+                            {
+                                "date": "2026-01-23",
+                                "winner": "Wellington",
+                                "won": false,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "runs",
+                                "marginValue": 13.0,
+                                "marginImpact": -0.217
+                            },
+                            {
+                                "date": "2026-01-19",
+                                "winner": "Wellington",
+                                "won": false,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "runs",
+                                "marginValue": 88.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-14",
+                                "winner": "Auckland",
+                                "won": false,
+                                "venue": "Eden Park Outer Oval, Auckland",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-10",
+                                "winner": "Canterbury",
+                                "won": true,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "runs",
+                                "marginValue": 17.0,
+                                "marginImpact": 0.283
+                            },
+                            {
+                                "date": "2026-01-08",
+                                "winner": "Northern Districts",
+                                "won": false,
+                                "venue": "Seddon Park, Hamilton",
+                                "marginType": "runs",
+                                "marginValue": 87.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-03",
+                                "winner": "Canterbury",
+                                "won": true,
+                                "venue": "Saxton Oval, Nelson",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-01-01",
+                                "winner": "Canterbury",
+                                "won": true,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "runs",
+                                "marginValue": 36.0,
+                                "marginImpact": 0.6
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 10,
+                        "wins": 5,
+                        "losses": 4,
+                        "winRatePct": 55.6,
+                        "avgMarginImpact": 0.104,
+                        "recent": [
+                            {
+                                "date": "2026-01-30",
+                                "winner": "Canterbury",
+                                "won": false,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-26",
+                                "winner": "Auckland",
+                                "won": true,
+                                "venue": "Eden Park Outer Oval, Auckland",
+                                "marginType": "runs",
+                                "marginValue": 8.0,
+                                "marginImpact": 0.133
+                            },
+                            {
+                                "date": "2026-01-22",
+                                "winner": "Northern Districts",
+                                "won": false,
+                                "venue": "Eden Park Outer Oval, Auckland",
+                                "marginType": "runs",
+                                "marginValue": 107.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-16",
+                                "winner": "Central Districts",
+                                "won": false,
+                                "venue": "McLean Park, Napier",
+                                "marginType": "runs",
+                                "marginValue": 10.0,
+                                "marginImpact": -0.167
+                            },
+                            {
+                                "date": "2026-01-14",
+                                "winner": "Auckland",
+                                "won": true,
+                                "venue": "Eden Park Outer Oval, Auckland",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-01-12",
+                                "winner": "Auckland",
+                                "won": true,
+                                "venue": "University Oval, Dunedin",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": 0.625
+                            },
+                            {
+                                "date": "2026-01-10",
+                                "winner": "Canterbury",
+                                "won": false,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "runs",
+                                "marginValue": 17.0,
+                                "marginImpact": -0.283
+                            },
+                            {
+                                "date": "2026-01-06",
+                                "winner": "Auckland",
+                                "won": true,
+                                "venue": "Eden Park Outer Oval, Auckland",
+                                "marginType": "runs",
+                                "marginValue": 88.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2025-12-29",
+                                "winner": "Auckland",
+                                "won": true,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": 0.625
+                            },
+                            {
+                                "date": "2025-12-26",
+                                "winner": null,
+                                "won": null,
+                                "venue": "Seddon Park, Hamilton",
+                                "marginType": null,
+                                "marginValue": null,
+                                "marginImpact": 0.0
+                            }
+                        ]
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2026-12-30T15:45:00+13:00",
+                        "temperature_c": 19.1,
+                        "humidity_pct": 77,
+                        "dew_point_c": 15.0,
+                        "rain_probability_pct": 0,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 22.8,
+                        "dew_risk": "LOW",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "19.1°C | RH 77% | Rain 0% | Wind 22.8 km/h",
+                    "dewRisk": "LOW",
+                    "tossBias": "48.89% Chasing Wins",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "44.34",
+                    "ppWicketsAvg": 1.63,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": 7.88,
+                    "over16WicketsPerInnings": 0.368,
+                    "over16WicketEventPct": 34.5,
+                    "over16SampleInnings": 171,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.26/match",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue T20 history (n=97)",
+                        "powerplay": "Cricsheet first-innings overs 1-6 (n=97)",
+                        "over16": "Cricsheet 16th-over history (n=171)",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification 1.42%"
+                    },
+                    "venueIntel": {
+                        "status": "OK",
+                        "matches": 97,
+                        "venue_confidence": 1.0,
+                        "avg_first_innings": 146.95,
+                        "powerplay_avg": 44.34,
+                        "powerplay_wickets_avg": 1.63,
+                        "chasing_win_pct": 48.89,
+                        "over16_sample_innings": 171,
+                        "over16_avg_runs": 7.88,
+                        "over16_wickets_per_innings": 0.368,
+                        "over16_wicket_event_pct": 34.5,
+                        "mid_overs_7_14_wickets": 413,
+                        "mid_overs_7_14_wickets_per_match": 4.26,
+                        "spin_classification_pct": 1.42,
+                        "spinner_7_14_wickets": null,
+                        "spin_wicket_share_pct": null,
+                        "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
+                    },
+                    "midOversWickets": 413,
+                    "midOversWicketsPerMatch": 4.26,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": 1.42,
+                    "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
+                    "noBetReasons": [],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-green",
+                    "strategyText": "Pre-toss evidence is broadly balanced; no clear historical side edge. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -360,7 +933,7 @@
                     "Two-way venue: 48.9% chasing wins",
                     "Overs 7-14 wicket pressure: 4.26 wickets/match",
                     "16th-over baseline: 7.9 runs; wicket in 34.5% of sampled innings",
-                    "Weather: rain 0%, dew LOW"
+                    "Weather: rain 0%, dew MEDIUM"
                 ],
                 "evidence": [
                     "Elo: Canterbury 1522.8 vs Auckland 1494.8",
@@ -594,17 +1167,17 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-30T15:45:00+13:00",
-                "temperature_c": 19.1,
+                "temperature_c": 19.0,
                 "humidity_pct": 77,
                 "dew_point_c": 15.0,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 22.8,
-                "dew_risk": "LOW",
+                "wind_kmh": 22.9,
+                "dew_risk": "MEDIUM",
                 "rain_risk": "LOW"
             },
-            "weatherText": "19.1°C | RH 77% | Rain 0% | Wind 22.8 km/h",
-            "dewRisk": "LOW",
+            "weatherText": "19.0°C | RH 77% | Rain 0% | Wind 22.9 km/h",
+            "dewRisk": "MEDIUM",
             "tossBias": "48.89% Chasing Wins",
             "tossTrend": "Historical venue trend",
             "ppScoreAvg": "44.34",
@@ -647,13 +1220,16 @@
             "midOversWicketsPerMatch": 4.26,
             "spinnerWickets7to14": null,
             "spinClassificationPct": 1.42,
-            "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
-            "noBetReasons": [],
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
+            "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED"
+            ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                "MEDIUM DEW RISK",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
-            "badgeClass": "badge-green",
+            "badgeClass": "badge-red",
             "strategyText": "Pre-toss evidence is broadly balanced; no clear historical side edge. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
         },
         {
@@ -671,8 +1247,8 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "42abd3c8-293e-43ae-8d46-71e87c24f716",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 30, 03:20 GMT",
+            "liveScoreText": "156/9 (20) | 115/5 (14)",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
             "liquidityProxyOnly": true,
@@ -904,17 +1480,593 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2026-12-29T23:51:34.792635+00:00",
+                "matchDate": "2026-12-30",
+                "report": {
+                    "teamA": "Otago",
+                    "teamB": "Wellington",
+                    "name": "Otago vs Wellington",
+                    "matchType": "T20",
+                    "venue": "Molyneux Park, Alexandra",
+                    "dateTimeGMT": "2026-12-30T03:20:00",
+                    "sourceDate": "2026-12-30",
+                    "matchTimeIST": "2026-12-30T08:50:00+05:30",
+                    "indiaDate": "2026-12-30",
+                    "series": "Super Smash 2026-27",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "42abd3c8-293e-43ae-8d46-71e87c24f716",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Dec 30, 03:20 GMT",
+                    "marketTier": "PREMIUM COMPETITION",
+                    "marketVisibility": "PREMIUM / LIKELY LISTED",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": true,
+                    "competitiveBalance": {
+                        "label": "BALANCED",
+                        "balanceScore": 85.8,
+                        "teamAElo": 1416.1,
+                        "teamBElo": 1466.4,
+                        "eloMatchesA": 80,
+                        "eloMatchesB": 86,
+                        "eloGap": 50.3,
+                        "recentWinRateA": 33.3,
+                        "recentWinRateB": 40.0,
+                        "recentFormGapPct": 6.7,
+                        "headToHead": {
+                            "matches": 10,
+                            "teamAWins": 4,
+                            "teamBWins": 6,
+                            "recent": [
+                                {
+                                    "date": "2026-01-15",
+                                    "winner": "Otago",
+                                    "marginType": "wickets",
+                                    "marginValue": 5.0
+                                },
+                                {
+                                    "date": "2026-01-09",
+                                    "winner": "Otago",
+                                    "marginType": "wickets",
+                                    "marginValue": 6.0
+                                },
+                                {
+                                    "date": "2025-01-18",
+                                    "winner": "Wellington",
+                                    "marginType": "runs",
+                                    "marginValue": 33.0
+                                },
+                                {
+                                    "date": "2025-01-14",
+                                    "winner": "Otago",
+                                    "marginType": "runs",
+                                    "marginValue": 15.0
+                                },
+                                {
+                                    "date": "2023-12-28",
+                                    "winner": "Wellington",
+                                    "marginType": "wickets",
+                                    "marginValue": 9.0
+                                },
+                                {
+                                    "date": "2023-12-21",
+                                    "winner": "Wellington",
+                                    "marginType": "runs",
+                                    "marginValue": 74.0
+                                },
+                                {
+                                    "date": "2023-01-15",
+                                    "winner": "Otago",
+                                    "marginType": "wickets",
+                                    "marginValue": 5.0
+                                },
+                                {
+                                    "date": "2022-12-24",
+                                    "winner": "Wellington",
+                                    "marginType": "runs",
+                                    "marginValue": 8.0
+                                },
+                                {
+                                    "date": "2022-01-06",
+                                    "winner": "Wellington",
+                                    "marginType": "wickets",
+                                    "marginValue": 8.0
+                                },
+                                {
+                                    "date": "2021-12-28",
+                                    "winner": "Wellington",
+                                    "marginType": "wickets",
+                                    "marginValue": 5.0
+                                }
+                            ]
+                        },
+                        "headToHeadGapPct": 20.0,
+                        "historicallyStrongerSide": "Wellington",
+                        "signals": [
+                            "Derived Elo gap 50.3",
+                            "Recent win-rate gap 6.7 percentage points",
+                            "Recent H2H win-share gap 20.0 percentage points"
+                        ],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "BALANCED",
+                    "swingScore": 79.1,
+                    "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 83,
+                        "swingProfile": "TWO-WAY SWING PROFILE",
+                        "swingScore": 79.1,
+                        "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                        "competitiveBalance": {
+                            "label": "BALANCED",
+                            "balanceScore": 85.8,
+                            "teamAElo": 1416.1,
+                            "teamBElo": 1466.4,
+                            "eloMatchesA": 80,
+                            "eloMatchesB": 86,
+                            "eloGap": 50.3,
+                            "recentWinRateA": 33.3,
+                            "recentWinRateB": 40.0,
+                            "recentFormGapPct": 6.7,
+                            "headToHead": {
+                                "matches": 10,
+                                "teamAWins": 4,
+                                "teamBWins": 6,
+                                "recent": [
+                                    {
+                                        "date": "2026-01-15",
+                                        "winner": "Otago",
+                                        "marginType": "wickets",
+                                        "marginValue": 5.0
+                                    },
+                                    {
+                                        "date": "2026-01-09",
+                                        "winner": "Otago",
+                                        "marginType": "wickets",
+                                        "marginValue": 6.0
+                                    },
+                                    {
+                                        "date": "2025-01-18",
+                                        "winner": "Wellington",
+                                        "marginType": "runs",
+                                        "marginValue": 33.0
+                                    },
+                                    {
+                                        "date": "2025-01-14",
+                                        "winner": "Otago",
+                                        "marginType": "runs",
+                                        "marginValue": 15.0
+                                    },
+                                    {
+                                        "date": "2023-12-28",
+                                        "winner": "Wellington",
+                                        "marginType": "wickets",
+                                        "marginValue": 9.0
+                                    },
+                                    {
+                                        "date": "2023-12-21",
+                                        "winner": "Wellington",
+                                        "marginType": "runs",
+                                        "marginValue": 74.0
+                                    },
+                                    {
+                                        "date": "2023-01-15",
+                                        "winner": "Otago",
+                                        "marginType": "wickets",
+                                        "marginValue": 5.0
+                                    },
+                                    {
+                                        "date": "2022-12-24",
+                                        "winner": "Wellington",
+                                        "marginType": "runs",
+                                        "marginValue": 8.0
+                                    },
+                                    {
+                                        "date": "2022-01-06",
+                                        "winner": "Wellington",
+                                        "marginType": "wickets",
+                                        "marginValue": 8.0
+                                    },
+                                    {
+                                        "date": "2021-12-28",
+                                        "winner": "Wellington",
+                                        "marginType": "wickets",
+                                        "marginValue": 5.0
+                                    }
+                                ]
+                            },
+                            "headToHeadGapPct": 20.0,
+                            "historicallyStrongerSide": "Wellington",
+                            "signals": [
+                                "Derived Elo gap 50.3",
+                                "Recent win-rate gap 6.7 percentage points",
+                                "Recent H2H win-share gap 20.0 percentage points"
+                            ],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [
+                            "Historically two-way venue: 52.2% chasing wins",
+                            "Middle-overs wicket volatility: 4.50 wickets/match in overs 7-14"
+                        ],
+                        "swingPenalties": [
+                            "High dew may create strong chase-side bias"
+                        ],
+                        "scoreComponents": [
+                            {
+                                "name": "competitive_balance",
+                                "score": 85.8,
+                                "weight": 0.35
+                            },
+                            {
+                                "name": "venue_two_way",
+                                "score": 95.7,
+                                "weight": 0.2
+                            },
+                            {
+                                "name": "middle_over_volatility",
+                                "score": 75.0,
+                                "weight": 0.15
+                            },
+                            {
+                                "name": "weather",
+                                "score": 60.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 100.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "squadSummary": {
+                        "status": "NO SQUAD DATA",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS WATCHLIST",
+                        "dataConfidencePct": 71,
+                        "initialPrediction": "Wellington has a slight edge on the available pre-toss historical evidence.",
+                        "edgeTeam": "Wellington",
+                        "edgeStrength": "SLIGHT EDGE",
+                        "edgeScore": -1.26,
+                        "swingRead": "GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check.",
+                        "conditions": [
+                            "Historical first-innings baseline: 146.3",
+                            "Powerplay baseline: 40.7 runs / 1.83 wickets",
+                            "Two-way venue: 52.2% chasing wins",
+                            "Overs 7-14 wicket pressure: 4.50 wickets/match",
+                            "16th-over baseline: 7.9 runs; wicket in 45.2% of sampled innings",
+                            "Weather: rain 0%, dew HIGH"
+                        ],
+                        "evidence": [
+                            "Elo: Otago 1416.1 vs Wellington 1466.4",
+                            "Recent form: 33.3% vs 40.0% wins",
+                            "H2H: 4-6 across 10 recent meetings"
+                        ],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": 146.29,
+                        "powerplayBaseline": 40.71,
+                        "powerplayWicketsBaseline": 1.83,
+                        "chasingWinPct": 52.17,
+                        "middleOversWicketsPerMatch": 4.5,
+                        "over16AvgRuns": 7.93,
+                        "over16WicketEventPct": 45.24,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "NO SQUAD DATA",
+                        "summary": "Wellington has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 3,
+                        "losses": 6,
+                        "winRatePct": 33.3,
+                        "avgMarginImpact": -0.2,
+                        "recent": [
+                            {
+                                "date": "2026-01-24",
+                                "winner": "Central Districts",
+                                "won": false,
+                                "venue": "McLean Park, Napier",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2026-01-18",
+                                "winner": "Northern Districts",
+                                "won": false,
+                                "venue": "University Oval, Dunedin",
+                                "marginType": "runs",
+                                "marginValue": 31.0,
+                                "marginImpact": -0.517
+                            },
+                            {
+                                "date": "2026-01-15",
+                                "winner": "Otago",
+                                "won": true,
+                                "venue": "University Oval, Dunedin",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": 0.625
+                            },
+                            {
+                                "date": "2026-01-12",
+                                "winner": "Auckland",
+                                "won": false,
+                                "venue": "University Oval, Dunedin",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2026-01-09",
+                                "winner": "Otago",
+                                "won": true,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2026-01-06",
+                                "winner": "Auckland",
+                                "won": false,
+                                "venue": "Eden Park Outer Oval, Auckland",
+                                "marginType": "runs",
+                                "marginValue": 88.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-04",
+                                "winner": null,
+                                "won": null,
+                                "venue": "Bay Oval, Mount Maunganui",
+                                "marginType": null,
+                                "marginValue": null,
+                                "marginImpact": 0.0
+                            },
+                            {
+                                "date": "2025-12-30",
+                                "winner": "Otago",
+                                "won": true,
+                                "venue": "Molyneux Park, Alexandra",
+                                "marginType": "runs",
+                                "marginValue": 41.0,
+                                "marginImpact": 0.683
+                            },
+                            {
+                                "date": "2025-12-28",
+                                "winner": "Canterbury",
+                                "won": false,
+                                "venue": "Molyneux Park, Alexandra",
+                                "marginType": "runs",
+                                "marginValue": 28.0,
+                                "marginImpact": -0.467
+                            },
+                            {
+                                "date": "2025-01-25",
+                                "winner": "Northern Districts",
+                                "won": false,
+                                "venue": "Bay Oval, Mount Maunganui",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": -0.5
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 10,
+                        "wins": 4,
+                        "losses": 6,
+                        "winRatePct": 40.0,
+                        "avgMarginImpact": -0.137,
+                        "recent": [
+                            {
+                                "date": "2026-01-23",
+                                "winner": "Wellington",
+                                "won": true,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "runs",
+                                "marginValue": 13.0,
+                                "marginImpact": 0.217
+                            },
+                            {
+                                "date": "2026-01-19",
+                                "winner": "Wellington",
+                                "won": true,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "runs",
+                                "marginValue": 88.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-01-15",
+                                "winner": "Otago",
+                                "won": false,
+                                "venue": "University Oval, Dunedin",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2026-01-11",
+                                "winner": "Northern Districts",
+                                "won": false,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2026-01-09",
+                                "winner": "Otago",
+                                "won": false,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2026-01-07",
+                                "winner": "Central Districts",
+                                "won": false,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "runs",
+                                "marginValue": 2.0,
+                                "marginImpact": -0.033
+                            },
+                            {
+                                "date": "2025-12-31",
+                                "winner": "Wellington",
+                                "won": true,
+                                "venue": "Bay Oval, Mount Maunganui",
+                                "marginType": "runs",
+                                "marginValue": 13.0,
+                                "marginImpact": 0.217
+                            },
+                            {
+                                "date": "2025-12-29",
+                                "winner": "Auckland",
+                                "won": false,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2025-12-27",
+                                "winner": "Central Districts",
+                                "won": false,
+                                "venue": "Fitzherbert Park, Palmerston North",
+                                "marginType": "runs",
+                                "marginValue": 46.0,
+                                "marginImpact": -0.767
+                            },
+                            {
+                                "date": "2025-01-27",
+                                "winner": "Wellington",
+                                "won": true,
+                                "venue": "Eden Park Outer Oval, Auckland",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            }
+                        ]
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2026-12-30T05:20:00+02:00",
+                        "temperature_c": 18.7,
+                        "humidity_pct": 85,
+                        "dew_point_c": 16.1,
+                        "rain_probability_pct": 0,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 4.3,
+                        "dew_risk": "HIGH",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "18.7°C | RH 85% | Rain 0% | Wind 4.3 km/h",
+                    "dewRisk": "HIGH",
+                    "tossBias": "52.17% Chasing Wins",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "40.71",
+                    "ppWicketsAvg": 1.83,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": 7.93,
+                    "over16WicketsPerInnings": 0.476,
+                    "over16WicketEventPct": 45.24,
+                    "over16SampleInnings": 42,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.50/match",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue T20 history (n=24)",
+                        "powerplay": "Cricsheet first-innings overs 1-6 (n=24)",
+                        "over16": "Cricsheet 16th-over history (n=42)",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification 0.0%"
+                    },
+                    "venueIntel": {
+                        "status": "OK",
+                        "matches": 24,
+                        "venue_confidence": 1.0,
+                        "avg_first_innings": 146.29,
+                        "powerplay_avg": 40.71,
+                        "powerplay_wickets_avg": 1.83,
+                        "chasing_win_pct": 52.17,
+                        "over16_sample_innings": 42,
+                        "over16_avg_runs": 7.93,
+                        "over16_wickets_per_innings": 0.476,
+                        "over16_wicket_event_pct": 45.24,
+                        "mid_overs_7_14_wickets": 108,
+                        "mid_overs_7_14_wickets_per_match": 4.5,
+                        "spin_classification_pct": 0.0,
+                        "spinner_7_14_wickets": null,
+                        "spin_wicket_share_pct": null,
+                        "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
+                    },
+                    "midOversWickets": 108,
+                    "midOversWicketsPerMatch": 4.5,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": 0.0,
+                    "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
+                    "noBetReasons": [
+                        "HIGH DEW RISK"
+                    ],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-green",
+                    "strategyText": "Wellington has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -1166,15 +2318,15 @@
                 "status": "OK",
                 "local_time": "2026-12-30T05:20:00+02:00",
                 "temperature_c": 18.7,
-                "humidity_pct": 85,
-                "dew_point_c": 16.1,
+                "humidity_pct": 88,
+                "dew_point_c": 16.6,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 4.3,
+                "wind_kmh": 4.4,
                 "dew_risk": "HIGH",
                 "rain_risk": "LOW"
             },
-            "weatherText": "18.7°C | RH 85% | Rain 0% | Wind 4.3 km/h",
+            "weatherText": "18.7°C | RH 88% | Rain 0% | Wind 4.4 km/h",
             "dewRisk": "HIGH",
             "tossBias": "52.17% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -1218,15 +2370,16 @@
             "midOversWicketsPerMatch": 4.5,
             "spinnerWickets7to14": null,
             "spinClassificationPct": 0.0,
-            "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
             "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED",
                 "HIGH DEW RISK"
             ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
-            "badgeClass": "badge-green",
+            "badgeClass": "badge-red",
             "strategyText": "Wellington has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
         },
         {
@@ -1480,12 +2633,12 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "Not queried"
+                "source": "No squad data"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -1502,7 +2655,7 @@
                     "Two-way venue: 46.0% chasing wins",
                     "Overs 7-14 wicket pressure: 4.26 wickets/match",
                     "16th-over baseline: 8.3 runs; wicket in 33.0% of sampled innings",
-                    "Weather: rain 11%, dew LOW"
+                    "Weather: rain 22%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: South Africa Women 1676.9 vs India Women 1742.9",
@@ -1736,16 +2889,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-30T18:00:00+02:00",
-                "temperature_c": 29.1,
-                "humidity_pct": 53,
-                "dew_point_c": 18.6,
-                "rain_probability_pct": 11,
-                "precipitation_mm": 0.1,
-                "wind_kmh": 3.4,
+                "temperature_c": 28.4,
+                "humidity_pct": 54,
+                "dew_point_c": 18.2,
+                "rain_probability_pct": 22,
+                "precipitation_mm": 0.0,
+                "wind_kmh": 5.1,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "29.1°C | RH 53% | Rain 11% | Wind 3.4 km/h",
+            "weatherText": "28.4°C | RH 54% | Rain 22% | Wind 5.1 km/h",
             "dewRisk": "LOW",
             "tossBias": "46.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -1813,8 +2966,8 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "b2eca799-7ebd-4f73-93f2-2e7b8a735b9f",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 30, 04:45 GMT",
+            "liveScoreText": "211/2 (19)",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
             "liquidityProxyOnly": true,
@@ -1909,17 +3062,361 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2026-12-29T23:51:34.792646+00:00",
+                "matchDate": "2026-12-30",
+                "report": {
+                    "teamA": "Northern Districts",
+                    "teamB": "Central Stags",
+                    "name": "Northern Districts vs Central Stags",
+                    "matchType": "T20",
+                    "venue": "Seddon Park, Hamilton",
+                    "dateTimeGMT": "2026-12-30T04:45:00",
+                    "sourceDate": "2026-12-30",
+                    "matchTimeIST": "2026-12-30T10:15:00+05:30",
+                    "indiaDate": "2026-12-30",
+                    "series": "Super Smash 2026-27",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "b2eca799-7ebd-4f73-93f2-2e7b8a735b9f",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Dec 30, 04:45 GMT",
+                    "marketTier": "PREMIUM COMPETITION",
+                    "marketVisibility": "PREMIUM / LIKELY LISTED",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": true,
+                    "competitiveBalance": {
+                        "label": "UNKNOWN",
+                        "balanceScore": null,
+                        "teamAElo": null,
+                        "teamBElo": null,
+                        "eloMatchesA": 83,
+                        "eloMatchesB": 0,
+                        "eloGap": null,
+                        "recentWinRateA": 85.7,
+                        "recentWinRateB": null,
+                        "recentFormGapPct": null,
+                        "headToHead": {
+                            "matches": 0,
+                            "teamAWins": 0,
+                            "teamBWins": 0,
+                            "recent": []
+                        },
+                        "headToHeadGapPct": null,
+                        "historicallyStrongerSide": null,
+                        "signals": [],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "UNKNOWN",
+                    "swingScore": 63.8,
+                    "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 50,
+                        "swingProfile": "CONDITIONAL SWING PROFILE",
+                        "swingScore": 63.8,
+                        "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                        "competitiveBalance": {
+                            "label": "UNKNOWN",
+                            "balanceScore": null,
+                            "teamAElo": null,
+                            "teamBElo": null,
+                            "eloMatchesA": 83,
+                            "eloMatchesB": 0,
+                            "eloGap": null,
+                            "recentWinRateA": 85.7,
+                            "recentWinRateB": null,
+                            "recentFormGapPct": null,
+                            "headToHead": {
+                                "matches": 0,
+                                "teamAWins": 0,
+                                "teamBWins": 0,
+                                "recent": []
+                            },
+                            "headToHeadGapPct": null,
+                            "historicallyStrongerSide": null,
+                            "signals": [],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [
+                            "Historically two-way venue: 45.2% chasing wins",
+                            "Middle-overs wicket volatility: 4.09 wickets/match in overs 7-14"
+                        ],
+                        "swingPenalties": [],
+                        "scoreComponents": [
+                            {
+                                "name": "venue_two_way",
+                                "score": 90.3,
+                                "weight": 0.2
+                            },
+                            {
+                                "name": "middle_over_volatility",
+                                "score": 68.2,
+                                "weight": 0.15
+                            },
+                            {
+                                "name": "weather",
+                                "score": 70.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 100.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "squadSummary": {
+                        "status": "NO SQUAD DATA",
+                        "teams": {},
+                        "source": "No squad data"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS DATA LIMITED",
+                        "dataConfidencePct": 29,
+                        "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
+                        "edgeTeam": null,
+                        "edgeStrength": "DATA LIMITED",
+                        "edgeScore": null,
+                        "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
+                        "conditions": [
+                            "Historical first-innings baseline: 154.8",
+                            "Powerplay baseline: 46.1 runs / 1.46 wickets",
+                            "Two-way venue: 45.2% chasing wins",
+                            "Overs 7-14 wicket pressure: 4.09 wickets/match",
+                            "16th-over baseline: 8.7 runs; wicket in 36.5% of sampled innings",
+                            "Weather: rain 0%, dew LOW"
+                        ],
+                        "evidence": [],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": 154.81,
+                        "powerplayBaseline": 46.12,
+                        "powerplayWicketsBaseline": 1.46,
+                        "chasingWinPct": 45.16,
+                        "middleOversWicketsPerMatch": 4.09,
+                        "over16AvgRuns": 8.67,
+                        "over16WicketEventPct": 36.52,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "NO SQUAD DATA",
+                        "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 6,
+                        "losses": 1,
+                        "winRatePct": 85.7,
+                        "avgMarginImpact": 0.632,
+                        "recent": [
+                            {
+                                "date": "2026-01-31",
+                                "winner": "Northern Districts",
+                                "won": true,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": 0.625
+                            },
+                            {
+                                "date": "2026-01-25",
+                                "winner": null,
+                                "won": null,
+                                "venue": "Hagley Oval, Christchurch",
+                                "marginType": null,
+                                "marginValue": null,
+                                "marginImpact": 0.0
+                            },
+                            {
+                                "date": "2026-01-22",
+                                "winner": "Northern Districts",
+                                "won": true,
+                                "venue": "Eden Park Outer Oval, Auckland",
+                                "marginType": "runs",
+                                "marginValue": 107.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-01-18",
+                                "winner": "Northern Districts",
+                                "won": true,
+                                "venue": "University Oval, Dunedin",
+                                "marginType": "runs",
+                                "marginValue": 31.0,
+                                "marginImpact": 0.517
+                            },
+                            {
+                                "date": "2026-01-13",
+                                "winner": "Northern Districts",
+                                "won": true,
+                                "venue": "McLean Park, Napier",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2026-01-11",
+                                "winner": "Northern Districts",
+                                "won": true,
+                                "venue": "Basin Reserve, Wellington",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2026-01-08",
+                                "winner": "Northern Districts",
+                                "won": true,
+                                "venue": "Seddon Park, Hamilton",
+                                "marginType": "runs",
+                                "marginValue": 87.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-01-04",
+                                "winner": null,
+                                "won": null,
+                                "venue": "Bay Oval, Mount Maunganui",
+                                "marginType": null,
+                                "marginValue": null,
+                                "marginImpact": 0.0
+                            },
+                            {
+                                "date": "2025-12-31",
+                                "winner": "Wellington",
+                                "won": false,
+                                "venue": "Bay Oval, Mount Maunganui",
+                                "marginType": "runs",
+                                "marginValue": 13.0,
+                                "marginImpact": -0.217
+                            },
+                            {
+                                "date": "2025-12-26",
+                                "winner": null,
+                                "won": null,
+                                "venue": "Seddon Park, Hamilton",
+                                "marginType": null,
+                                "marginValue": null,
+                                "marginImpact": 0.0
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 0,
+                        "wins": 0,
+                        "losses": 0,
+                        "winRatePct": null,
+                        "avgMarginImpact": null,
+                        "recent": []
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2026-12-29T23:45:00-05:00",
+                        "temperature_c": -0.1,
+                        "humidity_pct": 58,
+                        "dew_point_c": -7.4,
+                        "rain_probability_pct": 0,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 17.1,
+                        "dew_risk": "LOW",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "-0.1°C | RH 58% | Rain 0% | Wind 17.1 km/h",
+                    "dewRisk": "LOW",
+                    "tossBias": "45.16% Chasing Wins",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "46.12",
+                    "ppWicketsAvg": 1.46,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": 8.67,
+                    "over16WicketsPerInnings": 0.4,
+                    "over16WicketEventPct": 36.52,
+                    "over16SampleInnings": 115,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.09/match",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue T20 history (n=69)",
+                        "powerplay": "Cricsheet first-innings overs 1-6 (n=69)",
+                        "over16": "Cricsheet 16th-over history (n=115)",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification 0.9%"
+                    },
+                    "venueIntel": {
+                        "status": "OK",
+                        "matches": 69,
+                        "venue_confidence": 1.0,
+                        "avg_first_innings": 154.81,
+                        "powerplay_avg": 46.12,
+                        "powerplay_wickets_avg": 1.46,
+                        "chasing_win_pct": 45.16,
+                        "over16_sample_innings": 115,
+                        "over16_avg_runs": 8.67,
+                        "over16_wickets_per_innings": 0.4,
+                        "over16_wicket_event_pct": 36.52,
+                        "mid_overs_7_14_wickets": 282,
+                        "mid_overs_7_14_wickets_per_match": 4.09,
+                        "spin_classification_pct": 0.9,
+                        "spinner_7_14_wickets": null,
+                        "spin_wicket_share_pct": null,
+                        "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
+                    },
+                    "midOversWickets": 282,
+                    "midOversWicketsPerMatch": 4.09,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": 0.9,
+                    "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
+                    "noBetReasons": [
+                        "LIMITED RECENT T20 DATA FOR Central Stags"
+                    ],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-yellow",
+                    "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "squadSummary": {
                 "status": "NO SQUAD DATA",
                 "teams": {},
-                "source": "No squad data"
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
@@ -2075,16 +3572,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-29T23:45:00-05:00",
-                "temperature_c": -0.1,
-                "humidity_pct": 58,
-                "dew_point_c": -7.4,
+                "temperature_c": 0.0,
+                "humidity_pct": 48,
+                "dew_point_c": -9.7,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 17.1,
+                "wind_kmh": 18.7,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "-0.1°C | RH 58% | Rain 0% | Wind 17.1 km/h",
+            "weatherText": "0.0°C | RH 48% | Rain 0% | Wind 18.7 km/h",
             "dewRisk": "LOW",
             "tossBias": "45.16% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -2128,15 +3625,16 @@
             "midOversWicketsPerMatch": 4.09,
             "spinnerWickets7to14": null,
             "spinClassificationPct": 0.9,
-            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
             "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED",
                 "LIMITED RECENT T20 DATA FOR Central Stags"
             ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
-            "badgeClass": "badge-yellow",
+            "badgeClass": "badge-red",
             "strategyText": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
         },
         {
@@ -2649,15 +4147,15 @@
                 "status": "OK",
                 "local_time": "2026-12-30T16:15:00+08:00",
                 "temperature_c": 24.2,
-                "humidity_pct": 48,
-                "dew_point_c": 12.5,
+                "humidity_pct": 49,
+                "dew_point_c": 12.7,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 23.4,
+                "wind_kmh": 23.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "24.2°C | RH 48% | Rain 0% | Wind 23.4 km/h",
+            "weatherText": "24.2°C | RH 49% | Rain 0% | Wind 23.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "53.45% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -2816,24 +4314,51 @@
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "Not queried"
+                "source": "CricketData match_squad"
             },
             "squadSummary": {
-                "status": "NO SQUAD DATA",
-                "teams": {},
-                "source": "Not queried"
+                "status": "SQUAD AVAILABLE — XI PENDING",
+                "teams": {
+                    "Gujarat Badgers": {
+                        "players": 14,
+                        "knownBowlingStyles": 1,
+                        "spinOptions": 0,
+                        "paceOptions": 1,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 1,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    },
+                    "Rajasthani Yodhas": {
+                        "players": 18,
+                        "knownBowlingStyles": 0,
+                        "spinOptions": 0,
+                        "paceOptions": 0,
+                        "roleCounts": {
+                            "batters": 0,
+                            "allRounders": 0,
+                            "bowlers": 0,
+                            "keepers": 0
+                        },
+                        "playingFlagsPublished": 0
+                    }
+                },
+                "source": "CricketData match_squad"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 14,
+                "dataConfidencePct": 29,
                 "initialPrediction": "No reliable pre-toss team edge yet from the available historical inputs.",
                 "edgeTeam": null,
                 "edgeStrength": "DATA LIMITED",
                 "edgeScore": null,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 9%, dew LOW"
+                    "Weather: rain 3%, dew LOW"
                 ],
                 "evidence": [],
                 "pendingGates": [
@@ -2855,7 +4380,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "NO SQUAD DATA",
+                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
                 "summary": "No reliable pre-toss team edge yet from the available historical inputs. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -2883,16 +4408,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-30T19:00:00+05:30",
-                "temperature_c": 25.0,
-                "humidity_pct": 61,
+                "temperature_c": 24.3,
+                "humidity_pct": 64,
                 "dew_point_c": 17.0,
-                "rain_probability_pct": 9,
+                "rain_probability_pct": 3,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 13.2,
+                "wind_kmh": 15.3,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "25.0°C | RH 61% | Rain 9% | Wind 13.2 km/h",
+            "weatherText": "24.3°C | RH 64% | Rain 3% | Wind 15.3 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
