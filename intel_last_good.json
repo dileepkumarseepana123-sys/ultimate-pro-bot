@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31T07:01:34.006576+00:00",
+    "last_updated": "2026-12-31T18:01:07.481495+00:00",
     "scanner_status": {
         "state": "OK",
         "stale": false,
@@ -23,22 +23,21 @@
         "current_matches_calls_this_run": 1,
         "match_list_calls_this_run": 2,
         "match_info_calls_this_run": 3,
-        "match_info_cache_hits_this_run": 100,
-        "match_info_enriched_rows": 103,
-        "match_info_cache_size": 1256,
+        "match_info_cache_hits_this_run": 97,
+        "match_info_enriched_rows": 100,
+        "match_info_cache_size": 1259,
         "max_match_info_lookups_per_run": 8,
-        "squad_calls_this_run": 1,
+        "squad_calls_this_run": 0,
         "squad_cache_hits_this_run": 0,
         "squad_cache_size": 354,
         "endpoint_calls_this_run": {
             "cricScore": 1,
             "currentMatches": 1,
             "match_info": 3,
-            "matches": 2,
-            "match_squad": 1
+            "matches": 2
         },
         "max_squad_calls_per_run": 4,
-        "hits_today_reported": 41,
+        "hits_today_reported": 48,
         "hits_limit_reported": 100,
         "quota_exhausted": false,
         "api_last_error": null
@@ -69,22 +68,22 @@
         "final_reports_with_known_time": 2,
         "final_reports_with_weather": 2,
         "current_matches_rows": 25,
-        "current_matches_t20_rows": 4,
-        "current_matches_today_t20_rows": 0,
-        "cricscore_rows": 104,
-        "cricscore_t20_rows": 57,
+        "current_matches_t20_rows": 5,
+        "current_matches_today_t20_rows": 1,
+        "cricscore_rows": 101,
+        "cricscore_t20_rows": 52,
         "cricscore_today_t20_rows": 2,
         "cricketdata_rows": 50,
         "cricketdata_t20_rows": 25,
         "cricketdata_today_t20_rows": 1,
-        "merged_candidates": 75,
+        "merged_candidates": 70,
         "final_reports": 2
     },
     "summary": {
         "today_t20_count": 2,
-        "no_bet_or_high_caution": 1,
+        "no_bet_or_high_caution": 2,
         "wait": 0,
-        "data_clear": 1
+        "data_clear": 0
     },
     "matches": [
         {
@@ -102,8 +101,8 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "880a7f9c-6325-41c3-ad82-24244526a560",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Dec 31, 08:15 GMT",
+            "liveScoreText": "167/5 (20) | 103/10 (17.4)",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
             "liquidityProxyOnly": true,
@@ -333,49 +332,621 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2026-12-31T07:01:33.705857+00:00",
+                "matchDate": "2026-12-31",
+                "report": {
+                    "teamA": "Adelaide Strikers",
+                    "teamB": "Melbourne Stars",
+                    "name": "Adelaide Strikers vs Melbourne Stars",
+                    "matchType": "T20",
+                    "venue": "Adelaide Oval, Adelaide",
+                    "dateTimeGMT": "2026-12-31T08:15:00",
+                    "sourceDate": "2026-12-31",
+                    "matchTimeIST": "2026-12-31T13:45:00+05:30",
+                    "indiaDate": "2026-12-31",
+                    "series": "Big Bash League 2026-27",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "880a7f9c-6325-41c3-ad82-24244526a560",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Dec 31, 08:15 GMT",
+                    "marketTier": "PREMIUM COMPETITION",
+                    "marketVisibility": "PREMIUM / LIKELY LISTED",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": true,
+                    "competitiveBalance": {
+                        "label": "BALANCED",
+                        "balanceScore": 88.5,
+                        "teamAElo": 1450.7,
+                        "teamBElo": 1464.4,
+                        "eloMatchesA": 161,
+                        "eloMatchesB": 164,
+                        "eloGap": 13.7,
+                        "recentWinRateA": 40.0,
+                        "recentWinRateB": 50.0,
+                        "recentFormGapPct": 10.0,
+                        "headToHead": {
+                            "matches": 10,
+                            "teamAWins": 3,
+                            "teamBWins": 7,
+                            "recent": [
+                                {
+                                    "date": "2026-01-13",
+                                    "winner": "Melbourne Stars",
+                                    "marginType": "wickets",
+                                    "marginValue": 6.0
+                                },
+                                {
+                                    "date": "2025-12-23",
+                                    "winner": "Melbourne Stars",
+                                    "marginType": "wickets",
+                                    "marginValue": 6.0
+                                },
+                                {
+                                    "date": "2024-12-20",
+                                    "winner": "Adelaide Strikers",
+                                    "marginType": "runs",
+                                    "marginValue": 15.0
+                                },
+                                {
+                                    "date": "2023-12-31",
+                                    "winner": "Melbourne Stars",
+                                    "marginType": "wickets",
+                                    "marginValue": 7.0
+                                },
+                                {
+                                    "date": "2023-01-12",
+                                    "winner": "Melbourne Stars",
+                                    "marginType": "wickets",
+                                    "marginValue": 9.0
+                                },
+                                {
+                                    "date": "2022-12-31",
+                                    "winner": "Melbourne Stars",
+                                    "marginType": "runs",
+                                    "marginValue": 8.0
+                                },
+                                {
+                                    "date": "2022-01-15",
+                                    "winner": "Adelaide Strikers",
+                                    "marginType": "runs",
+                                    "marginValue": 23.0
+                                },
+                                {
+                                    "date": "2022-01-10",
+                                    "winner": "Melbourne Stars",
+                                    "marginType": "wickets",
+                                    "marginValue": 5.0
+                                },
+                                {
+                                    "date": "2021-01-15",
+                                    "winner": "Melbourne Stars",
+                                    "marginType": "runs",
+                                    "marginValue": 111.0
+                                },
+                                {
+                                    "date": "2021-01-11",
+                                    "winner": "Adelaide Strikers",
+                                    "marginType": "wickets",
+                                    "marginValue": 5.0
+                                }
+                            ]
+                        },
+                        "headToHeadGapPct": 40.0,
+                        "historicallyStrongerSide": "Melbourne Stars",
+                        "signals": [
+                            "Derived Elo gap 13.7",
+                            "Recent win-rate gap 10.0 percentage points",
+                            "Recent H2H win-share gap 40.0 percentage points"
+                        ],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "BALANCED",
+                    "swingScore": 80.6,
+                    "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 83,
+                        "swingProfile": "TWO-WAY SWING PROFILE",
+                        "swingScore": 80.6,
+                        "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                        "competitiveBalance": {
+                            "label": "BALANCED",
+                            "balanceScore": 88.5,
+                            "teamAElo": 1450.7,
+                            "teamBElo": 1464.4,
+                            "eloMatchesA": 161,
+                            "eloMatchesB": 164,
+                            "eloGap": 13.7,
+                            "recentWinRateA": 40.0,
+                            "recentWinRateB": 50.0,
+                            "recentFormGapPct": 10.0,
+                            "headToHead": {
+                                "matches": 10,
+                                "teamAWins": 3,
+                                "teamBWins": 7,
+                                "recent": [
+                                    {
+                                        "date": "2026-01-13",
+                                        "winner": "Melbourne Stars",
+                                        "marginType": "wickets",
+                                        "marginValue": 6.0
+                                    },
+                                    {
+                                        "date": "2025-12-23",
+                                        "winner": "Melbourne Stars",
+                                        "marginType": "wickets",
+                                        "marginValue": 6.0
+                                    },
+                                    {
+                                        "date": "2024-12-20",
+                                        "winner": "Adelaide Strikers",
+                                        "marginType": "runs",
+                                        "marginValue": 15.0
+                                    },
+                                    {
+                                        "date": "2023-12-31",
+                                        "winner": "Melbourne Stars",
+                                        "marginType": "wickets",
+                                        "marginValue": 7.0
+                                    },
+                                    {
+                                        "date": "2023-01-12",
+                                        "winner": "Melbourne Stars",
+                                        "marginType": "wickets",
+                                        "marginValue": 9.0
+                                    },
+                                    {
+                                        "date": "2022-12-31",
+                                        "winner": "Melbourne Stars",
+                                        "marginType": "runs",
+                                        "marginValue": 8.0
+                                    },
+                                    {
+                                        "date": "2022-01-15",
+                                        "winner": "Adelaide Strikers",
+                                        "marginType": "runs",
+                                        "marginValue": 23.0
+                                    },
+                                    {
+                                        "date": "2022-01-10",
+                                        "winner": "Melbourne Stars",
+                                        "marginType": "wickets",
+                                        "marginValue": 5.0
+                                    },
+                                    {
+                                        "date": "2021-01-15",
+                                        "winner": "Melbourne Stars",
+                                        "marginType": "runs",
+                                        "marginValue": 111.0
+                                    },
+                                    {
+                                        "date": "2021-01-11",
+                                        "winner": "Adelaide Strikers",
+                                        "marginType": "wickets",
+                                        "marginValue": 5.0
+                                    }
+                                ]
+                            },
+                            "headToHeadGapPct": 40.0,
+                            "historicallyStrongerSide": "Melbourne Stars",
+                            "signals": [
+                                "Derived Elo gap 13.7",
+                                "Recent win-rate gap 10.0 percentage points",
+                                "Recent H2H win-share gap 40.0 percentage points"
+                            ],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [
+                            "Historically two-way venue: 47.6% chasing wins",
+                            "Middle-overs wicket volatility: 4.43 wickets/match in overs 7-14"
+                        ],
+                        "swingPenalties": [],
+                        "scoreComponents": [
+                            {
+                                "name": "competitive_balance",
+                                "score": 88.5,
+                                "weight": 0.35
+                            },
+                            {
+                                "name": "venue_two_way",
+                                "score": 95.2,
+                                "weight": 0.2
+                            },
+                            {
+                                "name": "middle_over_volatility",
+                                "score": 73.8,
+                                "weight": 0.15
+                            },
+                            {
+                                "name": "weather",
+                                "score": 70.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 100.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "CricketData match_squad"
+                    },
+                    "squadSummary": {
+                        "status": "SQUAD AVAILABLE — XI PENDING",
+                        "teams": {
+                            "Adelaide Strikers": {
+                                "players": 16,
+                                "knownBowlingStyles": 12,
+                                "spinOptions": 1,
+                                "paceOptions": 8,
+                                "roleCounts": {
+                                    "batters": 6,
+                                    "allRounders": 4,
+                                    "bowlers": 4,
+                                    "keepers": 0
+                                },
+                                "playingFlagsPublished": 0
+                            },
+                            "Melbourne Stars": {
+                                "players": 19,
+                                "knownBowlingStyles": 17,
+                                "spinOptions": 0,
+                                "paceOptions": 12,
+                                "roleCounts": {
+                                    "batters": 5,
+                                    "allRounders": 7,
+                                    "bowlers": 7,
+                                    "keepers": 0
+                                },
+                                "playingFlagsPublished": 0
+                            }
+                        },
+                        "source": "CricketData match_squad"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS WATCHLIST",
+                        "dataConfidencePct": 86,
+                        "initialPrediction": "Melbourne Stars has a slight edge on the available pre-toss historical evidence.",
+                        "edgeTeam": "Melbourne Stars",
+                        "edgeStrength": "SLIGHT EDGE",
+                        "edgeScore": -1.27,
+                        "swingRead": "GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check.",
+                        "conditions": [
+                            "Historical first-innings baseline: 156.8",
+                            "Powerplay baseline: 44.3 runs / 1.35 wickets",
+                            "Two-way venue: 47.6% chasing wins",
+                            "Overs 7-14 wicket pressure: 4.43 wickets/match",
+                            "16th-over baseline: 8.2 runs; wicket in 33.5% of sampled innings",
+                            "Weather: rain 11%, dew LOW"
+                        ],
+                        "evidence": [
+                            "Elo: Adelaide Strikers 1450.7 vs Melbourne Stars 1464.4",
+                            "Recent form: 40.0% vs 50.0% wins",
+                            "H2H: 3-7 across 10 recent meetings"
+                        ],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": 156.83,
+                        "powerplayBaseline": 44.32,
+                        "powerplayWicketsBaseline": 1.35,
+                        "chasingWinPct": 47.58,
+                        "middleOversWicketsPerMatch": 4.43,
+                        "over16AvgRuns": 8.25,
+                        "over16WicketEventPct": 33.48,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                        "summary": "Melbourne Stars has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 4,
+                        "losses": 6,
+                        "winRatePct": 40.0,
+                        "avgMarginImpact": -0.097,
+                        "recent": [
+                            {
+                                "date": "2026-01-17",
+                                "winner": "Adelaide Strikers",
+                                "won": true,
+                                "venue": "Adelaide Oval",
+                                "marginType": "wickets",
+                                "marginValue": 8.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-01-13",
+                                "winner": "Melbourne Stars",
+                                "won": false,
+                                "venue": "Melbourne Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2026-01-11",
+                                "winner": "Perth Scorchers",
+                                "won": false,
+                                "venue": "Adelaide Oval",
+                                "marginType": "runs",
+                                "marginValue": 32.0,
+                                "marginImpact": -0.533
+                            },
+                            {
+                                "date": "2026-01-09",
+                                "winner": "Hobart Hurricanes",
+                                "won": false,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "runs",
+                                "marginValue": 37.0,
+                                "marginImpact": -0.617
+                            },
+                            {
+                                "date": "2026-01-06",
+                                "winner": "Adelaide Strikers",
+                                "won": true,
+                                "venue": "Adelaide Oval",
+                                "marginType": "runs",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.1
+                            },
+                            {
+                                "date": "2026-01-04",
+                                "winner": "Perth Scorchers",
+                                "won": false,
+                                "venue": "Perth Stadium",
+                                "marginType": "runs",
+                                "marginValue": 33.0,
+                                "marginImpact": -0.55
+                            },
+                            {
+                                "date": "2025-12-31",
+                                "winner": "Adelaide Strikers",
+                                "won": true,
+                                "venue": "Adelaide Oval",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": 0.875
+                            },
+                            {
+                                "date": "2025-12-27",
+                                "winner": "Brisbane Heat",
+                                "won": false,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "runs",
+                                "marginValue": 7.0,
+                                "marginImpact": -0.117
+                            },
+                            {
+                                "date": "2025-12-23",
+                                "winner": "Melbourne Stars",
+                                "won": false,
+                                "venue": "Adelaide Oval",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2025-12-17",
+                                "winner": "Adelaide Strikers",
+                                "won": true,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 3.0,
+                                "marginImpact": 0.375
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 10,
+                        "wins": 5,
+                        "losses": 5,
+                        "winRatePct": 50.0,
+                        "avgMarginImpact": 0.182,
+                        "recent": [
+                            {
+                                "date": "2026-01-21",
+                                "winner": "Hobart Hurricanes",
+                                "won": false,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "runs",
+                                "marginValue": 3.0,
+                                "marginImpact": -0.05
+                            },
+                            {
+                                "date": "2026-01-17",
+                                "winner": "Perth Scorchers",
+                                "won": false,
+                                "venue": "Perth Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2026-01-13",
+                                "winner": "Melbourne Stars",
+                                "won": true,
+                                "venue": "Melbourne Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2026-01-10",
+                                "winner": "Melbourne Stars",
+                                "won": true,
+                                "venue": "Docklands Stadium, Melbourne",
+                                "marginType": "wickets",
+                                "marginValue": 8.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2026-01-08",
+                                "winner": "Sydney Sixers",
+                                "won": false,
+                                "venue": "Melbourne Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2026-01-04",
+                                "winner": "Melbourne Renegades",
+                                "won": false,
+                                "venue": "Melbourne Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": -0.5
+                            },
+                            {
+                                "date": "2026-01-02",
+                                "winner": "Brisbane Heat",
+                                "won": false,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": -0.5
+                            },
+                            {
+                                "date": "2025-12-28",
+                                "winner": "Melbourne Stars",
+                                "won": true,
+                                "venue": "Manuka Oval, Canberra",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2025-12-26",
+                                "winner": "Melbourne Stars",
+                                "won": true,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": 0.875
+                            },
+                            {
+                                "date": "2025-12-23",
+                                "winner": "Melbourne Stars",
+                                "won": true,
+                                "venue": "Adelaide Oval",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            }
+                        ]
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2026-12-31T18:45:00+10:30",
+                        "temperature_c": 18.5,
+                        "humidity_pct": 44,
+                        "dew_point_c": 6.0,
+                        "rain_probability_pct": 11,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 17.6,
+                        "dew_risk": "LOW",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "18.5°C | RH 44% | Rain 11% | Wind 17.6 km/h",
+                    "dewRisk": "LOW",
+                    "tossBias": "47.58% Chasing Wins",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "44.32",
+                    "ppWicketsAvg": 1.35,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": 8.25,
+                    "over16WicketsPerInnings": 0.369,
+                    "over16WicketEventPct": 33.48,
+                    "over16SampleInnings": 233,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 4.43/match",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue T20 history (n=127)",
+                        "powerplay": "Cricsheet first-innings overs 1-6 (n=127)",
+                        "over16": "Cricsheet 16th-over history (n=233)",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification 4.74%"
+                    },
+                    "venueIntel": {
+                        "status": "OK",
+                        "matches": 127,
+                        "venue_confidence": 1.0,
+                        "avg_first_innings": 156.83,
+                        "powerplay_avg": 44.32,
+                        "powerplay_wickets_avg": 1.35,
+                        "chasing_win_pct": 47.58,
+                        "over16_sample_innings": 233,
+                        "over16_avg_runs": 8.25,
+                        "over16_wickets_per_innings": 0.369,
+                        "over16_wicket_event_pct": 33.48,
+                        "mid_overs_7_14_wickets": 563,
+                        "mid_overs_7_14_wickets_per_match": 4.43,
+                        "spin_classification_pct": 4.74,
+                        "spinner_7_14_wickets": null,
+                        "spin_wicket_share_pct": null,
+                        "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
+                    },
+                    "midOversWickets": 563,
+                    "midOversWicketsPerMatch": 4.43,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": 4.74,
+                    "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
+                    "noBetReasons": [],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-green",
+                    "strategyText": "Melbourne Stars has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "CricketData match_squad"
+                "source": "Not queried"
             },
             "squadSummary": {
-                "status": "SQUAD AVAILABLE — XI PENDING",
-                "teams": {
-                    "Adelaide Strikers": {
-                        "players": 16,
-                        "knownBowlingStyles": 12,
-                        "spinOptions": 1,
-                        "paceOptions": 8,
-                        "roleCounts": {
-                            "batters": 6,
-                            "allRounders": 4,
-                            "bowlers": 4,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    },
-                    "Melbourne Stars": {
-                        "players": 19,
-                        "knownBowlingStyles": 17,
-                        "spinOptions": 0,
-                        "paceOptions": 12,
-                        "roleCounts": {
-                            "batters": 5,
-                            "allRounders": 7,
-                            "bowlers": 7,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    }
-                },
-                "source": "CricketData match_squad"
+                "status": "NO SQUAD DATA",
+                "teams": {},
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS WATCHLIST",
-                "dataConfidencePct": 86,
+                "dataConfidencePct": 71,
                 "initialPrediction": "Melbourne Stars has a slight edge on the available pre-toss historical evidence.",
                 "edgeTeam": "Melbourne Stars",
                 "edgeStrength": "SLIGHT EDGE",
@@ -412,7 +983,7 @@
                 "over16AvgRuns": 8.25,
                 "over16WicketEventPct": 33.48,
                 "spinWicketSharePct": null,
-                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                "squadStatus": "NO SQUAD DATA",
                 "summary": "Melbourne Stars has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
             },
             "pendingGates": [
@@ -621,16 +1192,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-31T18:45:00+10:30",
-                "temperature_c": 18.5,
-                "humidity_pct": 44,
-                "dew_point_c": 6.0,
+                "temperature_c": 18.9,
+                "humidity_pct": 40,
+                "dew_point_c": 5.1,
                 "rain_probability_pct": 11,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 17.6,
+                "wind_kmh": 18.4,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "18.5°C | RH 44% | Rain 11% | Wind 17.6 km/h",
+            "weatherText": "18.9°C | RH 40% | Rain 11% | Wind 18.4 km/h",
             "dewRisk": "LOW",
             "tossBias": "47.58% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -649,7 +1220,7 @@
                 "tossBias": "Cricsheet venue T20 history (n=127)",
                 "powerplay": "Cricsheet first-innings overs 1-6 (n=127)",
                 "over16": "Cricsheet 16th-over history (n=233)",
-                "spinChoke": "Cricsheet overs 7-14; bowler-style classification 4.74%"
+                "spinChoke": "Cricsheet overs 7-14; bowler-style classification 4.58%"
             },
             "venueIntel": {
                 "status": "OK",
@@ -665,7 +1236,7 @@
                 "over16_wicket_event_pct": 33.48,
                 "mid_overs_7_14_wickets": 563,
                 "mid_overs_7_14_wickets_per_match": 4.43,
-                "spin_classification_pct": 4.74,
+                "spin_classification_pct": 4.58,
                 "spinner_7_14_wickets": null,
                 "spin_wicket_share_pct": null,
                 "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
@@ -673,14 +1244,16 @@
             "midOversWickets": 563,
             "midOversWicketsPerMatch": 4.43,
             "spinnerWickets7to14": null,
-            "spinClassificationPct": 4.74,
-            "verdict": "🟢 PRE-TOSS WATCHLIST — TOSS/PRICE CHECK REQUIRED",
-            "noBetReasons": [],
+            "spinClassificationPct": 4.58,
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
+            "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED"
+            ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
-            "badgeClass": "badge-green",
+            "badgeClass": "badge-red",
             "strategyText": "Melbourne Stars has a slight edge on the available pre-toss historical evidence. GOOD TWO-WAY PRE-TOSS PROFILE — suitable for a later price/liquidity check."
         },
         {
@@ -698,7 +1271,7 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "3422b63c-c85f-4a73-81c3-b387940fbd29",
-            "liveScoreText": null,
+            "liveScoreText": "60/2 (9.2) | 59/8 (20)",
             "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "LOW/UNKNOWN MARKET TIER",
             "marketVisibility": "SCHEDULE-ONLY / LOW-VISIBILITY",
