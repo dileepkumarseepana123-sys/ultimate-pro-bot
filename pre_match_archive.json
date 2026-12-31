@@ -332882,7 +332882,7 @@
         }
     },
     "adelaide strikers|melbourne stars|2026-12-31": {
-        "capturedAt": "2026-12-30T23:53:41.749540+00:00",
+        "capturedAt": "2026-12-31T07:01:33.705857+00:00",
         "matchDate": "2026-12-31",
         "report": {
             "teamA": "Adelaide Strikers",
@@ -333184,7 +333184,7 @@
                     "Two-way venue: 47.6% chasing wins",
                     "Overs 7-14 wicket pressure: 4.43 wickets/match",
                     "16th-over baseline: 8.2 runs; wicket in 33.5% of sampled innings",
-                    "Weather: rain 13%, dew LOW"
+                    "Weather: rain 11%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Adelaide Strikers 1450.7 vs Melbourne Stars 1464.4",
@@ -333418,16 +333418,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2026-12-31T18:45:00+10:30",
-                "temperature_c": 18.0,
-                "humidity_pct": 48,
-                "dew_point_c": 6.9,
-                "rain_probability_pct": 13,
+                "temperature_c": 18.5,
+                "humidity_pct": 44,
+                "dew_point_c": 6.0,
+                "rain_probability_pct": 11,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 17.2,
+                "wind_kmh": 17.6,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "18.0°C | RH 48% | Rain 13% | Wind 17.2 km/h",
+            "weatherText": "18.5°C | RH 44% | Rain 11% | Wind 17.6 km/h",
             "dewRisk": "LOW",
             "tossBias": "47.58% Chasing Wins",
             "tossTrend": "Historical venue trend",

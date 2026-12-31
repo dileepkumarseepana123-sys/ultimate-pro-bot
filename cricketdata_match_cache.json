@@ -21213,5 +21213,56 @@
       ],
       "series_id": "db2ae42c-2496-43c5-9af7-87010194c355"
     }
+  },
+  "7f0b7c87-5a35-4f48-8a48-e1cd8e83c3ec": {
+    "cachedAt": "2026-12-31T07:01:26.934401+00:00",
+    "data": {
+      "id": "7f0b7c87-5a35-4f48-8a48-e1cd8e83c3ec",
+      "name": "Canterbury vs Northern Districts, 13th Match, Super Smash 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 07, 02:45 GMT",
+      "venue": "Hagley Oval, Christchurch",
+      "date": "2027-01-07",
+      "dateTimeGMT": "2027-01-07T02:45:00",
+      "teams": [
+        "Canterbury",
+        "Northern Districts"
+      ],
+      "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba"
+    }
+  },
+  "84d0714c-7771-4d51-93e4-9be0fe3d2fe4": {
+    "cachedAt": "2026-12-31T07:01:27.129053+00:00",
+    "data": {
+      "id": "84d0714c-7771-4d51-93e4-9be0fe3d2fe4",
+      "name": "Wellington vs Central Stags, 14th Match, Super Smash 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 07, 03:15 GMT",
+      "venue": "Basin Reserve, Wellington",
+      "date": "2027-01-07",
+      "dateTimeGMT": "2027-01-07T03:15:00",
+      "teams": [
+        "Wellington",
+        "Central Stags"
+      ],
+      "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba"
+    }
+  },
+  "d0ce7367-30da-4493-a77b-7286f99b897c": {
+    "cachedAt": "2026-12-31T07:01:27.322025+00:00",
+    "data": {
+      "id": "d0ce7367-30da-4493-a77b-7286f99b897c",
+      "name": "Otago vs Auckland, 15th Match, Super Smash 2026-27",
+      "matchType": "t20",
+      "status": "Match starts at Jan 07, 03:20 GMT",
+      "venue": "University Oval, Dunedin",
+      "date": "2027-01-07",
+      "dateTimeGMT": "2027-01-07T03:20:00",
+      "teams": [
+        "Otago",
+        "Auckland"
+      ],
+      "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba"
+    }
   }
 }
