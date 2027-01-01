@@ -1,5 +1,5 @@
 {
-    "last_updated": "2027-01-01T07:26:41.181262+00:00",
+    "last_updated": "2027-01-01T18:24:20.299183+00:00",
     "scanner_status": {
         "state": "OK",
         "stale": false,
@@ -22,22 +22,22 @@
         "cricscore_calls_this_run": 1,
         "current_matches_calls_this_run": 1,
         "match_list_calls_this_run": 2,
-        "match_info_calls_this_run": 0,
-        "match_info_cache_hits_this_run": 98,
-        "match_info_enriched_rows": 98,
-        "match_info_cache_size": 1259,
+        "match_info_calls_this_run": 1,
+        "match_info_cache_hits_this_run": 95,
+        "match_info_enriched_rows": 96,
+        "match_info_cache_size": 1260,
         "max_match_info_lookups_per_run": 8,
-        "squad_calls_this_run": 1,
+        "squad_calls_this_run": 0,
         "squad_cache_hits_this_run": 0,
         "squad_cache_size": 356,
         "endpoint_calls_this_run": {
             "cricScore": 1,
             "currentMatches": 1,
-            "matches": 2,
-            "match_squad": 1
+            "match_info": 1,
+            "matches": 2
         },
         "max_squad_calls_per_run": 4,
-        "hits_today_reported": 38,
+        "hits_today_reported": 43,
         "hits_limit_reported": 100,
         "quota_exhausted": false,
         "api_last_error": null
@@ -70,19 +70,19 @@
         "current_matches_rows": 25,
         "current_matches_t20_rows": 8,
         "current_matches_today_t20_rows": 0,
-        "cricscore_rows": 99,
-        "cricscore_t20_rows": 50,
+        "cricscore_rows": 97,
+        "cricscore_t20_rows": 48,
         "cricscore_today_t20_rows": 2,
         "cricketdata_rows": 50,
         "cricketdata_t20_rows": 25,
         "cricketdata_today_t20_rows": 0,
-        "merged_candidates": 70,
+        "merged_candidates": 68,
         "final_reports": 2
     },
     "summary": {
         "today_t20_count": 2,
-        "no_bet_or_high_caution": 1,
-        "wait": 1,
+        "no_bet_or_high_caution": 2,
+        "wait": 0,
         "data_clear": 0
     },
     "matches": [
@@ -101,8 +101,8 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "3372d83a-023e-4723-8b46-6978778cbe5d",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Jan 01, 08:15 GMT",
+            "liveScoreText": "159/2 (17.4) | 155/7 (20)",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
             "liquidityProxyOnly": true,
@@ -319,56 +319,598 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2027-01-01T07:26:40.808175+00:00",
+                "matchDate": "2027-01-01",
+                "report": {
+                    "teamA": "Brisbane Heat",
+                    "teamB": "Hobart Hurricanes",
+                    "name": "Brisbane Heat vs Hobart Hurricanes",
+                    "matchType": "T20",
+                    "venue": "The Gabba, Brisbane",
+                    "dateTimeGMT": "2027-01-01T08:15:00",
+                    "sourceDate": "2027-01-01",
+                    "matchTimeIST": "2027-01-01T13:45:00+05:30",
+                    "indiaDate": "2027-01-01",
+                    "series": "Big Bash League 2026-27",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "3372d83a-023e-4723-8b46-6978778cbe5d",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Jan 01, 08:15 GMT",
+                    "marketTier": "PREMIUM COMPETITION",
+                    "marketVisibility": "PREMIUM / LIKELY LISTED",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": true,
+                    "competitiveBalance": {
+                        "label": "BALANCED",
+                        "balanceScore": 84.3,
+                        "teamAElo": 1508.0,
+                        "teamBElo": 1549.9,
+                        "eloMatchesA": 160,
+                        "eloMatchesB": 159,
+                        "eloGap": 41.9,
+                        "recentWinRateA": 50.0,
+                        "recentWinRateB": 66.7,
+                        "recentFormGapPct": 16.7,
+                        "headToHead": {
+                            "matches": 10,
+                            "teamAWins": 6,
+                            "teamBWins": 4,
+                            "recent": [
+                                {
+                                    "date": "2026-01-14",
+                                    "winner": "Brisbane Heat",
+                                    "marginType": "runs",
+                                    "marginValue": 3.0
+                                },
+                                {
+                                    "date": "2025-01-16",
+                                    "winner": "Hobart Hurricanes",
+                                    "marginType": "wickets",
+                                    "marginValue": 5.0
+                                },
+                                {
+                                    "date": "2024-01-07",
+                                    "winner": "Brisbane Heat",
+                                    "marginType": "runs",
+                                    "marginValue": 1.0
+                                },
+                                {
+                                    "date": "2023-01-25",
+                                    "winner": "Hobart Hurricanes",
+                                    "marginType": "runs",
+                                    "marginValue": 2.0
+                                },
+                                {
+                                    "date": "2023-01-20",
+                                    "winner": "Brisbane Heat",
+                                    "marginType": "runs",
+                                    "marginValue": 12.0
+                                },
+                                {
+                                    "date": "2022-01-08",
+                                    "winner": "Hobart Hurricanes",
+                                    "marginType": "wickets",
+                                    "marginValue": 8.0
+                                },
+                                {
+                                    "date": "2022-01-01",
+                                    "winner": "Brisbane Heat",
+                                    "marginType": "runs",
+                                    "marginValue": 14.0
+                                },
+                                {
+                                    "date": "2020-12-30",
+                                    "winner": "Hobart Hurricanes",
+                                    "marginType": "runs",
+                                    "marginValue": 1.0
+                                },
+                                {
+                                    "date": "2020-12-27",
+                                    "winner": "Brisbane Heat",
+                                    "marginType": "wickets",
+                                    "marginValue": 4.0
+                                },
+                                {
+                                    "date": "2020-01-09",
+                                    "winner": "Brisbane Heat",
+                                    "marginType": "wickets",
+                                    "marginValue": 5.0
+                                }
+                            ]
+                        },
+                        "headToHeadGapPct": 20.0,
+                        "historicallyStrongerSide": "Hobart Hurricanes",
+                        "signals": [
+                            "Derived Elo gap 41.9",
+                            "Recent win-rate gap 16.7 percentage points",
+                            "Recent H2H win-share gap 20.0 percentage points"
+                        ],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "BALANCED",
+                    "swingScore": 72.6,
+                    "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 67,
+                        "swingProfile": "CONDITIONAL SWING PROFILE",
+                        "swingScore": 72.6,
+                        "strategyLabel": "HIGH SWING POTENTIAL — PRICE CHECK REQUIRED",
+                        "competitiveBalance": {
+                            "label": "BALANCED",
+                            "balanceScore": 84.3,
+                            "teamAElo": 1508.0,
+                            "teamBElo": 1549.9,
+                            "eloMatchesA": 160,
+                            "eloMatchesB": 159,
+                            "eloGap": 41.9,
+                            "recentWinRateA": 50.0,
+                            "recentWinRateB": 66.7,
+                            "recentFormGapPct": 16.7,
+                            "headToHead": {
+                                "matches": 10,
+                                "teamAWins": 6,
+                                "teamBWins": 4,
+                                "recent": [
+                                    {
+                                        "date": "2026-01-14",
+                                        "winner": "Brisbane Heat",
+                                        "marginType": "runs",
+                                        "marginValue": 3.0
+                                    },
+                                    {
+                                        "date": "2025-01-16",
+                                        "winner": "Hobart Hurricanes",
+                                        "marginType": "wickets",
+                                        "marginValue": 5.0
+                                    },
+                                    {
+                                        "date": "2024-01-07",
+                                        "winner": "Brisbane Heat",
+                                        "marginType": "runs",
+                                        "marginValue": 1.0
+                                    },
+                                    {
+                                        "date": "2023-01-25",
+                                        "winner": "Hobart Hurricanes",
+                                        "marginType": "runs",
+                                        "marginValue": 2.0
+                                    },
+                                    {
+                                        "date": "2023-01-20",
+                                        "winner": "Brisbane Heat",
+                                        "marginType": "runs",
+                                        "marginValue": 12.0
+                                    },
+                                    {
+                                        "date": "2022-01-08",
+                                        "winner": "Hobart Hurricanes",
+                                        "marginType": "wickets",
+                                        "marginValue": 8.0
+                                    },
+                                    {
+                                        "date": "2022-01-01",
+                                        "winner": "Brisbane Heat",
+                                        "marginType": "runs",
+                                        "marginValue": 14.0
+                                    },
+                                    {
+                                        "date": "2020-12-30",
+                                        "winner": "Hobart Hurricanes",
+                                        "marginType": "runs",
+                                        "marginValue": 1.0
+                                    },
+                                    {
+                                        "date": "2020-12-27",
+                                        "winner": "Brisbane Heat",
+                                        "marginType": "wickets",
+                                        "marginValue": 4.0
+                                    },
+                                    {
+                                        "date": "2020-01-09",
+                                        "winner": "Brisbane Heat",
+                                        "marginType": "wickets",
+                                        "marginValue": 5.0
+                                    }
+                                ]
+                            },
+                            "headToHeadGapPct": 20.0,
+                            "historicallyStrongerSide": "Hobart Hurricanes",
+                            "signals": [
+                                "Derived Elo gap 41.9",
+                                "Recent win-rate gap 16.7 percentage points",
+                                "Recent H2H win-share gap 20.0 percentage points"
+                            ],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [],
+                        "swingPenalties": [],
+                        "scoreComponents": [
+                            {
+                                "name": "competitive_balance",
+                                "score": 84.3,
+                                "weight": 0.35
+                            },
+                            {
+                                "name": "weather",
+                                "score": 70.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 100.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "CricketData match_squad"
+                    },
+                    "squadSummary": {
+                        "status": "SQUAD AVAILABLE — XI PENDING",
+                        "teams": {
+                            "Brisbane Heat": {
+                                "players": 20,
+                                "knownBowlingStyles": 18,
+                                "spinOptions": 1,
+                                "paceOptions": 11,
+                                "roleCounts": {
+                                    "batters": 7,
+                                    "allRounders": 8,
+                                    "bowlers": 4,
+                                    "keepers": 0
+                                },
+                                "playingFlagsPublished": 0
+                            },
+                            "Hobart Hurricanes": {
+                                "players": 16,
+                                "knownBowlingStyles": 14,
+                                "spinOptions": 0,
+                                "paceOptions": 9,
+                                "roleCounts": {
+                                    "batters": 6,
+                                    "allRounders": 3,
+                                    "bowlers": 7,
+                                    "keepers": 0
+                                },
+                                "playingFlagsPublished": 0
+                            }
+                        },
+                        "source": "CricketData match_squad"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS DATA LIMITED",
+                        "dataConfidencePct": 71,
+                        "initialPrediction": "Hobart Hurricanes has a slight edge on the available pre-toss historical evidence.",
+                        "edgeTeam": "Hobart Hurricanes",
+                        "edgeStrength": "SLIGHT EDGE",
+                        "edgeScore": -1.06,
+                        "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
+                        "conditions": [
+                            "Weather: rain 5%, dew LOW"
+                        ],
+                        "evidence": [
+                            "Elo: Brisbane Heat 1508.0 vs Hobart Hurricanes 1549.9",
+                            "Recent form: 50.0% vs 66.7% wins",
+                            "H2H: 6-4 across 10 recent meetings"
+                        ],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": null,
+                        "powerplayBaseline": null,
+                        "powerplayWicketsBaseline": null,
+                        "chasingWinPct": null,
+                        "middleOversWicketsPerMatch": null,
+                        "over16AvgRuns": null,
+                        "over16WicketEventPct": null,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                        "summary": "Hobart Hurricanes has a slight edge on the available pre-toss historical evidence. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 5,
+                        "losses": 5,
+                        "winRatePct": 50.0,
+                        "avgMarginImpact": -0.013,
+                        "recent": [
+                            {
+                                "date": "2026-01-18",
+                                "winner": "Sydney Sixers",
+                                "won": false,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2026-01-14",
+                                "winner": "Brisbane Heat",
+                                "won": true,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "runs",
+                                "marginValue": 3.0,
+                                "marginImpact": 0.05
+                            },
+                            {
+                                "date": "2026-01-10",
+                                "winner": "Brisbane Heat",
+                                "won": true,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": 0.875
+                            },
+                            {
+                                "date": "2026-01-05",
+                                "winner": "Sydney Sixers",
+                                "won": false,
+                                "venue": "International Sports Stadium, Coffs Harbour",
+                                "marginType": "wickets",
+                                "marginValue": 3.0,
+                                "marginImpact": -0.375
+                            },
+                            {
+                                "date": "2026-01-02",
+                                "winner": "Brisbane Heat",
+                                "won": true,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            },
+                            {
+                                "date": "2025-12-31",
+                                "winner": "Adelaide Strikers",
+                                "won": false,
+                                "venue": "Adelaide Oval",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": -0.875
+                            },
+                            {
+                                "date": "2025-12-27",
+                                "winner": "Brisbane Heat",
+                                "won": true,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "runs",
+                                "marginValue": 7.0,
+                                "marginImpact": 0.117
+                            },
+                            {
+                                "date": "2025-12-22",
+                                "winner": "Sydney Thunder",
+                                "won": false,
+                                "venue": "Manuka Oval, Canberra",
+                                "marginType": "runs",
+                                "marginValue": 34.0,
+                                "marginImpact": -0.567
+                            },
+                            {
+                                "date": "2025-12-19",
+                                "winner": "Brisbane Heat",
+                                "won": true,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "wickets",
+                                "marginValue": 8.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2025-12-15",
+                                "winner": "Melbourne Renegades",
+                                "won": false,
+                                "venue": "GMHBA Stadium, South Geelong, Victoria",
+                                "marginType": "runs",
+                                "marginValue": 14.0,
+                                "marginImpact": -0.233
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 10,
+                        "wins": 6,
+                        "losses": 3,
+                        "winRatePct": 66.7,
+                        "avgMarginImpact": 0.181,
+                        "recent": [
+                            {
+                                "date": "2026-01-23",
+                                "winner": "Sydney Sixers",
+                                "won": false,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": "runs",
+                                "marginValue": 57.0,
+                                "marginImpact": -0.95
+                            },
+                            {
+                                "date": "2026-01-21",
+                                "winner": "Hobart Hurricanes",
+                                "won": true,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "runs",
+                                "marginValue": 3.0,
+                                "marginImpact": 0.05
+                            },
+                            {
+                                "date": "2026-01-14",
+                                "winner": "Brisbane Heat",
+                                "won": false,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "runs",
+                                "marginValue": 3.0,
+                                "marginImpact": -0.05
+                            },
+                            {
+                                "date": "2026-01-11",
+                                "winner": null,
+                                "won": null,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": null,
+                                "marginValue": null,
+                                "marginImpact": 0.0
+                            },
+                            {
+                                "date": "2026-01-09",
+                                "winner": "Hobart Hurricanes",
+                                "won": true,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "runs",
+                                "marginValue": 37.0,
+                                "marginImpact": 0.617
+                            },
+                            {
+                                "date": "2026-01-03",
+                                "winner": "Hobart Hurricanes",
+                                "won": true,
+                                "venue": "Sydney Showground Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2026-01-01",
+                                "winner": "Perth Scorchers",
+                                "won": false,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "runs",
+                                "marginValue": 40.0,
+                                "marginImpact": -0.667
+                            },
+                            {
+                                "date": "2025-12-29",
+                                "winner": "Hobart Hurricanes",
+                                "won": true,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            },
+                            {
+                                "date": "2025-12-26",
+                                "winner": "Hobart Hurricanes",
+                                "won": true,
+                                "venue": "Perth Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            },
+                            {
+                                "date": "2025-12-21",
+                                "winner": "Hobart Hurricanes",
+                                "won": true,
+                                "venue": "GMHBA Stadium, South Geelong, Victoria",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": 0.875
+                            }
+                        ]
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2027-01-01T18:15:00+10:00",
+                        "temperature_c": 25.0,
+                        "humidity_pct": 70,
+                        "dew_point_c": 19.2,
+                        "rain_probability_pct": 5,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 14.7,
+                        "dew_risk": "LOW",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "25.0°C | RH 70% | Rain 5% | Wind 14.7 km/h",
+                    "dewRisk": "LOW",
+                    "tossBias": "UNKNOWN",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "UNKNOWN",
+                    "ppWicketsAvg": null,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": null,
+                    "over16WicketsPerInnings": null,
+                    "over16WicketEventPct": null,
+                    "over16SampleInnings": null,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "UNKNOWN",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue history insufficient/UNKNOWN",
+                        "powerplay": "Cricsheet venue history insufficient/UNKNOWN",
+                        "over16": "Cricsheet 16th-over history insufficient/UNKNOWN",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification UNKNOWN"
+                    },
+                    "venueIntel": {
+                        "status": "NO DATA / UNKNOWN VENUE",
+                        "matches": 0,
+                        "venue_confidence": 0.556
+                    },
+                    "midOversWickets": null,
+                    "midOversWicketsPerMatch": null,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": null,
+                    "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
+                    "noBetReasons": [
+                        "NO DATA / UNKNOWN VENUE"
+                    ],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-yellow",
+                    "strategyText": "Hobart Hurricanes has a slight edge on the available pre-toss historical evidence. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "CricketData match_squad"
+                "source": "Not queried"
             },
             "squadSummary": {
-                "status": "SQUAD AVAILABLE — XI PENDING",
-                "teams": {
-                    "Brisbane Heat": {
-                        "players": 20,
-                        "knownBowlingStyles": 18,
-                        "spinOptions": 1,
-                        "paceOptions": 11,
-                        "roleCounts": {
-                            "batters": 7,
-                            "allRounders": 8,
-                            "bowlers": 4,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    },
-                    "Hobart Hurricanes": {
-                        "players": 16,
-                        "knownBowlingStyles": 14,
-                        "spinOptions": 0,
-                        "paceOptions": 9,
-                        "roleCounts": {
-                            "batters": 6,
-                            "allRounders": 3,
-                            "bowlers": 7,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    }
-                },
-                "source": "CricketData match_squad"
+                "status": "NO SQUAD DATA",
+                "teams": {},
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS DATA LIMITED",
-                "dataConfidencePct": 71,
+                "dataConfidencePct": 57,
                 "initialPrediction": "Hobart Hurricanes has a slight edge on the available pre-toss historical evidence.",
                 "edgeTeam": "Hobart Hurricanes",
                 "edgeStrength": "SLIGHT EDGE",
                 "edgeScore": -1.06,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 5%, dew LOW"
+                    "Weather: rain 11%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Brisbane Heat 1508.0 vs Hobart Hurricanes 1549.9",
@@ -393,7 +935,7 @@
                 "over16AvgRuns": null,
                 "over16WicketEventPct": null,
                 "spinWicketSharePct": null,
-                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                "squadStatus": "NO SQUAD DATA",
                 "summary": "Hobart Hurricanes has a slight edge on the available pre-toss historical evidence. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
             },
             "pendingGates": [
@@ -602,16 +1144,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2027-01-01T18:15:00+10:00",
-                "temperature_c": 25.0,
-                "humidity_pct": 70,
-                "dew_point_c": 19.2,
-                "rain_probability_pct": 5,
+                "temperature_c": 24.9,
+                "humidity_pct": 71,
+                "dew_point_c": 19.4,
+                "rain_probability_pct": 11,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 14.7,
+                "wind_kmh": 14.1,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "25.0°C | RH 70% | Rain 5% | Wind 14.7 km/h",
+            "weatherText": "24.9°C | RH 71% | Rain 11% | Wind 14.1 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -641,15 +1183,16 @@
             "midOversWicketsPerMatch": null,
             "spinnerWickets7to14": null,
             "spinClassificationPct": null,
-            "verdict": "🟡 PRE-TOSS DATA LIMITED — KEEP WATCHING",
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
             "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED",
                 "NO DATA / UNKNOWN VENUE"
             ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
             ],
-            "badgeClass": "badge-yellow",
+            "badgeClass": "badge-red",
             "strategyText": "Hobart Hurricanes has a slight edge on the available pre-toss historical evidence. DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence."
         },
         {
@@ -667,7 +1210,7 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
-            "liveScoreText": "88/2 (7.4) | 164/5 (20)",
+            "liveScoreText": "163/9 (20) | 164/5 (20)",
             "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
@@ -1523,7 +2066,7 @@
                     "Chase-lean venue: 60.9% chasing wins",
                     "Overs 7-14 wicket pressure: 3.96 wickets/match",
                     "16th-over baseline: 8.1 runs; wicket in 35.5% of sampled innings",
-                    "Weather: rain 7%, dew LOW"
+                    "Weather: rain 1%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Melbourne Renegades 1392.6 vs Sydney Sixers 1586.4",
@@ -1760,13 +2303,13 @@
                 "temperature_c": 20.4,
                 "humidity_pct": 43,
                 "dew_point_c": 7.5,
-                "rain_probability_pct": 7,
+                "rain_probability_pct": 1,
                 "precipitation_mm": 0.0,
                 "wind_kmh": 9.7,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "20.4°C | RH 43% | Rain 7% | Wind 9.7 km/h",
+            "weatherText": "20.4°C | RH 43% | Rain 1% | Wind 9.7 km/h",
             "dewRisk": "LOW",
             "tossBias": "60.91% Chasing Wins",
             "tossTrend": "Historical venue trend",
