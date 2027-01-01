@@ -334082,7 +334082,7 @@
         }
     },
     "brisbane heat|hobart hurricanes|2027-01-01": {
-        "capturedAt": "2026-12-31T23:49:32.610162+00:00",
+        "capturedAt": "2027-01-01T07:26:40.808175+00:00",
         "matchDate": "2027-01-01",
         "report": {
             "teamA": "Brisbane Heat",
@@ -334366,7 +334366,7 @@
                 "edgeScore": -1.06,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 0%, dew LOW"
+                    "Weather: rain 5%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Brisbane Heat 1508.0 vs Hobart Hurricanes 1549.9",
@@ -334600,16 +334600,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2027-01-01T18:15:00+10:00",
-                "temperature_c": 24.8,
-                "humidity_pct": 69,
-                "dew_point_c": 18.7,
-                "rain_probability_pct": 0,
+                "temperature_c": 25.0,
+                "humidity_pct": 70,
+                "dew_point_c": 19.2,
+                "rain_probability_pct": 5,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 13.5,
+                "wind_kmh": 14.7,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "24.8°C | RH 69% | Rain 0% | Wind 13.5 km/h",
+            "weatherText": "25.0°C | RH 70% | Rain 5% | Wind 14.7 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",

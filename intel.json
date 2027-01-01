@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31T23:49:32.936405+00:00",
+    "last_updated": "2027-01-01T07:26:41.181262+00:00",
     "scanner_status": {
         "state": "OK",
         "stale": false,
@@ -23,21 +23,21 @@
         "current_matches_calls_this_run": 1,
         "match_list_calls_this_run": 2,
         "match_info_calls_this_run": 0,
-        "match_info_cache_hits_this_run": 100,
-        "match_info_enriched_rows": 100,
+        "match_info_cache_hits_this_run": 98,
+        "match_info_enriched_rows": 98,
         "match_info_cache_size": 1259,
         "max_match_info_lookups_per_run": 8,
-        "squad_calls_this_run": 2,
+        "squad_calls_this_run": 1,
         "squad_cache_hits_this_run": 0,
         "squad_cache_size": 356,
         "endpoint_calls_this_run": {
             "cricScore": 1,
             "currentMatches": 1,
             "matches": 2,
-            "match_squad": 2
+            "match_squad": 1
         },
         "max_squad_calls_per_run": 4,
-        "hits_today_reported": 24,
+        "hits_today_reported": 38,
         "hits_limit_reported": 100,
         "quota_exhausted": false,
         "api_last_error": null
@@ -70,8 +70,8 @@
         "current_matches_rows": 25,
         "current_matches_t20_rows": 8,
         "current_matches_today_t20_rows": 0,
-        "cricscore_rows": 101,
-        "cricscore_t20_rows": 52,
+        "cricscore_rows": 99,
+        "cricscore_t20_rows": 50,
         "cricscore_today_t20_rows": 2,
         "cricketdata_rows": 50,
         "cricketdata_t20_rows": 25,
@@ -368,7 +368,7 @@
                 "edgeScore": -1.06,
                 "swingRead": "DATA-LIMITED / CONDITIONAL — keep on the board but require stronger toss/market evidence.",
                 "conditions": [
-                    "Weather: rain 0%, dew LOW"
+                    "Weather: rain 5%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Brisbane Heat 1508.0 vs Hobart Hurricanes 1549.9",
@@ -602,16 +602,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2027-01-01T18:15:00+10:00",
-                "temperature_c": 24.8,
-                "humidity_pct": 69,
-                "dew_point_c": 18.7,
-                "rain_probability_pct": 0,
+                "temperature_c": 25.0,
+                "humidity_pct": 70,
+                "dew_point_c": 19.2,
+                "rain_probability_pct": 5,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 13.5,
+                "wind_kmh": 14.7,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "24.8°C | RH 69% | Rain 0% | Wind 13.5 km/h",
+            "weatherText": "25.0°C | RH 70% | Rain 5% | Wind 14.7 km/h",
             "dewRisk": "LOW",
             "tossBias": "UNKNOWN",
             "tossTrend": "Historical venue trend",
@@ -667,8 +667,8 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Jan 01, 05:00 GMT",
+            "liveScoreText": "88/2 (7.4) | 164/5 (20)",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
             "liquidityProxyOnly": true,
@@ -897,49 +897,621 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2026-12-31T23:49:32.610143+00:00",
+                "matchDate": "2027-01-01",
+                "report": {
+                    "teamA": "Melbourne Renegades",
+                    "teamB": "Sydney Sixers",
+                    "name": "Melbourne Renegades vs Sydney Sixers",
+                    "matchType": "T20",
+                    "venue": "Melbourne Cricket Ground, Melbourne",
+                    "dateTimeGMT": "2027-01-01T05:00:00",
+                    "sourceDate": "2027-01-01",
+                    "matchTimeIST": "2027-01-01T10:30:00+05:30",
+                    "indiaDate": "2027-01-01",
+                    "series": "Big Bash League 2026-27",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Jan 01, 05:00 GMT",
+                    "marketTier": "PREMIUM COMPETITION",
+                    "marketVisibility": "PREMIUM / LIKELY LISTED",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": true,
+                    "competitiveBalance": {
+                        "label": "STRONG GAP",
+                        "balanceScore": 38.5,
+                        "teamAElo": 1392.6,
+                        "teamBElo": 1586.4,
+                        "eloMatchesA": 157,
+                        "eloMatchesB": 166,
+                        "eloGap": 193.8,
+                        "recentWinRateA": 30.0,
+                        "recentWinRateB": 66.7,
+                        "recentFormGapPct": 36.7,
+                        "headToHead": {
+                            "matches": 10,
+                            "teamAWins": 0,
+                            "teamBWins": 10,
+                            "recent": [
+                                {
+                                    "date": "2026-01-01",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "wickets",
+                                    "marginValue": 6.0
+                                },
+                                {
+                                    "date": "2024-12-16",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "wickets",
+                                    "marginValue": 5.0
+                                },
+                                {
+                                    "date": "2023-12-08",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "runs",
+                                    "marginValue": 8.0
+                                },
+                                {
+                                    "date": "2022-12-30",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "wickets",
+                                    "marginValue": 6.0
+                                },
+                                {
+                                    "date": "2022-12-28",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "runs",
+                                    "marginValue": 34.0
+                                },
+                                {
+                                    "date": "2022-01-11",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "runs",
+                                    "marginValue": 45.0
+                                },
+                                {
+                                    "date": "2020-12-29",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "wickets",
+                                    "marginValue": 2.0
+                                },
+                                {
+                                    "date": "2020-12-13",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "runs",
+                                    "marginValue": 145.0
+                                },
+                                {
+                                    "date": "2020-01-25",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "wickets",
+                                    "marginValue": 7.0
+                                },
+                                {
+                                    "date": "2020-01-02",
+                                    "winner": "Sydney Sixers",
+                                    "marginType": "wickets",
+                                    "marginValue": 6.0
+                                }
+                            ]
+                        },
+                        "headToHeadGapPct": 100.0,
+                        "historicallyStrongerSide": "Sydney Sixers",
+                        "signals": [
+                            "Derived Elo gap 193.8",
+                            "Recent win-rate gap 36.7 percentage points",
+                            "Recent H2H win-share gap 100.0 percentage points"
+                        ],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "STRONG GAP",
+                    "swingScore": 55.0,
+                    "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 83,
+                        "swingProfile": "STRONG SKILL-GAP CAUTION",
+                        "swingScore": 55.0,
+                        "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                        "competitiveBalance": {
+                            "label": "STRONG GAP",
+                            "balanceScore": 38.5,
+                            "teamAElo": 1392.6,
+                            "teamBElo": 1586.4,
+                            "eloMatchesA": 157,
+                            "eloMatchesB": 166,
+                            "eloGap": 193.8,
+                            "recentWinRateA": 30.0,
+                            "recentWinRateB": 66.7,
+                            "recentFormGapPct": 36.7,
+                            "headToHead": {
+                                "matches": 10,
+                                "teamAWins": 0,
+                                "teamBWins": 10,
+                                "recent": [
+                                    {
+                                        "date": "2026-01-01",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "wickets",
+                                        "marginValue": 6.0
+                                    },
+                                    {
+                                        "date": "2024-12-16",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "wickets",
+                                        "marginValue": 5.0
+                                    },
+                                    {
+                                        "date": "2023-12-08",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "runs",
+                                        "marginValue": 8.0
+                                    },
+                                    {
+                                        "date": "2022-12-30",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "wickets",
+                                        "marginValue": 6.0
+                                    },
+                                    {
+                                        "date": "2022-12-28",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "runs",
+                                        "marginValue": 34.0
+                                    },
+                                    {
+                                        "date": "2022-01-11",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "runs",
+                                        "marginValue": 45.0
+                                    },
+                                    {
+                                        "date": "2020-12-29",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "wickets",
+                                        "marginValue": 2.0
+                                    },
+                                    {
+                                        "date": "2020-12-13",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "runs",
+                                        "marginValue": 145.0
+                                    },
+                                    {
+                                        "date": "2020-01-25",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "wickets",
+                                        "marginValue": 7.0
+                                    },
+                                    {
+                                        "date": "2020-01-02",
+                                        "winner": "Sydney Sixers",
+                                        "marginType": "wickets",
+                                        "marginValue": 6.0
+                                    }
+                                ]
+                            },
+                            "headToHeadGapPct": 100.0,
+                            "historicallyStrongerSide": "Sydney Sixers",
+                            "signals": [
+                                "Derived Elo gap 193.8",
+                                "Recent win-rate gap 36.7 percentage points",
+                                "Recent H2H win-share gap 100.0 percentage points"
+                            ],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [],
+                        "swingPenalties": [
+                            "Strong skill gap reduces reliable two-way movement"
+                        ],
+                        "scoreComponents": [
+                            {
+                                "name": "competitive_balance",
+                                "score": 38.5,
+                                "weight": 0.35
+                            },
+                            {
+                                "name": "venue_two_way",
+                                "score": 78.2,
+                                "weight": 0.2
+                            },
+                            {
+                                "name": "middle_over_volatility",
+                                "score": 66.0,
+                                "weight": 0.15
+                            },
+                            {
+                                "name": "weather",
+                                "score": 70.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 100.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "CricketData match_squad"
+                    },
+                    "squadSummary": {
+                        "status": "SQUAD AVAILABLE — XI PENDING",
+                        "teams": {
+                            "Melbourne Renegades": {
+                                "players": 17,
+                                "knownBowlingStyles": 14,
+                                "spinOptions": 1,
+                                "paceOptions": 7,
+                                "roleCounts": {
+                                    "batters": 5,
+                                    "allRounders": 4,
+                                    "bowlers": 6,
+                                    "keepers": 0
+                                },
+                                "playingFlagsPublished": 0
+                            },
+                            "Sydney Sixers": {
+                                "players": 18,
+                                "knownBowlingStyles": 12,
+                                "spinOptions": 1,
+                                "paceOptions": 7,
+                                "roleCounts": {
+                                    "batters": 8,
+                                    "allRounders": 2,
+                                    "bowlers": 7,
+                                    "keepers": 0
+                                },
+                                "playingFlagsPublished": 0
+                            }
+                        },
+                        "source": "CricketData match_squad"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS POOR FIT",
+                        "dataConfidencePct": 86,
+                        "initialPrediction": "Sydney Sixers has a strong edge on the available pre-toss historical evidence.",
+                        "edgeTeam": "Sydney Sixers",
+                        "edgeStrength": "STRONG EDGE",
+                        "edgeScore": -5.76,
+                        "swingRead": "ONE-SIDED RISK — a major match-state shock may be needed for a deep price reversal.",
+                        "conditions": [
+                            "Historical first-innings baseline: 150.6",
+                            "Powerplay baseline: 43.4 runs / 1.51 wickets",
+                            "Chase-lean venue: 60.9% chasing wins",
+                            "Overs 7-14 wicket pressure: 3.96 wickets/match",
+                            "16th-over baseline: 8.1 runs; wicket in 35.5% of sampled innings",
+                            "Weather: rain 1%, dew LOW"
+                        ],
+                        "evidence": [
+                            "Elo: Melbourne Renegades 1392.6 vs Sydney Sixers 1586.4",
+                            "Recent form: 30.0% vs 66.7% wins",
+                            "H2H: 0-10 across 10 recent meetings"
+                        ],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": 150.61,
+                        "powerplayBaseline": 43.44,
+                        "powerplayWicketsBaseline": 1.51,
+                        "chasingWinPct": 60.91,
+                        "middleOversWicketsPerMatch": 3.96,
+                        "over16AvgRuns": 8.07,
+                        "over16WicketEventPct": 35.5,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                        "summary": "Sydney Sixers has a strong edge on the available pre-toss historical evidence. ONE-SIDED RISK — a major match-state shock may be needed for a deep price reversal."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 3,
+                        "losses": 7,
+                        "winRatePct": 30.0,
+                        "avgMarginImpact": -0.422,
+                        "recent": [
+                            {
+                                "date": "2026-01-17",
+                                "winner": "Adelaide Strikers",
+                                "won": false,
+                                "venue": "Adelaide Oval",
+                                "marginType": "wickets",
+                                "marginValue": 8.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-15",
+                                "winner": "Perth Scorchers",
+                                "won": false,
+                                "venue": "Docklands Stadium, Melbourne",
+                                "marginType": "runs",
+                                "marginValue": 50.0,
+                                "marginImpact": -0.833
+                            },
+                            {
+                                "date": "2026-01-12",
+                                "winner": "Sydney Thunder",
+                                "won": false,
+                                "venue": "Sydney Showground Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": -0.5
+                            },
+                            {
+                                "date": "2026-01-10",
+                                "winner": "Melbourne Stars",
+                                "won": false,
+                                "venue": "Docklands Stadium, Melbourne",
+                                "marginType": "wickets",
+                                "marginValue": 8.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2026-01-07",
+                                "winner": "Melbourne Renegades",
+                                "won": true,
+                                "venue": "Perth Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            },
+                            {
+                                "date": "2026-01-04",
+                                "winner": "Melbourne Renegades",
+                                "won": true,
+                                "venue": "Melbourne Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            },
+                            {
+                                "date": "2026-01-01",
+                                "winner": "Sydney Sixers",
+                                "won": false,
+                                "venue": "Docklands Stadium, Melbourne",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2025-12-29",
+                                "winner": "Hobart Hurricanes",
+                                "won": false,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": -0.5
+                            },
+                            {
+                                "date": "2025-12-21",
+                                "winner": "Hobart Hurricanes",
+                                "won": false,
+                                "venue": "GMHBA Stadium, South Geelong, Victoria",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": -0.875
+                            },
+                            {
+                                "date": "2025-12-15",
+                                "winner": "Melbourne Renegades",
+                                "won": true,
+                                "venue": "GMHBA Stadium, South Geelong, Victoria",
+                                "marginType": "runs",
+                                "marginValue": 14.0,
+                                "marginImpact": 0.233
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 10,
+                        "wins": 6,
+                        "losses": 3,
+                        "winRatePct": 66.7,
+                        "avgMarginImpact": 0.183,
+                        "recent": [
+                            {
+                                "date": "2026-01-25",
+                                "winner": "Perth Scorchers",
+                                "won": false,
+                                "venue": "Perth Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2026-01-23",
+                                "winner": "Sydney Sixers",
+                                "won": true,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": "runs",
+                                "marginValue": 57.0,
+                                "marginImpact": 0.95
+                            },
+                            {
+                                "date": "2026-01-20",
+                                "winner": "Perth Scorchers",
+                                "won": false,
+                                "venue": "Perth Stadium",
+                                "marginType": "runs",
+                                "marginValue": 48.0,
+                                "marginImpact": -0.8
+                            },
+                            {
+                                "date": "2026-01-18",
+                                "winner": "Sydney Sixers",
+                                "won": true,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": 0.625
+                            },
+                            {
+                                "date": "2026-01-16",
+                                "winner": "Sydney Sixers",
+                                "won": true,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": 0.625
+                            },
+                            {
+                                "date": "2026-01-11",
+                                "winner": null,
+                                "won": null,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": null,
+                                "marginValue": null,
+                                "marginImpact": 0.0
+                            },
+                            {
+                                "date": "2026-01-08",
+                                "winner": "Sydney Sixers",
+                                "won": true,
+                                "venue": "Melbourne Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2026-01-05",
+                                "winner": "Sydney Sixers",
+                                "won": true,
+                                "venue": "International Sports Stadium, Coffs Harbour",
+                                "marginType": "wickets",
+                                "marginValue": 3.0,
+                                "marginImpact": 0.375
+                            },
+                            {
+                                "date": "2026-01-01",
+                                "winner": "Sydney Sixers",
+                                "won": true,
+                                "venue": "Docklands Stadium, Melbourne",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2025-12-26",
+                                "winner": "Melbourne Stars",
+                                "won": false,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": -0.875
+                            }
+                        ]
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2027-01-01T16:00:00+11:00",
+                        "temperature_c": 19.7,
+                        "humidity_pct": 50,
+                        "dew_point_c": 9.0,
+                        "rain_probability_pct": 1,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 9.9,
+                        "dew_risk": "LOW",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "19.7°C | RH 50% | Rain 1% | Wind 9.9 km/h",
+                    "dewRisk": "LOW",
+                    "tossBias": "60.91% Chasing Wins",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "43.44",
+                    "ppWicketsAvg": 1.51,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": 8.07,
+                    "over16WicketsPerInnings": 0.415,
+                    "over16WicketEventPct": 35.5,
+                    "over16SampleInnings": 200,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 3.96/match",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue T20 history (n=112)",
+                        "powerplay": "Cricsheet first-innings overs 1-6 (n=112)",
+                        "over16": "Cricsheet 16th-over history (n=200)",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification 2.77%"
+                    },
+                    "venueIntel": {
+                        "status": "OK",
+                        "matches": 112,
+                        "venue_confidence": 1.0,
+                        "avg_first_innings": 150.61,
+                        "powerplay_avg": 43.44,
+                        "powerplay_wickets_avg": 1.51,
+                        "chasing_win_pct": 60.91,
+                        "over16_sample_innings": 200,
+                        "over16_avg_runs": 8.07,
+                        "over16_wickets_per_innings": 0.415,
+                        "over16_wicket_event_pct": 35.5,
+                        "mid_overs_7_14_wickets": 443,
+                        "mid_overs_7_14_wickets_per_match": 3.96,
+                        "spin_classification_pct": 2.77,
+                        "spinner_7_14_wickets": null,
+                        "spin_wicket_share_pct": null,
+                        "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
+                    },
+                    "midOversWickets": 443,
+                    "midOversWicketsPerMatch": 3.96,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": 2.77,
+                    "verdict": "🔴 PRE-TOSS POOR FIT / ONE-SIDED RISK",
+                    "noBetReasons": [],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "STRONG SKILL GAP — TWO-WAY SWING LESS RELIABLE",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-red",
+                    "strategyText": "Sydney Sixers has a strong edge on the available pre-toss historical evidence. ONE-SIDED RISK — a major match-state shock may be needed for a deep price reversal."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "CricketData match_squad"
+                "source": "Not queried"
             },
             "squadSummary": {
-                "status": "SQUAD AVAILABLE — XI PENDING",
-                "teams": {
-                    "Melbourne Renegades": {
-                        "players": 17,
-                        "knownBowlingStyles": 14,
-                        "spinOptions": 1,
-                        "paceOptions": 7,
-                        "roleCounts": {
-                            "batters": 5,
-                            "allRounders": 4,
-                            "bowlers": 6,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    },
-                    "Sydney Sixers": {
-                        "players": 18,
-                        "knownBowlingStyles": 12,
-                        "spinOptions": 1,
-                        "paceOptions": 7,
-                        "roleCounts": {
-                            "batters": 8,
-                            "allRounders": 2,
-                            "bowlers": 7,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    }
-                },
-                "source": "CricketData match_squad"
+                "status": "NO SQUAD DATA",
+                "teams": {},
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS POOR FIT",
-                "dataConfidencePct": 86,
+                "dataConfidencePct": 71,
                 "initialPrediction": "Sydney Sixers has a strong edge on the available pre-toss historical evidence.",
                 "edgeTeam": "Sydney Sixers",
                 "edgeStrength": "STRONG EDGE",
@@ -951,7 +1523,7 @@
                     "Chase-lean venue: 60.9% chasing wins",
                     "Overs 7-14 wicket pressure: 3.96 wickets/match",
                     "16th-over baseline: 8.1 runs; wicket in 35.5% of sampled innings",
-                    "Weather: rain 1%, dew LOW"
+                    "Weather: rain 7%, dew LOW"
                 ],
                 "evidence": [
                     "Elo: Melbourne Renegades 1392.6 vs Sydney Sixers 1586.4",
@@ -976,7 +1548,7 @@
                 "over16AvgRuns": 8.07,
                 "over16WicketEventPct": 35.5,
                 "spinWicketSharePct": null,
-                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                "squadStatus": "NO SQUAD DATA",
                 "summary": "Sydney Sixers has a strong edge on the available pre-toss historical evidence. ONE-SIDED RISK — a major match-state shock may be needed for a deep price reversal."
             },
             "pendingGates": [
@@ -1185,16 +1757,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2027-01-01T16:00:00+11:00",
-                "temperature_c": 19.7,
-                "humidity_pct": 50,
-                "dew_point_c": 9.0,
-                "rain_probability_pct": 1,
+                "temperature_c": 20.4,
+                "humidity_pct": 43,
+                "dew_point_c": 7.5,
+                "rain_probability_pct": 7,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 9.9,
+                "wind_kmh": 9.7,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "19.7°C | RH 50% | Rain 1% | Wind 9.9 km/h",
+            "weatherText": "20.4°C | RH 43% | Rain 7% | Wind 9.7 km/h",
             "dewRisk": "LOW",
             "tossBias": "60.91% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -1238,8 +1810,10 @@
             "midOversWicketsPerMatch": 3.96,
             "spinnerWickets7to14": null,
             "spinClassificationPct": 2.77,
-            "verdict": "🔴 PRE-TOSS POOR FIT / ONE-SIDED RISK",
-            "noBetReasons": [],
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
+            "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED"
+            ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "STRONG SKILL GAP — TWO-WAY SWING LESS RELIABLE",
