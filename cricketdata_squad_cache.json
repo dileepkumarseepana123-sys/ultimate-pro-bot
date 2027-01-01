@@ -27113,5 +27113,1060 @@
         "cache": 0
       }
     }
+  },
+  "3da63874-b9fd-483d-8117-57c628567677": {
+    "cachedAt": "2027-01-01T23:56:56.243531+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Auckland",
+          "shortname": "AKL",
+          "img": "https://g.cricapi.com/iapi/5-637993557414710285.webp?w=48",
+          "players": [
+            {
+              "id": "0ce550ac-9e7f-4fd1-94cb-12cb3ad10667",
+              "name": "Siddhesh Dixit",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "a647bf13-aef0-4c49-81b5-291fed8f3b98",
+              "name": "Angus Olliver",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5b192438-afd3-485c-b94e-2e9e5fef5255",
+              "name": "Ryan Harrison",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "20d3e9b8-b0be-4db4-ae76-3821db4fd781",
+              "name": "Adithya Ashok",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/20d3e9b8-b0be-4db4-ae76-3821db4fd781.jpg"
+            },
+            {
+              "id": "0c5c76b0-329e-4342-a26b-466a7366c0dd",
+              "name": "Samrath Singh",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "938ccc22-0542-4d2c-9cd3-494ce3e2d072",
+              "name": "Sean Solia",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm medium",
+              "country": "Samoa",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "691b9e75-baf1-4284-886d-4dcc9a8139de",
+              "name": "Ben Lister",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4b963bd8-e179-426d-9689-618c9040cff4",
+              "name": "Cam Fletcher",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/4b963bd8-e179-426d-9689-618c9040cff4.jpg"
+            },
+            {
+              "id": "7827c8e5-42e5-438d-9e18-b494eb4daa35",
+              "name": "Dale Phillips",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/7827c8e5-42e5-438d-9e18-b494eb4daa35.jpg"
+            },
+            {
+              "id": "5b4523dc-3a28-4a60-a8ce-c7f8a9368c95",
+              "name": "Jock McKenzie",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "0e2bfb9c-c74e-4019-9855-f4b659b32fa9",
+              "name": "Simon Keene",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f8fdffff-13a9-4c84-939d-f5db814519cc",
+              "name": "James Neesham",
+              "role": "Batting Allrounder",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/f8fdffff-13a9-4c84-939d-f5db814519cc.jpg"
+            },
+            {
+              "id": "67125352-cf89-40a6-9fab-f9d9fdc99f0e",
+              "name": "Lachlan Stackpole",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        },
+        {
+          "teamName": "Northern Districts",
+          "shortname": "ND",
+          "img": "https://h.cricapi.com/img/icon512.png",
+          "players": [
+            {
+              "id": "e43f29cf-6018-4655-9789-031a93522376",
+              "name": "Tim Pringle",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "Netherlands",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "640db879-40e1-4a53-9422-170c7b8051b6",
+              "name": "Robert ODonnell",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/640db879-40e1-4a53-9422-170c7b8051b6.jpg"
+            },
+            {
+              "id": "79a6d870-5ae5-4453-af20-3eabb2617f77",
+              "name": "Nick Kelly",
+              "role": "Batting Allrounder",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "dbbfc02f-ac2f-459c-8d13-478ede7fe0f8",
+              "name": "Scott Kuggeleijn",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/dbbfc02f-ac2f-459c-8d13-478ede7fe0f8.jpg"
+            },
+            {
+              "id": "46abce07-3e84-49da-a6d6-7517df1617d4",
+              "name": "Joe Carter",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/46abce07-3e84-49da-a6d6-7517df1617d4.jpg"
+            },
+            {
+              "id": "a926dbef-d555-47d3-8849-79addc0a607b",
+              "name": "Brett Hampton",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/a926dbef-d555-47d3-8849-79addc0a607b.jpg"
+            },
+            {
+              "id": "147c4f4e-2e63-4d8b-b7fd-92bd18674c9a",
+              "name": "Xavier Bell",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "b3e837a0-1e23-4996-b4b7-a0a88344fa6a",
+              "name": "Josh Brown",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9624bb06-916e-48d5-ad56-a599fbd81f7c",
+              "name": "Kristian Clarke",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "31206062-991c-494c-acb8-af696c1a640b",
+              "name": "Katene Clarke",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/31206062-991c-494c-acb8-af696c1a640b.jpg"
+            },
+            {
+              "id": "07261310-1262-47be-933f-d892c56e25f5",
+              "name": "Zak Gibson",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 14,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 11,
+        "queryTime": 33.5427,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "d988c2ac-a42e-4b25-a233-574df44d5caa": {
+    "cachedAt": "2027-01-01T23:56:59.485875+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Canterbury",
+          "shortname": "CAN",
+          "img": "https://g.cricapi.com/iapi/15-637993523929449827.webp?w=48",
+          "players": [
+            {
+              "id": "7ade2280-2d5c-4524-a112-1bdd99223f6c",
+              "name": "Leo Carter",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/7ade2280-2d5c-4524-a112-1bdd99223f6c.jpg"
+            },
+            {
+              "id": "7b533595-fb3d-4f1a-811a-241c39821caf",
+              "name": "Scott Janett",
+              "role": "--",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "1cfe0e9f-448d-4448-b71c-2a15195ec644",
+              "name": "LLB Harper",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f91a9fb9-2b37-470c-b2ab-3c2c8680c508",
+              "name": "Raunaq Kapur",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "Hong Kong, China",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5d9ebba2-fa24-4c34-aa3c-4bfb3c8d40df",
+              "name": "Matt Rowe",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "70a00544-2f1f-4cc0-9f7e-53bea45c2c9e",
+              "name": "Fraser Sheat",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/70a00544-2f1f-4cc0-9f7e-53bea45c2c9e.jpg"
+            },
+            {
+              "id": "d0bc178c-3252-4581-b38b-6102b726faa4",
+              "name": "Angus McKenzie",
+              "role": "Bowler",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "840caf66-d9ef-4f37-a77c-71298aae5eb3",
+              "name": "Matthew Boyle",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "4943516b-39db-4768-9ce6-98a3a2715b76",
+              "name": "Rhys Mariu",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "6b71acec-8b6d-41d1-afbd-9a50e012996d",
+              "name": "Mitchell Hay",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5c04e2e7-3209-4a85-86cd-bd149ebc69e9",
+              "name": "Chad Bowes",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/5c04e2e7-3209-4a85-86cd-bd149ebc69e9.jpg"
+            },
+            {
+              "id": "eb7da2ba-4ee5-4f11-aaf1-c0c9e9169bd5",
+              "name": "Cole McConchie",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/eb7da2ba-4ee5-4f11-aaf1-c0c9e9169bd5.jpg"
+            }
+          ]
+        },
+        {
+          "teamName": "Central Stags",
+          "shortname": "CS",
+          "img": "https://g.cricapi.com/iapi/133-637957472586275153.webp?w=48",
+          "players": [
+            {
+              "id": "7699048f-34c5-49a0-8665-1efeeb29d40b",
+              "name": "Brett Randell",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/7699048f-34c5-49a0-8665-1efeeb29d40b.jpg"
+            },
+            {
+              "id": "32d84370-3984-4594-88ca-49509c3a4012",
+              "name": "Jake Gibson",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2626b971-2919-47bc-af82-58aaaf61cc6c",
+              "name": "Curtis Heaphy",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "2bb9d3d9-4c8a-49fa-9516-76f514e56087",
+              "name": "Tom Bruce",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "Scotland",
+              "playerImg": "https://h.cricapi.com/img/players/2bb9d3d9-4c8a-49fa-9516-76f514e56087.jpg"
+            },
+            {
+              "id": "58fae6f7-848e-439f-9119-8b8e679a1f7d",
+              "name": "Ben Pomare",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "a351960c-361f-4c11-8149-8f9becea4ace",
+              "name": "Angus Schaw",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "25e3aa49-991e-40ae-9a0e-c4e5b3444dc5",
+              "name": "Dane Cleaver",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "aeec13c3-8233-4893-bc52-e0120d0626bf",
+              "name": "Sam Cassidy",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9bb57161-31a2-43df-ae5d-eb99f7924355",
+              "name": "Oscar Mabin",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "aae85521-f914-4986-9d23-f22746855a37",
+              "name": "Jayden Lennox",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "887843d6-9bf9-44e8-a39e-f6fa721e4a91",
+              "name": "Ajaz Patel",
+              "role": "Bowler",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/887843d6-9bf9-44e8-a39e-f6fa721e4a91.jpg"
+            },
+            {
+              "id": "07dd996a-3147-410c-a87a-f877f5f17479",
+              "name": "Josh Clarkson",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 24,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 11,
+        "queryTime": 16.8341,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "b6d90933-5795-43de-a431-4f7be96ac05b": {
+    "cachedAt": "2027-01-01T23:57:01.841724+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Otago",
+          "shortname": "OTG",
+          "img": "https://g.cricapi.com/iapi/65-637992667637799448.webp?w=48",
+          "players": [
+            {
+              "id": "94ab653c-d232-4a13-853a-024855bab732",
+              "name": "Troy Johnson",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9aebc1e8-ef38-4613-bb6e-0769e260c2f2",
+              "name": "Thorn Parkes",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "7bc5c7c6-6f91-42d6-96af-086212aa5aa3",
+              "name": "Ben Lockrose",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/7bc5c7c6-6f91-42d6-96af-086212aa5aa3.jpg"
+            },
+            {
+              "id": "d9a7f9a8-a58b-402f-a148-0e55abcd4632",
+              "name": "Max Chu",
+              "role": "WK-Batsman",
+              "battingStyle": "Left Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/d9a7f9a8-a58b-402f-a148-0e55abcd4632.jpg"
+            },
+            {
+              "id": "d5eaad62-a34e-4129-b87c-15c8229ab3d1",
+              "name": "Tom Jones",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "773c2834-1ee2-40e5-85d1-1be11d0fdb88",
+              "name": "Jacob Cumming",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "15e9b88d-3a31-4ac9-a55c-320eff5db2cb",
+              "name": "Jarrod McKay",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "7d3d4dce-1f9f-423d-b18a-b0e4ab128719",
+              "name": "Zac Cumming",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "1e5c0828-138b-46c7-a8b1-c9692f285300",
+              "name": "Llew Johnson",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "466722a2-c8af-49ee-ba7e-caddde3c110f",
+              "name": "Danru Ferns",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "0a1f8b7f-73e6-450d-92f2-cea33b0cda08",
+              "name": "Matthew Bacon",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9d001672-40f4-4f37-903a-e538473a7acf",
+              "name": "Jack Boyle",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        },
+        {
+          "teamName": "Wellington",
+          "shortname": "WEL",
+          "img": "https://g.cricapi.com/iapi/99-637987556014883021.webp?w=48",
+          "players": [
+            {
+              "id": "ae9c7331-5628-4d33-a586-04aa704a6c47",
+              "name": "Ryan Tsourgas",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "175e550b-52dd-4cae-a79a-0cde62ac4f7d",
+              "name": "Peter Younghusband",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/175e550b-52dd-4cae-a79a-0cde62ac4f7d.jpg"
+            },
+            {
+              "id": "58ecc8ff-6cda-40a5-8ee2-1ee2b618af64",
+              "name": "Gareth Severin",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "ac6a8fd1-f79a-4f5e-b2ef-49b6b6d83503",
+              "name": "Oscar Jackson",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9578c05f-4735-4630-b78b-552f568908b7",
+              "name": "Sam Morgan",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "309fd6d5-9a83-4820-8438-82072d62bb8a",
+              "name": "Nick Greenwood",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Jersey",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "307a1160-7560-493b-a89a-860f955c9a42",
+              "name": "Muhammad Abbas",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "fac7f887-2922-43e9-9e9f-94f8501fd9e3",
+              "name": "James Hartshorn",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "49672f58-efc3-4abf-befb-b573a1441059",
+              "name": "Callum McLachlan",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/49672f58-efc3-4abf-befb-b573a1441059.jpg"
+            },
+            {
+              "id": "477660c2-07b1-4366-9de7-c2db9c086f81",
+              "name": "Jesse Tashkoff",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "7f4c3b19-4699-4427-9b91-f0908ad79a7b",
+              "name": "Henry Shipley",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/7f4c3b19-4699-4427-9b91-f0908ad79a7b.jpg"
+            },
+            {
+              "id": "7ed5388a-d05b-4970-bd2f-ff4b37282ec5",
+              "name": "Yahya Zeb",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 34,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 1,
+        "queryTime": 30.7111,
+        "s": 0,
+        "cache": 0
+      }
+    }
+  },
+  "17657884-8b49-4ea8-8f2e-5753451451ff": {
+    "cachedAt": "2027-01-01T23:57:04.959360+00:00",
+    "payload": {
+      "apikey": "8ea9030f-60fe-46a7-a2aa-e985361b63bd",
+      "data": [
+        {
+          "teamName": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48",
+          "players": [
+            {
+              "id": "615b1dc1-8f64-4e26-90c4-04999321fd52",
+              "name": "Cooper Connolly",
+              "role": "Batting Allrounder",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "315e39da-c2f8-47a1-a3e0-0e17c2fa3916",
+              "name": "Joel Paris",
+              "role": "Bowler",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm fast-medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/315e39da-c2f8-47a1-a3e0-0e17c2fa3916.jpg"
+            },
+            {
+              "id": "3f32aaf6-2d91-44ad-b14a-145a55ab5b3d",
+              "name": "Jhye Richardson",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/3f32aaf6-2d91-44ad-b14a-145a55ab5b3d.jpg"
+            },
+            {
+              "id": "fe103167-bbcf-4d88-b2b4-14a34074ef69",
+              "name": "Albert Esterhuysen",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "6eaac800-13e7-4a07-8ee2-14acd04cc53f",
+              "name": "Mitchell Marsh",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/6eaac800-13e7-4a07-8ee2-14acd04cc53f.jpg"
+            },
+            {
+              "id": "36046273-fe8c-4fb0-9d18-3ff978a7d399",
+              "name": "Aaron Hardie",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/36046273-fe8c-4fb0-9d18-3ff978a7d399.jpg"
+            },
+            {
+              "id": "db17660e-4add-4123-b963-4215bf4e8660",
+              "name": "Ashton Agar",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/db17660e-4add-4123-b963-4215bf4e8660.jpg"
+            },
+            {
+              "id": "7ee6e644-86fd-4a5b-b332-66a29b34283d",
+              "name": "Ashton Turner",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/7ee6e644-86fd-4a5b-b332-66a29b34283d.jpg"
+            },
+            {
+              "id": "53b7aeeb-f966-4398-a1cf-6f29d27d934c",
+              "name": "Zak Crawley",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "England",
+              "playerImg": "https://h.cricapi.com/img/players/53b7aeeb-f966-4398-a1cf-6f29d27d934c.jpg"
+            },
+            {
+              "id": "7602543f-42bb-4b05-9c18-77c543978e70",
+              "name": "Will Malajczuk",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "c0272995-03a1-4330-9813-db472407c3f9",
+              "name": "Brody Couch",
+              "role": "Bowler",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "5d90a624-90ed-4b17-b860-e28def201e05",
+              "name": "Calvin Harrison",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "England",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "09de32b6-650f-4ceb-b843-e5ad68704475",
+              "name": "Lance Morris",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/09de32b6-650f-4ceb-b843-e5ad68704475.jpg"
+            },
+            {
+              "id": "1fde2adb-d708-4d92-a473-eb1d2bbfca50",
+              "name": "Aneurin Donald",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "England",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "202a348f-6f8f-401f-94f4-f013ac01c423",
+              "name": "Mahli Beardman",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "d1e94d04-01e0-4b0f-8a1f-ffe5ad93100f",
+              "name": "Joel Curtis",
+              "role": "WK-Batsman",
+              "battingStyle": "Left Handed Bat",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        },
+        {
+          "teamName": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48",
+          "players": [
+            {
+              "id": "620cb8ae-e8cb-4abd-b445-0290b9c80542",
+              "name": "William Salzmann",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "205f9027-2e2f-41e1-b24a-222104528427",
+              "name": "Tanveer Sangha",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/205f9027-2e2f-41e1-b24a-222104528427.jpg"
+            },
+            {
+              "id": "aab4c3ce-478a-4eae-89f0-257454f55280",
+              "name": "Hugo Burdon",
+              "role": "Batsman",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "604d7c88-4f5d-40d9-b08b-330420964d87",
+              "name": "Lockie Ferguson",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/604d7c88-4f5d-40d9-b08b-330420964d87.jpg"
+            },
+            {
+              "id": "b4f7fb1d-47cd-403b-90e8-339925d29ab3",
+              "name": "Ryan Hadley",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "f9b9c5c9-97d3-4b9e-8c0f-33a61e8b59b8",
+              "name": "William Bosisto",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "6004fd3f-2264-470d-b39f-340d530b19b3",
+              "name": "Trent Boult",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm fast-medium",
+              "country": "New Zealand",
+              "playerImg": "https://h.cricapi.com/img/players/6004fd3f-2264-470d-b39f-340d530b19b3.jpg"
+            },
+            {
+              "id": "08da6d78-2316-454b-a7f4-40479bdd9b27",
+              "name": "David Warner",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Right-arm legbreak",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/08da6d78-2316-454b-a7f4-40479bdd9b27.jpg"
+            },
+            {
+              "id": "7aa9a5e9-612f-4233-8aae-42599c3687b1",
+              "name": "Sam Billings",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "England",
+              "playerImg": "https://h.cricapi.com/img/players/7aa9a5e9-612f-4233-8aae-42599c3687b1.jpg"
+            },
+            {
+              "id": "056b8c77-7156-4b25-94cb-6103b6cad94c",
+              "name": "Nic Maddinson",
+              "role": "Batsman",
+              "battingStyle": "Left Handed Bat",
+              "bowlingStyle": "Left-arm orthodox",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/056b8c77-7156-4b25-94cb-6103b6cad94c.jpg"
+            },
+            {
+              "id": "fcf70a0d-188e-4331-8b33-652a8a358b99",
+              "name": "Daniel Sams",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm fast-medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/fcf70a0d-188e-4331-8b33-652a8a358b99.jpg"
+            },
+            {
+              "id": "2384dece-2952-41f8-82e8-7663fe90faa0",
+              "name": "Wes Agar",
+              "role": "Bowler",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/2384dece-2952-41f8-82e8-7663fe90faa0.jpg"
+            },
+            {
+              "id": "c7f9b713-f673-49a5-a76f-9ea253037ac8",
+              "name": "Cameron Bancroft",
+              "role": "WK-Batsman",
+              "battingStyle": "Right Handed Bat",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/players/c7f9b713-f673-49a5-a76f-9ea253037ac8.jpg"
+            },
+            {
+              "id": "8501a745-1a40-4754-9c79-b1382dec7101",
+              "name": "Harry Hoekstra",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Left-arm medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "9d6c36bd-2761-48b3-a1d5-ccc9f34f55df",
+              "name": "Sam Konstas",
+              "role": "Batting Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "da06302d-32ad-4b98-a9fa-daa4843e6118",
+              "name": "Matthew Gilkes",
+              "role": "WK-Batsman",
+              "battingStyle": "Left Handed Bat",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "34d90251-70b0-4566-9315-f223ef3bd792",
+              "name": "Aidan O’Connor",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm fast-medium",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            },
+            {
+              "id": "fae967d9-f1a4-4784-83dc-f48ba4d4db18",
+              "name": "Chris Green",
+              "role": "Bowling Allrounder",
+              "battingStyle": "Right Handed Bat",
+              "bowlingStyle": "Right-arm offbreak",
+              "country": "Australia",
+              "playerImg": "https://h.cricapi.com/img/icon512.png"
+            }
+          ]
+        }
+      ],
+      "status": "success",
+      "info": {
+        "hitsToday": 44,
+        "hitsUsed": 10,
+        "hitsLimit": 100,
+        "credits": 0,
+        "server": 9,
+        "queryTime": 18.3367,
+        "s": 0,
+        "cache": 0
+      }
+    }
   }
 }
