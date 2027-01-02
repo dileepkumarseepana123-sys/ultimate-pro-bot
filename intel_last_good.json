@@ -1,5 +1,5 @@
 {
-    "last_updated": "2027-01-02T06:56:01.344257+00:00",
+    "last_updated": "2027-01-02T17:00:44.259345+00:00",
     "scanner_status": {
         "state": "OK",
         "stale": false,
@@ -22,22 +22,22 @@
         "cricscore_calls_this_run": 1,
         "current_matches_calls_this_run": 1,
         "match_list_calls_this_run": 2,
-        "match_info_calls_this_run": 0,
-        "match_info_cache_hits_this_run": 96,
-        "match_info_enriched_rows": 96,
-        "match_info_cache_size": 1260,
+        "match_info_calls_this_run": 2,
+        "match_info_cache_hits_this_run": 89,
+        "match_info_enriched_rows": 91,
+        "match_info_cache_size": 1262,
         "max_match_info_lookups_per_run": 8,
-        "squad_calls_this_run": 1,
+        "squad_calls_this_run": 0,
         "squad_cache_hits_this_run": 0,
         "squad_cache_size": 360,
         "endpoint_calls_this_run": {
             "cricScore": 1,
             "currentMatches": 1,
-            "matches": 2,
-            "match_squad": 1
+            "match_info": 2,
+            "matches": 2
         },
         "max_squad_calls_per_run": 4,
-        "hits_today_reported": 58,
+        "hits_today_reported": 64,
         "hits_limit_reported": 100,
         "quota_exhausted": false,
         "api_last_error": null
@@ -70,13 +70,13 @@
         "current_matches_rows": 25,
         "current_matches_t20_rows": 6,
         "current_matches_today_t20_rows": 0,
-        "cricscore_rows": 97,
-        "cricscore_t20_rows": 48,
+        "cricscore_rows": 92,
+        "cricscore_t20_rows": 44,
         "cricscore_today_t20_rows": 4,
         "cricketdata_rows": 50,
         "cricketdata_t20_rows": 25,
         "cricketdata_today_t20_rows": 0,
-        "merged_candidates": 68,
+        "merged_candidates": 64,
         "final_reports": 4
     },
     "summary": {
@@ -1280,8 +1280,8 @@
             "supplementalSourceName": null,
             "sourceMatchUrl": null,
             "cricketDataMatchId": "17657884-8b49-4ea8-8f2e-5753451451ff",
-            "liveScoreText": null,
-            "sourceStatus": "Match starts at Jan 02, 08:15 GMT",
+            "liveScoreText": "72/10 (13) | 160/8 (20)",
+            "sourceStatus": "START TIME PASSED / LIVE STATUS UNVERIFIED",
             "marketTier": "PREMIUM COMPETITION",
             "marketVisibility": "PREMIUM / LIKELY LISTED",
             "liquidityProxyOnly": true,
@@ -1512,49 +1512,623 @@
                 "equalProfitTargetRequiresEntryOdds": true,
                 "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
             },
-            "preMatchSnapshot": null,
+            "preMatchSnapshot": {
+                "capturedAt": "2027-01-02T06:56:00.979589+00:00",
+                "matchDate": "2027-01-02",
+                "report": {
+                    "teamA": "Sydney Thunder",
+                    "teamB": "Perth Scorchers",
+                    "name": "Sydney Thunder vs Perth Scorchers",
+                    "matchType": "T20",
+                    "venue": "Sydney Showground Stadium, Sydney",
+                    "dateTimeGMT": "2027-01-02T08:15:00",
+                    "sourceDate": "2027-01-02",
+                    "matchTimeIST": "2027-01-02T13:45:00+05:30",
+                    "indiaDate": "2027-01-02",
+                    "series": "Big Bash League 2026-27",
+                    "sourceName": "CricketData cricScore + match_info",
+                    "supplementalSourceName": null,
+                    "sourceMatchUrl": null,
+                    "cricketDataMatchId": "17657884-8b49-4ea8-8f2e-5753451451ff",
+                    "liveScoreText": null,
+                    "sourceStatus": "Match starts at Jan 02, 08:15 GMT",
+                    "marketTier": "PREMIUM COMPETITION",
+                    "marketVisibility": "PREMIUM / LIKELY LISTED",
+                    "liquidityProxyOnly": true,
+                    "premiumMarketProxy": true,
+                    "competitiveBalance": {
+                        "label": "STRONG GAP",
+                        "balanceScore": 48.4,
+                        "teamAElo": 1440.4,
+                        "teamBElo": 1607.5,
+                        "eloMatchesA": 155,
+                        "eloMatchesB": 172,
+                        "eloGap": 167.1,
+                        "recentWinRateA": 20.0,
+                        "recentWinRateB": 80.0,
+                        "recentFormGapPct": 60.0,
+                        "headToHead": {
+                            "matches": 10,
+                            "teamAWins": 6,
+                            "teamBWins": 4,
+                            "recent": [
+                                {
+                                    "date": "2025-12-30",
+                                    "winner": "Perth Scorchers",
+                                    "marginType": "runs",
+                                    "marginValue": 71.0
+                                },
+                                {
+                                    "date": "2025-01-13",
+                                    "winner": "Sydney Thunder",
+                                    "marginType": "runs",
+                                    "marginValue": 61.0
+                                },
+                                {
+                                    "date": "2025-01-03",
+                                    "winner": "Sydney Thunder",
+                                    "marginType": "wickets",
+                                    "marginValue": 4.0
+                                },
+                                {
+                                    "date": "2024-01-08",
+                                    "winner": "Perth Scorchers",
+                                    "marginType": "wickets",
+                                    "marginValue": 7.0
+                                },
+                                {
+                                    "date": "2023-01-13",
+                                    "winner": "Perth Scorchers",
+                                    "marginType": "wickets",
+                                    "marginValue": 9.0
+                                },
+                                {
+                                    "date": "2023-01-04",
+                                    "winner": "Sydney Thunder",
+                                    "marginType": "wickets",
+                                    "marginValue": 6.0
+                                },
+                                {
+                                    "date": "2022-01-06",
+                                    "winner": "Sydney Thunder",
+                                    "marginType": "wickets",
+                                    "marginValue": 6.0
+                                },
+                                {
+                                    "date": "2021-12-28",
+                                    "winner": "Sydney Thunder",
+                                    "marginType": "runs",
+                                    "marginValue": 34.0
+                                },
+                                {
+                                    "date": "2021-01-09",
+                                    "winner": "Perth Scorchers",
+                                    "marginType": "runs",
+                                    "marginValue": 17.0
+                                },
+                                {
+                                    "date": "2020-12-22",
+                                    "winner": "Sydney Thunder",
+                                    "marginType": "wickets",
+                                    "marginValue": 7.0
+                                }
+                            ]
+                        },
+                        "headToHeadGapPct": 20.0,
+                        "historicallyStrongerSide": "Perth Scorchers",
+                        "signals": [
+                            "Derived Elo gap 167.1",
+                            "Recent win-rate gap 60.0 percentage points",
+                            "Recent H2H win-share gap 20.0 percentage points"
+                        ],
+                        "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                        "officialRanking": "UNKNOWN / NOT CONNECTED",
+                        "sourceLimitations": [],
+                        "majorTeamAsymmetryProxyUsed": false
+                    },
+                    "skillGap": "STRONG GAP",
+                    "swingScore": 55.0,
+                    "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                    "analysisEngineVersion": 4,
+                    "tradeProfile": {
+                        "purpose": "Pre-match two-way market-movement profile only; not a profit guarantee.",
+                        "dataCompletenessPct": 83,
+                        "swingProfile": "STRONG SKILL-GAP CAUTION",
+                        "swingScore": 55.0,
+                        "strategyLabel": "MODERATE SWING POTENTIAL — CONDITIONAL",
+                        "competitiveBalance": {
+                            "label": "STRONG GAP",
+                            "balanceScore": 48.4,
+                            "teamAElo": 1440.4,
+                            "teamBElo": 1607.5,
+                            "eloMatchesA": 155,
+                            "eloMatchesB": 172,
+                            "eloGap": 167.1,
+                            "recentWinRateA": 20.0,
+                            "recentWinRateB": 80.0,
+                            "recentFormGapPct": 60.0,
+                            "headToHead": {
+                                "matches": 10,
+                                "teamAWins": 6,
+                                "teamBWins": 4,
+                                "recent": [
+                                    {
+                                        "date": "2025-12-30",
+                                        "winner": "Perth Scorchers",
+                                        "marginType": "runs",
+                                        "marginValue": 71.0
+                                    },
+                                    {
+                                        "date": "2025-01-13",
+                                        "winner": "Sydney Thunder",
+                                        "marginType": "runs",
+                                        "marginValue": 61.0
+                                    },
+                                    {
+                                        "date": "2025-01-03",
+                                        "winner": "Sydney Thunder",
+                                        "marginType": "wickets",
+                                        "marginValue": 4.0
+                                    },
+                                    {
+                                        "date": "2024-01-08",
+                                        "winner": "Perth Scorchers",
+                                        "marginType": "wickets",
+                                        "marginValue": 7.0
+                                    },
+                                    {
+                                        "date": "2023-01-13",
+                                        "winner": "Perth Scorchers",
+                                        "marginType": "wickets",
+                                        "marginValue": 9.0
+                                    },
+                                    {
+                                        "date": "2023-01-04",
+                                        "winner": "Sydney Thunder",
+                                        "marginType": "wickets",
+                                        "marginValue": 6.0
+                                    },
+                                    {
+                                        "date": "2022-01-06",
+                                        "winner": "Sydney Thunder",
+                                        "marginType": "wickets",
+                                        "marginValue": 6.0
+                                    },
+                                    {
+                                        "date": "2021-12-28",
+                                        "winner": "Sydney Thunder",
+                                        "marginType": "runs",
+                                        "marginValue": 34.0
+                                    },
+                                    {
+                                        "date": "2021-01-09",
+                                        "winner": "Perth Scorchers",
+                                        "marginType": "runs",
+                                        "marginValue": 17.0
+                                    },
+                                    {
+                                        "date": "2020-12-22",
+                                        "winner": "Sydney Thunder",
+                                        "marginType": "wickets",
+                                        "marginValue": 7.0
+                                    }
+                                ]
+                            },
+                            "headToHeadGapPct": 20.0,
+                            "historicallyStrongerSide": "Perth Scorchers",
+                            "signals": [
+                                "Derived Elo gap 167.1",
+                                "Recent win-rate gap 60.0 percentage points",
+                                "Recent H2H win-share gap 20.0 percentage points"
+                            ],
+                            "ratingSource": "Cricsheet-derived T20 Elo; not ICC ranking",
+                            "officialRanking": "UNKNOWN / NOT CONNECTED",
+                            "sourceLimitations": [],
+                            "majorTeamAsymmetryProxyUsed": false
+                        },
+                        "swingCatalysts": [
+                            "Historically two-way venue: 50.0% chasing wins"
+                        ],
+                        "swingPenalties": [
+                            "Strong skill gap reduces reliable two-way movement"
+                        ],
+                        "scoreComponents": [
+                            {
+                                "name": "competitive_balance",
+                                "score": 48.4,
+                                "weight": 0.35
+                            },
+                            {
+                                "name": "venue_two_way",
+                                "score": 100.0,
+                                "weight": 0.2
+                            },
+                            {
+                                "name": "middle_over_volatility",
+                                "score": 61.3,
+                                "weight": 0.15
+                            },
+                            {
+                                "name": "weather",
+                                "score": 70.0,
+                                "weight": 0.1
+                            },
+                            {
+                                "name": "market_proxy",
+                                "score": 100.0,
+                                "weight": 0.2
+                            }
+                        ],
+                        "equalProfitTargetRequiresEntryOdds": true,
+                        "equalProfitTargetBasis": "Use actual risk capital: BACK stake, or LAY liability."
+                    },
+                    "preMatchSnapshot": null,
+                    "standardT20": true,
+                    "playingXI": {
+                        "status": "NOT CONFIRMED",
+                        "teams": {},
+                        "source": "CricketData match_squad"
+                    },
+                    "squadSummary": {
+                        "status": "SQUAD AVAILABLE — XI PENDING",
+                        "teams": {
+                            "Perth Scorchers": {
+                                "players": 16,
+                                "knownBowlingStyles": 15,
+                                "spinOptions": 2,
+                                "paceOptions": 10,
+                                "roleCounts": {
+                                    "batters": 3,
+                                    "allRounders": 7,
+                                    "bowlers": 6,
+                                    "keepers": 0
+                                },
+                                "playingFlagsPublished": 0
+                            },
+                            "Sydney Thunder": {
+                                "players": 18,
+                                "knownBowlingStyles": 15,
+                                "spinOptions": 1,
+                                "paceOptions": 8,
+                                "roleCounts": {
+                                    "batters": 7,
+                                    "allRounders": 6,
+                                    "bowlers": 5,
+                                    "keepers": 0
+                                },
+                                "playingFlagsPublished": 0
+                            }
+                        },
+                        "source": "CricketData match_squad"
+                    },
+                    "initialAnalysis": {
+                        "phase": "INITIAL PRE-TOSS READ",
+                        "preTossStatus": "PRE-TOSS POOR FIT",
+                        "dataConfidencePct": 86,
+                        "initialPrediction": "Perth Scorchers has a strong edge on the available pre-toss historical evidence.",
+                        "edgeTeam": "Perth Scorchers",
+                        "edgeStrength": "STRONG EDGE",
+                        "edgeScore": -3.79,
+                        "swingRead": "ONE-SIDED RISK — a major match-state shock may be needed for a deep price reversal.",
+                        "conditions": [
+                            "Historical first-innings baseline: 147.7",
+                            "Powerplay baseline: 41.6 runs / 1.47 wickets",
+                            "Two-way venue: 50.0% chasing wins",
+                            "Overs 7-14 wicket pressure: 3.68 wickets/match",
+                            "16th-over baseline: 8.0 runs; wicket in 37.5% of sampled innings",
+                            "Weather: rain 0%, dew LOW"
+                        ],
+                        "evidence": [
+                            "Elo: Sydney Thunder 1440.4 vs Perth Scorchers 1607.5",
+                            "Recent form: 20.0% vs 80.0% wins",
+                            "H2H: 6-4 across 10 recent meetings"
+                        ],
+                        "pendingGates": [
+                            "Toss result and batting/fielding decision",
+                            "Confirmed Playing XI",
+                            "Actual exchange BACK/LAY prices and matched liquidity"
+                        ],
+                        "tossCheckpoints": [
+                            "Compare the toss decision with the venue chasing/defending bias.",
+                            "Check whether final XI changes strengthen or weaken spin/pace resources.",
+                            "Only calculate equal-profit targets from the actual matched exchange entry price."
+                        ],
+                        "firstInningsBaseline": 147.68,
+                        "powerplayBaseline": 41.58,
+                        "powerplayWicketsBaseline": 1.47,
+                        "chasingWinPct": 50.0,
+                        "middleOversWicketsPerMatch": 3.68,
+                        "over16AvgRuns": 7.99,
+                        "over16WicketEventPct": 37.5,
+                        "spinWicketSharePct": null,
+                        "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                        "summary": "Perth Scorchers has a strong edge on the available pre-toss historical evidence. ONE-SIDED RISK — a major match-state shock may be needed for a deep price reversal."
+                    },
+                    "pendingGates": [
+                        "Toss result and batting/fielding decision",
+                        "Confirmed Playing XI",
+                        "Actual exchange BACK/LAY prices and matched liquidity"
+                    ],
+                    "formA": {
+                        "matches": 10,
+                        "wins": 2,
+                        "losses": 8,
+                        "winRatePct": 20.0,
+                        "avgMarginImpact": -0.457,
+                        "recent": [
+                            {
+                                "date": "2026-01-16",
+                                "winner": "Sydney Sixers",
+                                "won": false,
+                                "venue": "Sydney Cricket Ground",
+                                "marginType": "wickets",
+                                "marginValue": 5.0,
+                                "marginImpact": -0.625
+                            },
+                            {
+                                "date": "2026-01-12",
+                                "winner": "Sydney Thunder",
+                                "won": true,
+                                "venue": "Sydney Showground Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": 0.5
+                            },
+                            {
+                                "date": "2026-01-10",
+                                "winner": "Brisbane Heat",
+                                "won": false,
+                                "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+                                "marginType": "wickets",
+                                "marginValue": 7.0,
+                                "marginImpact": -0.875
+                            },
+                            {
+                                "date": "2026-01-06",
+                                "winner": "Adelaide Strikers",
+                                "won": false,
+                                "venue": "Adelaide Oval",
+                                "marginType": "runs",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.1
+                            },
+                            {
+                                "date": "2026-01-03",
+                                "winner": "Hobart Hurricanes",
+                                "won": false,
+                                "venue": "Sydney Showground Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": -0.75
+                            },
+                            {
+                                "date": "2025-12-30",
+                                "winner": "Perth Scorchers",
+                                "won": false,
+                                "venue": "Sydney Showground Stadium",
+                                "marginType": "runs",
+                                "marginValue": 71.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2025-12-28",
+                                "winner": "Melbourne Stars",
+                                "won": false,
+                                "venue": "Manuka Oval, Canberra",
+                                "marginType": "wickets",
+                                "marginValue": 9.0,
+                                "marginImpact": -1.0
+                            },
+                            {
+                                "date": "2025-12-22",
+                                "winner": "Sydney Thunder",
+                                "won": true,
+                                "venue": "Manuka Oval, Canberra",
+                                "marginType": "runs",
+                                "marginValue": 34.0,
+                                "marginImpact": 0.567
+                            },
+                            {
+                                "date": "2025-12-20",
+                                "winner": "Sydney Sixers",
+                                "won": false,
+                                "venue": "Sydney Showground Stadium",
+                                "marginType": "runs",
+                                "marginValue": 47.0,
+                                "marginImpact": -0.783
+                            },
+                            {
+                                "date": "2025-12-16",
+                                "winner": "Hobart Hurricanes",
+                                "won": false,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": -0.5
+                            }
+                        ]
+                    },
+                    "formB": {
+                        "matches": 10,
+                        "wins": 8,
+                        "losses": 2,
+                        "winRatePct": 80.0,
+                        "avgMarginImpact": 0.488,
+                        "recent": [
+                            {
+                                "date": "2026-01-25",
+                                "winner": "Perth Scorchers",
+                                "won": true,
+                                "venue": "Perth Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2026-01-20",
+                                "winner": "Perth Scorchers",
+                                "won": true,
+                                "venue": "Perth Stadium",
+                                "marginType": "runs",
+                                "marginValue": 48.0,
+                                "marginImpact": 0.8
+                            },
+                            {
+                                "date": "2026-01-17",
+                                "winner": "Perth Scorchers",
+                                "won": true,
+                                "venue": "Perth Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 6.0,
+                                "marginImpact": 0.75
+                            },
+                            {
+                                "date": "2026-01-15",
+                                "winner": "Perth Scorchers",
+                                "won": true,
+                                "venue": "Docklands Stadium, Melbourne",
+                                "marginType": "runs",
+                                "marginValue": 50.0,
+                                "marginImpact": 0.833
+                            },
+                            {
+                                "date": "2026-01-11",
+                                "winner": "Perth Scorchers",
+                                "won": true,
+                                "venue": "Adelaide Oval",
+                                "marginType": "runs",
+                                "marginValue": 32.0,
+                                "marginImpact": 0.533
+                            },
+                            {
+                                "date": "2026-01-07",
+                                "winner": "Melbourne Renegades",
+                                "won": false,
+                                "venue": "Perth Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": -0.5
+                            },
+                            {
+                                "date": "2026-01-04",
+                                "winner": "Perth Scorchers",
+                                "won": true,
+                                "venue": "Perth Stadium",
+                                "marginType": "runs",
+                                "marginValue": 33.0,
+                                "marginImpact": 0.55
+                            },
+                            {
+                                "date": "2026-01-01",
+                                "winner": "Perth Scorchers",
+                                "won": true,
+                                "venue": "Bellerive Oval, Hobart",
+                                "marginType": "runs",
+                                "marginValue": 40.0,
+                                "marginImpact": 0.667
+                            },
+                            {
+                                "date": "2025-12-30",
+                                "winner": "Perth Scorchers",
+                                "won": true,
+                                "venue": "Sydney Showground Stadium",
+                                "marginType": "runs",
+                                "marginValue": 71.0,
+                                "marginImpact": 1.0
+                            },
+                            {
+                                "date": "2025-12-26",
+                                "winner": "Hobart Hurricanes",
+                                "won": false,
+                                "venue": "Perth Stadium",
+                                "marginType": "wickets",
+                                "marginValue": 4.0,
+                                "marginImpact": -0.5
+                            }
+                        ]
+                    },
+                    "weather": {
+                        "status": "OK",
+                        "local_time": "2027-01-02T19:15:00+11:00",
+                        "temperature_c": 22.1,
+                        "humidity_pct": 61,
+                        "dew_point_c": 14.1,
+                        "rain_probability_pct": 0,
+                        "precipitation_mm": 0.0,
+                        "wind_kmh": 19.8,
+                        "dew_risk": "LOW",
+                        "rain_risk": "LOW"
+                    },
+                    "weatherText": "22.1°C | RH 61% | Rain 0% | Wind 19.8 km/h",
+                    "dewRisk": "LOW",
+                    "tossBias": "50.0% Chasing Wins",
+                    "tossTrend": "Historical venue trend",
+                    "ppScoreAvg": "41.58",
+                    "ppWicketsAvg": 1.47,
+                    "ppRunRate": "Historical first-innings PP",
+                    "over16AvgRuns": 7.99,
+                    "over16WicketsPerInnings": 0.462,
+                    "over16WicketEventPct": 37.5,
+                    "over16SampleInnings": 104,
+                    "spinIndex": "UNKNOWN",
+                    "spinNote": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION | 7-14 wicket pressure 3.68/match",
+                    "metricSources": {
+                        "fixture": "CricketData cricScore + match_info",
+                        "weather": "Open-Meteo match-hour forecast",
+                        "tossBias": "Cricsheet venue T20 history (n=62)",
+                        "powerplay": "Cricsheet first-innings overs 1-6 (n=62)",
+                        "over16": "Cricsheet 16th-over history (n=104)",
+                        "spinChoke": "Cricsheet overs 7-14; bowler-style classification 2.57%"
+                    },
+                    "venueIntel": {
+                        "status": "OK",
+                        "matches": 62,
+                        "venue_confidence": 1.0,
+                        "avg_first_innings": 147.68,
+                        "powerplay_avg": 41.58,
+                        "powerplay_wickets_avg": 1.47,
+                        "chasing_win_pct": 50.0,
+                        "over16_sample_innings": 104,
+                        "over16_avg_runs": 7.99,
+                        "over16_wickets_per_innings": 0.462,
+                        "over16_wicket_event_pct": 37.5,
+                        "mid_overs_7_14_wickets": 228,
+                        "mid_overs_7_14_wickets_per_match": 3.68,
+                        "spin_classification_pct": 2.57,
+                        "spinner_7_14_wickets": null,
+                        "spin_wicket_share_pct": null,
+                        "spin_index_status": "NO DATA / INCOMPLETE BOWLER CLASSIFICATION"
+                    },
+                    "midOversWickets": 228,
+                    "midOversWicketsPerMatch": 3.68,
+                    "spinnerWickets7to14": null,
+                    "spinClassificationPct": 2.57,
+                    "verdict": "🔴 PRE-TOSS POOR FIT / ONE-SIDED RISK",
+                    "noBetReasons": [],
+                    "warnings": [
+                        "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
+                        "STRONG SKILL GAP — TWO-WAY SWING LESS RELIABLE",
+                        "SPIN CHOKE INDEX NOT FULLY CLASSIFIED"
+                    ],
+                    "badgeClass": "badge-red",
+                    "strategyText": "Perth Scorchers has a strong edge on the available pre-toss historical evidence. ONE-SIDED RISK — a major match-state shock may be needed for a deep price reversal."
+                }
+            },
             "standardT20": true,
             "playingXI": {
                 "status": "NOT CONFIRMED",
                 "teams": {},
-                "source": "CricketData match_squad"
+                "source": "Not queried"
             },
             "squadSummary": {
-                "status": "SQUAD AVAILABLE — XI PENDING",
-                "teams": {
-                    "Perth Scorchers": {
-                        "players": 16,
-                        "knownBowlingStyles": 15,
-                        "spinOptions": 2,
-                        "paceOptions": 10,
-                        "roleCounts": {
-                            "batters": 3,
-                            "allRounders": 7,
-                            "bowlers": 6,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    },
-                    "Sydney Thunder": {
-                        "players": 18,
-                        "knownBowlingStyles": 15,
-                        "spinOptions": 1,
-                        "paceOptions": 8,
-                        "roleCounts": {
-                            "batters": 7,
-                            "allRounders": 6,
-                            "bowlers": 5,
-                            "keepers": 0
-                        },
-                        "playingFlagsPublished": 0
-                    }
-                },
-                "source": "CricketData match_squad"
+                "status": "NO SQUAD DATA",
+                "teams": {},
+                "source": "Not queried"
             },
             "initialAnalysis": {
                 "phase": "INITIAL PRE-TOSS READ",
                 "preTossStatus": "PRE-TOSS POOR FIT",
-                "dataConfidencePct": 86,
+                "dataConfidencePct": 71,
                 "initialPrediction": "Perth Scorchers has a strong edge on the available pre-toss historical evidence.",
                 "edgeTeam": "Perth Scorchers",
                 "edgeStrength": "STRONG EDGE",
@@ -1591,7 +2165,7 @@
                 "over16AvgRuns": 7.99,
                 "over16WicketEventPct": 37.5,
                 "spinWicketSharePct": null,
-                "squadStatus": "SQUAD AVAILABLE — XI PENDING",
+                "squadStatus": "NO SQUAD DATA",
                 "summary": "Perth Scorchers has a strong edge on the available pre-toss historical evidence. ONE-SIDED RISK — a major match-state shock may be needed for a deep price reversal."
             },
             "pendingGates": [
@@ -1800,16 +2374,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2027-01-02T19:15:00+11:00",
-                "temperature_c": 22.1,
+                "temperature_c": 22.3,
                 "humidity_pct": 61,
-                "dew_point_c": 14.1,
+                "dew_point_c": 14.4,
                 "rain_probability_pct": 0,
                 "precipitation_mm": 0.0,
-                "wind_kmh": 19.8,
+                "wind_kmh": 18.4,
                 "dew_risk": "LOW",
                 "rain_risk": "LOW"
             },
-            "weatherText": "22.1°C | RH 61% | Rain 0% | Wind 19.8 km/h",
+            "weatherText": "22.3°C | RH 61% | Rain 0% | Wind 18.4 km/h",
             "dewRisk": "LOW",
             "tossBias": "50.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -1853,8 +2427,10 @@
             "midOversWicketsPerMatch": 3.68,
             "spinnerWickets7to14": null,
             "spinClassificationPct": 2.57,
-            "verdict": "🔴 PRE-TOSS POOR FIT / ONE-SIDED RISK",
-            "noBetReasons": [],
+            "verdict": "🔴 LIVE/STARTED — PRE-MATCH SNAPSHOT ONLY",
+            "noBetReasons": [
+                "START TIME PASSED — PRE-MATCH WINDOW CLOSED"
+            ],
             "warnings": [
                 "PLAYING XI NOT CONFIRMED — INITIAL PRE-TOSS READ USES STABLE DATA ONLY",
                 "STRONG SKILL GAP — TWO-WAY SWING LESS RELIABLE",
@@ -2519,16 +3095,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2027-01-02T15:45:00+13:00",
-                "temperature_c": 20.7,
+                "temperature_c": 20.3,
                 "humidity_pct": 94,
-                "dew_point_c": 19.6,
+                "dew_point_c": 19.3,
                 "rain_probability_pct": 100,
-                "precipitation_mm": 0.6,
-                "wind_kmh": 30.7,
+                "precipitation_mm": 0.9,
+                "wind_kmh": 30.0,
                 "dew_risk": "HIGH",
                 "rain_risk": "HIGH"
             },
-            "weatherText": "20.7°C | RH 94% | Rain 100% | Wind 30.7 km/h",
+            "weatherText": "20.3°C | RH 94% | Rain 100% | Wind 30.0 km/h",
             "dewRisk": "HIGH",
             "tossBias": "50.0% Chasing Wins",
             "tossTrend": "Historical venue trend",
@@ -3701,16 +4277,16 @@
             "weather": {
                 "status": "OK",
                 "local_time": "2027-01-02T16:15:00+13:00",
-                "temperature_c": 17.8,
-                "humidity_pct": 100,
-                "dew_point_c": 17.8,
+                "temperature_c": 18.0,
+                "humidity_pct": 97,
+                "dew_point_c": 17.6,
                 "rain_probability_pct": 100,
-                "precipitation_mm": 7.4,
-                "wind_kmh": 9.7,
+                "precipitation_mm": 10.7,
+                "wind_kmh": 16.3,
                 "dew_risk": "MEDIUM",
                 "rain_risk": "HIGH"
             },
-            "weatherText": "17.8°C | RH 100% | Rain 100% | Wind 9.7 km/h",
+            "weatherText": "18.0°C | RH 97% | Rain 100% | Wind 16.3 km/h",
             "dewRisk": "MEDIUM",
             "tossBias": "43.37% Chasing Wins",
             "tossTrend": "Historical venue trend",
